@@ -1,20 +1,944 @@
 {
-  "updatedAt": "2026-12-24T23:59:02.162Z",
-  "totalArticles": 472,
-  "resolvedInThisRun": 148,
-  "cachedFromPrevious": 443,
-  "failedToResolve": 0,
-  "metaFetched": 66,
+  "updatedAt": "2026-12-25T05:35:56.906Z",
+  "totalArticles": 473,
+  "resolvedInThisRun": 210,
+  "cachedFromPrevious": 379,
+  "failedToResolve": 1,
+  "metaFetched": 118,
   "articles": [
     {
-      "title": "川重など、水素混焼コージェネを受注 東レ東海工場向け - 日本経済新聞",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9pU2VuVUhuU1RYSEs4bm1wRS1ZbEZud1I3bFJIZmk1OC1IMlFhaGNqaUZwSUo3ZWxWZV9VQ0x0cVUtV1RQUHota0lGYzlhYXhzR1NUN09mNjlaNEl2SXp2SHpyajhCak11SW1QRQ?oc=5",
-      "pubDate": "Thu, 24 Dec 2026 23:52:04 GMT",
+      "title": "ウクライナ、2027年国家予算が成立、戦争リスク保険への予算を大幅増額(ウクライナ) | ビジネス短信 - ジェトロ（日本貿易振興機構）",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1FQ1VhVzBicFBLSHBfcllhdkFTVzBFU3M5czlyT3UxMmZxbVhnMUV3XzkxckxuTjhWWGhMUGlJYXo2T3lMYXhSNVB6VlVPTGM2Zm4td0FMMm5aMnBYbnAtZWVzaVRsRUtnTjdLY053?oc=5",
+      "pubDate": "Fri, 25 Dec 2026 05:33:05 GMT",
+      "source": "ジェトロ（日本貿易振興機構）",
+      "sourceUrl": "https://www.jetro.go.jp",
+      "descHref": "",
+      "category": "global",
+      "resolvedUrl": "https://www.jetro.go.jp/biznews/2026/12/5e968c442e93d356.html",
+      "img": "",
+      "summary": ""
+    },
+    {
+      "title": "フィデア銀行発足「地域活性化や企業への支援期待」 山形・吉村知事 - 日本経済新聞",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5lNG45eW5BV3Byc0lfQkxNT1hTdjJMcldDZWhOYnJicTRPbmxDUUhYWWxaQ21DeDRKUmktcTlkV2FyWUZrSUtPeTMwb2hBSUNPVEhYdW1SQlFvaTVRYmtEVVNyOTRHUmdaOU95Zg?oc=5",
+      "pubDate": "Fri, 25 Dec 2026 05:30:00 GMT",
       "source": "日本経済新聞",
       "sourceUrl": "https://www.nikkei.com",
       "descHref": "",
       "category": "global",
-      "resolvedUrl": "https://www.nikkei.com/article/DGXZQOMG00001_V21C26A2000000/",
+      "resolvedUrl": "https://www.nikkei.com/article/DGXZQOCC252GL0V21C26A2000000/",
+      "img": "https://article-image-ix.nikkei.com/https%3A%2F%2Fimgix-proxy.n8s.jp%2FDSXZQO4089814025122026000000-1.jpg?auto=compress&bg=FFFF&crop=focalpoint&fit=crop&fm=jpg&fp-x=0.42&fp-y=0.32&h=630&w=1200&s=83ab757dcedaa67c79566d561bb2b423",
+      "summary": "山形県の吉村美栄子知事は25日、2027年1月1日のフィデア銀行発足について「2つの銀行が1つになり、よりよい方向へ向かうと受け止めている」と語った。そのうえで「地域活性化や企業活動へのさまざまな協力・支援にこれからも取り"
+    },
+    {
+      "title": "沖縄銀行と琉球銀行、普通預金金利0.6%に 短プラは3.575% - 日本経済新聞",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE13Rm1sVzd5MHhTY1Y0NmZYcnhtOGZLdE1yWjhTaDc4VHBFTnFBaUFTLTAtRXRycy15YzhIbk9QUXppcDFOcjBUY004X1BOY1hBV3h4dUNsRTJiWVd3eGFJUnVsZ0diZlVmT1p4TQ?oc=5",
+      "pubDate": "Fri, 25 Dec 2026 05:26:23 GMT",
+      "source": "日本経済新聞",
+      "sourceUrl": "https://www.nikkei.com",
+      "descHref": "",
+      "category": "global",
+      "resolvedUrl": "https://www.nikkei.com/article/DGXZQOJC252GN0V21C26A2000000/",
+      "img": "https://article-image-ix.nikkei.com/https%3A%2F%2Fimgix-proxy.n8s.jp%2FDSXZQO4089605025122026000000-1.jpg?auto=compress&bg=FFFF&crop=focalpoint&fit=crop&fm=jpg&h=630&w=1200&s=19c43a5f451f27aae32907558f7bb013",
+      "summary": "琉球銀行とおきなわフィナンシャルグループ（FG）傘下の沖縄銀行は25日、普通預金金利を現在の0.5%から0.6%に引き上げるとそれぞれ発表した。貸出金利の基準となる短期プ"
+    },
+    {
+      "title": "CBRE、先進的物流施設に共同出資しアセットマネジメント業務を受託 - 日本経済新聞",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBMWE83R0VGUnd0RXZrZ3lfcndFQ0NJdGpvc0NNdzlHcm11ZGp6eUxUYjNEbko3Z3FqbjBpTUtTTnR0MjdjcmJsZkJBWW1RbjFlMnNCZDZuQVJveEdvUmRLRE9WZWRPTzlsb3R3cw?oc=5",
+      "pubDate": "Fri, 25 Dec 2026 05:25:41 GMT",
+      "source": "日本経済新聞",
+      "sourceUrl": "https://www.nikkei.com",
+      "descHref": "",
+      "category": "funding",
+      "resolvedUrl": "https://www.nikkei.com/article/DGXZRSP717254_V21C26A2000000/",
+      "img": "https://www.nikkei.com/.resources/k-components/rectangle.rev-d54ea30.png",
+      "summary": "【プレスリリース】発表日:2026年12月25日CBRE、先進的物流施設に共同出資し、アセットマネジメント業務を受託セイムボート出資による投資スキームを構築し、ディベロッパーの出口戦略や地域経済発展に貢献シービーアールイー株式会社（本社 : 東京都千代田区、代表取締役社長兼COO 辻貴史、以下CBRE）は、2026年11月30日、大手ディベロッパーが開発した国内の先進的物流施設に共同出資"
+    },
+    {
+      "title": "セプテーニHD、スマートゴミ箱「SmaGO」などを展開するフォーステックへ出資 - 日本経済新聞",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1xYnpLd0c5aEFsNFdzS3JxcXM3SzEyMkJHSEx4QmluT2ZyVlp1bTZad0hXdTJPakQ0TlJLSFZQaExRVXdpOUNXZklZTVNma1RwVG0tQ0tKaFBIVWtHaTJlbUI5YnpDdnpObkZldQ?oc=5",
+      "pubDate": "Fri, 25 Dec 2026 05:17:15 GMT",
+      "source": "日本経済新聞",
+      "sourceUrl": "https://www.nikkei.com",
+      "descHref": "",
+      "category": "funding",
+      "resolvedUrl": "https://www.nikkei.com/article/DGXZRSP717250_V21C26A2000000/",
+      "img": "https://article-image-ix.nikkei.com/https%3A%2F%2Fimgix-proxy.n8s.jp%2FDSXZQO4091067025122026000000-1.jpg?auto=compress&bg=FFFF&crop=focalpoint&fit=crop&fm=jpg&h=630&upscale=false&w=1200&s=bd09900e100754aadf9445786211152a",
+      "summary": "【プレスリリース】発表日:2026年12月25日セプテーニ・ホールディングス、スマートゴミ箱「SmaGO」を展開する株式会社フォーステックへ出資〜両社の経営資源を活用し、地域の環境課題の解決と新たな事業価値の創出を目指す〜株式会社セプテーニ・ホールディングス（本社 : 東京都新宿区、代表取締役 : 神埜 雄一、証券コード : 4293）は、この度、スマートゴミ箱「SmaGO」などを展開す"
+    },
+    {
+      "title": "リード(6982)配当異動 - 日本経済新聞",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9ZVS1wQVpLXzJNVHBxNEtscjB0OGlFUkJBTlVLeTRvcjUwb2RVY185bmF5STVWOG1Uc09INEQtQ2hraGJkMWZyNl9qU3VSQ0tBbXdUVnZrTnVGRFVnZ2ZoYk0xc0VOYW5rRTdvbQ?oc=5",
+      "pubDate": "Fri, 25 Dec 2026 05:16:29 GMT",
+      "source": "日本経済新聞",
+      "sourceUrl": "https://www.nikkei.com",
+      "descHref": "",
+      "category": "global",
+      "resolvedUrl": "https://www.nikkei.com/article/DGXZMSZ9698233V21C26A2000000/",
+      "img": "https://www.nikkei.com/.resources/k-components/rectangle.rev-d54ea30.png",
+      "summary": "リード(6982)1株配（円）27"
+    },
+    {
+      "title": "人事、オークマ - 日本経済新聞",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE85SlZCMllkTS1CMFN1S2h4a0FPaFotbkVsa1NlbHJkeGZPS3VVTkVUakFxclFqQWpzTkNQQUJHMWhXSVJZc0V1Z3RJM2FjTkZuUEtKaE9jTjlLSmVSNklnVkhvME81VlJqRnI2UQ?oc=5",
+      "pubDate": "Fri, 25 Dec 2026 05:16:11 GMT",
+      "source": "日本経済新聞",
+      "sourceUrl": "https://www.nikkei.com",
+      "descHref": "",
+      "category": "global",
+      "resolvedUrl": "https://www.nikkei.com/article/DGXZTSJF60301_V21C26A2000000/",
+      "img": "",
+      "summary": ""
+    },
+    {
+      "title": "人事、不二越 - 日本経済新聞",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1PMjZHaTg5aW96anAwZDRvaURsREVmX25Ibkh4NDJOeHdDYWIxTVdhQUhtSGxKamxXREpQS1hJRWhLZkNmSFBUWU9mbHprMVE4M0d6SXFWTG9lR2ZHWWNuQW91Tk54Q3F4ZmtTcg?oc=5",
+      "pubDate": "Fri, 25 Dec 2026 05:16:07 GMT",
+      "source": "日本経済新聞",
+      "sourceUrl": "https://www.nikkei.com",
+      "descHref": "",
+      "category": "global",
+      "resolvedUrl": "https://www.nikkei.com/article/DGXZTSJF60201_V21C26A2000000/",
+      "img": "https://www.nikkei.com/.resources/k-components/rectangle.rev-d54ea30.png",
+      "summary": "（12月24日）工具"
+    },
+    {
+      "title": "MLB:米移籍の高橋光成、西武にあいさつ 「感謝しかない」 - 日本経済新聞",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1PbFozUE1DeDlhTTg1eUVJT2E3UlhSMWsxQ2R6YjBnMno5enVEZUdzYlNPZFlwbzlPWVc4UjNtVkgtdEtHR3g3YktVY2Nkd1Rzb092XzFzVWhTQkxLZ0FwUnI5TU5tZFJkRHlWLQ?oc=5",
+      "pubDate": "Fri, 25 Dec 2026 05:10:01 GMT",
+      "source": "日本経済新聞",
+      "sourceUrl": "https://www.nikkei.com",
+      "descHref": "",
+      "category": "global",
+      "resolvedUrl": "https://www.nikkei.com/article/DGXZQOKC254L90V21C26A2000000/",
+      "img": "https://www.nikkei.com/.resources/k-components/rectangle.rev-d54ea30.png",
+      "summary": "西武から米大リーグ、ダイヤモンドバックスへ移籍した高橋光成投手が25日、埼玉県所沢市の球団事務所にあいさつに訪れた。所属した12年間を振り返り「いい時も悪い時も温かく応援してもらった。ありがたかったし、感謝しかない」と語った。同日、西武は仕事納めだった。ダイヤモンドバックスとは1年契約で、"
+    },
+    {
+      "title": "サカナAIに220億円補助 経産省、防衛など活用想定で国産AI開発支援 - 日本経済新聞",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB5emtSenlqdzB5V2ZHYk92NUl1cE9VZzM4VGQ4WHdWdThCdlB1UXZrcE5DYm9kRXVaQWFFQnhOZ3dQS2lpWm1ReFFLeXFNTXI5bWFhZVk2azhCakNMc2xzSV9PWkxlNm5Db3VIbg?oc=5",
+      "pubDate": "Fri, 25 Dec 2026 05:09:34 GMT",
+      "source": "日本経済新聞",
+      "sourceUrl": "https://www.nikkei.com",
+      "descHref": "",
+      "category": "funding",
+      "resolvedUrl": "https://www.nikkei.com/article/DGXZQOUA253O90V21C26A2000000/",
+      "img": "https://article-image-ix.nikkei.com/https%3A%2F%2Fimgix-proxy.n8s.jp%2FDSXZQO4090570025122026000000-1.jpg?auto=compress&bg=FFFF&crop=focalpoint&fit=crop&fm=jpg&fp-x=0.51&fp-y=0.26&h=630&w=1200&s=d890d8028cb2e5b6ab2ceb7c7d781208",
+      "summary": "赤沢亮正経済産業相は25日の閣議後の記者会見で、経産省の国産AI（人工知能）開発支援事業としてSakana AI（サカナAI、東京・港）を採択したと明らかにした。同社は防衛産業向けなどにAIの基盤モデルを開発する。新エネルギー・産業"
+    },
+    {
+      "title": "人事、テイクアンドギヴ・ニーズ - 日本経済新聞",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1iS0JkZTA4bmt1SUZZM3VvRTJOVzE5TU9RaGFjamRaMjZrOWZ0a3pXNjhCc1NLaHdmbmZwaHhmNDRYMFdjMHU3RW1Sd21CaEJLVnd1U3dLdlRNN1ZLV3Z2eVBERTQ2a3hhVWRhVg?oc=5",
+      "pubDate": "Fri, 25 Dec 2026 05:07:51 GMT",
+      "source": "日本経済新聞",
+      "sourceUrl": "https://www.nikkei.com",
+      "descHref": "",
+      "category": "global",
+      "resolvedUrl": "https://www.nikkei.com/article/DGXZTSJJ60201_V21C26A2000000/",
+      "img": "",
+      "summary": ""
+    },
+    {
+      "title": "人事、デジタリフト - 日本経済新聞",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9xTDlxMk1rQkp3TG5GZ01yU0xITFJzcTRhdThwYUlVTmpEUFpwX3p0V1p4T01kUFdfaXJTbEprWHludjU1ZHFtT3huazV6aDJFRm1hY0ZBQnpaREd0cTBKdlJiTExPZTRDbW9JWg?oc=5",
+      "pubDate": "Fri, 25 Dec 2026 05:07:46 GMT",
+      "source": "日本経済新聞",
+      "sourceUrl": "https://www.nikkei.com",
+      "descHref": "",
+      "category": "global",
+      "resolvedUrl": "https://www.nikkei.com/article/DGXZTSJJ60301_V21C26A2000000/",
+      "img": "https://www.nikkei.com/.resources/k-components/rectangle.rev-d54ea30.png",
+      "summary": "（12月24日）取締役、千賀貴生CSO、執行役"
+    },
+    {
+      "title": "人事、TMEIC - 日本経済新聞",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9ra0ktRm9XdUQ4TzZZQXNxMGpqNlJ2cWxGODRMdVd4WXdnQ0RfVWdFSjBCMHU0QjlGVzlwazR4RF9DMlZ1VHZPZVBwU1VBdUFSV18zeTdDdDJ0TV9pU1JTWE9RVVNISUgzWUF1UQ?oc=5",
+      "pubDate": "Fri, 25 Dec 2026 05:07:43 GMT",
+      "source": "日本経済新聞",
+      "sourceUrl": "https://www.nikkei.com",
+      "descHref": "",
+      "category": "global",
+      "resolvedUrl": "https://www.nikkei.com/article/DGXZTSJC60201_V21C26A2000000/",
+      "img": "https://www.nikkei.com/.resources/k-components/rectangle.rev-d54ea30.png",
+      "summary": "（2027年1月1日）内部監査室副室長、山本征司"
+    },
+    {
+      "title": "人事、GSユアサ - 日本経済新聞",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1IdXZtdEdJaTB2ZTdaSVpRTjVlUEhHblpXWlNjU3FNajNCemh3Y2hBMnd2cERyV3RVSmFNaG5lT0xkZ2lJeTA1dWhfYUJKelhoWUYxbGVTcTFwZXpleWxUVUxZemJ1cGhodVcwVA?oc=5",
+      "pubDate": "Fri, 25 Dec 2026 05:07:43 GMT",
+      "source": "日本経済新聞",
+      "sourceUrl": "https://www.nikkei.com",
+      "descHref": "",
+      "category": "global",
+      "resolvedUrl": "https://www.nikkei.com/article/DGXZTSJC60101_V21C26A2000000/",
+      "img": "https://www.nikkei.com/.resources/k-components/rectangle.rev-d54ea30.png",
+      "summary": "（2027年1月1日）産業電池電源事業部産業電池生産本部長、産業電池製造"
+    },
+    {
+      "title": "電通社員過労自殺から11年、規制緩和「なぜ」反対表明 母が記者会見 - 日本経済新聞",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE43SEJ0bkJyMFRnTGhkYnJiRWQ2YWhVcFhxeE5heGVzZTVVT24teDd2NU5WQWR4WVc4WnJudGQ3RlBTZUFKMkM0WDdHcEt5eTR6RkkxYlhSUVEzSkF0VWh6b25XQjBpV3JIeUNMdg?oc=5",
+      "pubDate": "Fri, 25 Dec 2026 05:00:00 GMT",
+      "source": "日本経済新聞",
+      "sourceUrl": "https://www.nikkei.com",
+      "descHref": "",
+      "category": "global",
+      "resolvedUrl": "https://www.nikkei.com/article/DGXZQOUD24CDV0U6A221C2000000/",
+      "img": "https://article-image-ix.nikkei.com/https%3A%2F%2Fimgix-proxy.n8s.jp%2FDSXZQO4087956024122026000000-1.jpg?auto=compress&bg=FFFF&crop=focalpoint&fit=crop&fm=jpg&fp-x=0.47&fp-y=0.24&h=630&w=1200&s=49e4238a0b25f49e7a7134c5059a9fd9",
+      "summary": "広告大手電通の新入社員だった高橋まつりさんの母、幸美さん（63）が東京都内で記者会見を開き、国が労働時間の規制緩和を検討していることに「健康を害する人がたくさんいるのに、どうして緩和しないといけないのか」と反対を表明した。まつりさんが過労により24歳で命を絶ってから25日で11年となった。高市早苗首相が緩和に意欲を示し、労働政策審議会の分科会は、実労働時間ではなく「みなし時間」に基づいて賃金"
+    },
+    {
+      "title": "ペイロール、長崎大が展開するネーミングライツ事業の「提案指定型」を通して学生や教育活動への協力を開始 - 日本経済新聞",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFAtU21rbFkwdUtkQjdDNk45MnJfazVMT1JRNjJOS2xjLXpkTjMzWWtBUUp1c2s3Vm9peTg1UjhvNkhiUEFkRjhVbHJiUUFsWUdqVFhzUXNxUjhHRURzSnBkdFY5Z3cyZHJBaXRB?oc=5",
+      "pubDate": "Fri, 25 Dec 2026 04:55:22 GMT",
+      "source": "日本経済新聞",
+      "sourceUrl": "https://www.nikkei.com",
+      "descHref": "",
+      "category": "global",
+      "resolvedUrl": "https://www.nikkei.com/article/DGXZRSP717244_25122026000000",
+      "img": "https://article-image-ix.nikkei.com/https%3A%2F%2Fimgix-proxy.n8s.jp%2FDSXZQO4090855025122026000000-1.jpg?auto=compress&bg=FFFF&crop=focalpoint&fit=crop&fm=jpg&h=630&upscale=false&w=1200&s=82dbfc4ee2fe570bc57f0f71716a75e3",
+      "summary": "【プレスリリース】発表日:2026年12月25日ペイロール、長崎大学ネーミングライツパートナーとして地域連携協力を開始〜地域社会との繋がりを深め、教育研究環境の向上に寄与することで長崎BPOセンターの発展を目指す〜給与計算サービス「HR BPaaS（エイチアールビーパース）」を提供する株式会社ペイロール（本社 : 東京都江東区、代表取締役会長 CEO : 湯浅哲哉、以下 : ペイロール）"
+    },
+    {
+      "title": "スズキ、ラグジュアリースクーターの新型「バーグマンストリート125」を日本で発売 - 日本経済新聞",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9xTDN3QlpOb1dMSWM3Wjl6Umg2czZIZmVhU1J5SS1nM2w4bGtMR21jRTUwcU5sTVI3VmhuQWh4QTVtVlBfQnk5S2RCYW4zbWJTSzVQT0plWndyM00yMm0zQVBPUVkyYzdkb3hYYQ?oc=5",
+      "pubDate": "Fri, 25 Dec 2026 04:55:20 GMT",
+      "source": "日本経済新聞",
+      "sourceUrl": "https://www.nikkei.com",
+      "descHref": "",
+      "category": "global",
+      "resolvedUrl": "https://www.nikkei.com/article/DGXZRSP717245_V21C26A2000000/",
+      "img": "",
+      "summary": ""
+    },
+    {
+      "title": "レスター株が続伸 東芝デバイスの買収検討、事業拡大期待 - 日本経済新聞",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE4zNno1ZDIzZW5ncVRKQkQ3RjIyTEpKR2RpMlUwLVdrbHItd1NMa1NLQVI1UWg0dk1rSFlZRU9tWDFEalEzcWl0WVN4MUhjeTV3X3k5LUdfSmpEZFpkT040ZnkzUFpveW9MeUhjZQ?oc=5",
+      "pubDate": "Fri, 25 Dec 2026 04:50:30 GMT",
+      "source": "日本経済新聞",
+      "sourceUrl": "https://www.nikkei.com",
+      "descHref": "",
+      "category": "ma",
+      "resolvedUrl": "https://www.nikkei.com/article/DGXZQOFL253K80V21C26A2000000/",
+      "img": "https://article-image-ix.nikkei.com/https%3A%2F%2Fimgix-proxy.n8s.jp%2FDSXZQO4090606025122026000000-1.jpg?auto=compress&bg=FFFF&crop=focalpoint&fit=crop&fm=jpg&h=630&w=1200&s=0e2860130db6c03eb3b185ccb86aab07",
+      "summary": "（13時、プライム、コード3156）半導体商社大手のレスターが続伸している。午前に前日比95円（1.96%）高の4930円まで買われる場面があった。午後も高い。日本経済新聞電子版は25日、「レスターは東芝傘下で半導体販売を手がける東芝デバイスを買収する」"
+    },
+    {
+      "title": "ナッシュ、「牛肉のにんにくみそだれ」を発売 - 日本経済新聞",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9vNnFqSVozMWtmOTFrTkg3cS10aHI3N2tvTjUyMXkxVjNnZE95TDVQSTlCcnZlRm40cUxuZzltTFdvOHZIa3ZoS2hvWGZ1TjhqTTlObFBPY21ZQkJVa1J2LWdoejhMTVVSdlVndQ?oc=5",
+      "pubDate": "Fri, 25 Dec 2026 04:45:50 GMT",
+      "source": "日本経済新聞",
+      "sourceUrl": "https://www.nikkei.com",
+      "descHref": "",
+      "category": "global",
+      "resolvedUrl": "https://www.nikkei.com/article/DGXZRSP717241_V21C26A2000000/",
+      "img": "",
+      "summary": ""
+    },
+    {
+      "title": "ナッシュ、「ピリ辛クリーミーマヨチキン」を発売 - 日本経済新聞",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9WRFV2c1RaR2FKNHJZLWZLYzlKMFYyVWJYOUtjOGN0c3JxQUFjX1d1azZ5T0U0ZFVWUTJVTkx2UzRvRU0xV3NHbno0TkFjNW56QTlfWS1iN19yQjRDdzhoallxZEkwamN1WEYyLQ?oc=5",
+      "pubDate": "Fri, 25 Dec 2026 04:45:46 GMT",
+      "source": "日本経済新聞",
+      "sourceUrl": "https://www.nikkei.com",
+      "descHref": "",
+      "category": "global",
+      "resolvedUrl": "https://www.nikkei.com/article/DGXZRSP717242_V21C26A2000000/",
+      "img": "",
+      "summary": ""
+    },
+    {
+      "title": "【ウェビナー】駐在アドバイザーが語る現地最新情報 ―アジア各国のビジネス情報と投資環境2026 | イベント情報 - ジェトロ（日本貿易振興機構）",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBqZHlfWnlqdTBLQm1BdWV4dXQ3LS1sVDQtc0gybHdXd0NxYlBxdG8wZnNDVG05dm9uUGRMSld1emxIV20wS2s0NURITEJkcmlrSEJRQU5McS0ydW9SMW8yTXdwLXdwNVU?oc=5",
+      "pubDate": "Fri, 25 Dec 2026 04:32:36 GMT",
+      "source": "ジェトロ（日本貿易振興機構）",
+      "sourceUrl": "https://www.jetro.go.jp",
+      "descHref": "",
+      "category": "global",
+      "resolvedUrl": "https://www.jetro.go.jp/events/scb/47908b2d509e7019.html",
+      "img": "",
+      "summary": ""
+    },
+    {
+      "title": "アルゼンチン、第3四半期実質GDP成長率はマイナス、鉱業は好調も製造業の減退続く(アルゼンチン) | ビジネス短信 - ジェトロ（日本貿易振興機構）",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5ORlZwLUk0aWd1OFFTdEozWUNmMHZPb25fbU9HbmVSMVRxOUJqd0hvS3NYOGE4OUZZbndldDZndE85YkZLTVR1S01tRXZJZFNyS0E3NWFyaFFoMkV0ck45TTVhLUFNRUYtdVFtNTBB?oc=5",
+      "pubDate": "Fri, 25 Dec 2026 04:32:36 GMT",
+      "source": "ジェトロ（日本貿易振興機構）",
+      "sourceUrl": "https://www.jetro.go.jp",
+      "descHref": "",
+      "category": "global",
+      "resolvedUrl": "https://www.jetro.go.jp/biznews/2026/12/54811fb9d75d0b09.html",
+      "img": "",
+      "summary": ""
+    },
+    {
+      "title": "経産相、ガソリン補助金「半年程度支援可能に」 財源に1.6兆円追加 - 日本経済新聞",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5HWUNxazZIeWVHT1BtSkNnYXRGLWdGeFBMaFV3bEpaeUx1bnFPTy10aWw3TGNqcmR2ZUFPSFdZY3hFNGtOSGRTZG9YMXQ4aENzUUYtVm5pR05ZUTVCcmFyOVVVOFdIZDlJZVpIRQ?oc=5",
+      "pubDate": "Fri, 25 Dec 2026 04:23:25 GMT",
+      "source": "日本経済新聞",
+      "sourceUrl": "https://www.nikkei.com",
+      "descHref": "",
+      "category": "global",
+      "resolvedUrl": "https://www.nikkei.com/article/DGXZQOUA253GB0V21C26A2000000/",
+      "img": "https://article-image-ix.nikkei.com/https%3A%2F%2Fimgix-proxy.n8s.jp%2FDSXZQO4090120025122026000000-1.jpg?auto=compress&bg=FFFF&crop=focalpoint&fit=crop&fm=jpg&fp-x=0.53&fp-y=0.39&h=630&w=1200&s=5266984b8257ecadfe42855c3f854175",
+      "summary": "赤沢亮正経済産業相は25日の閣議後の記者会見で、ガソリン価格を抑える補助金について「半年程度の支援が可能」と述べた。政府は同日閣議決定した2026年度第2次補正予算案で、補助金の追加財源として1兆6564億円を計上した。これまで、補助金の原資となる基金により27年1月支払い分までは確保してい"
+    },
+    {
+      "title": "GXホリ日R(2098)収益分配 - 日本経済新聞",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5iZW9MbzVUTFhybGFjZlZFeWtsLUhqSGU2VHZ5ZzhhUS1DWUFOVEhwRFZFQnhNYkdDelhzQ3l4OVlHR3NCWFlkS2xGMFFlOUEybFcxXzZhYW55UEdycEkyVUlHQUlMLTNJQjJaRw?oc=5",
+      "pubDate": "Fri, 25 Dec 2026 04:05:28 GMT",
+      "source": "日本経済新聞",
+      "sourceUrl": "https://www.nikkei.com",
+      "descHref": "",
+      "category": "global",
+      "resolvedUrl": "https://www.nikkei.com/article/DGXZMSZ9209844V21C26A2000000/",
+      "img": "https://www.nikkei.com/.resources/k-components/rectangle.rev-d54ea30.png",
+      "summary": "グローバルX　ホテル&リテール・J-REIT ETF(2098)"
+    },
+    {
+      "title": "GX住宅日R(2097)収益分配 - 日本経済新聞",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5icHpzdjVNYXNTZ1pZclRKZkNkdGlDeER6Y1ZaVjVfUEJEZi15cTlqZDhiLUdGbU5qUU1GVkh5NlUwQWtfUnQwMDNQREljZkljUXcwbTlrT05HcnN3TzhjRVB6a2c3WUZLNkd3Vg?oc=5",
+      "pubDate": "Fri, 25 Dec 2026 04:04:19 GMT",
+      "source": "日本経済新聞",
+      "sourceUrl": "https://www.nikkei.com",
+      "descHref": "",
+      "category": "global",
+      "resolvedUrl": "https://www.nikkei.com/article/DGXZMSZ9209744V21C26A2000000/",
+      "img": "https://www.nikkei.com/.resources/k-components/rectangle.rev-d54ea30.png",
+      "summary": "グローバルX　レジデンシャル・J-REIT ETF(2097)"
+    },
+    {
+      "title": "GXリー日株(2641)収益分配 - 日本経済新聞",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFAyS0xsRlNUelA2SjdxSGsyVVRBcTVrRldlODJwOHc5Y1pIMXNIT0RxU1ZsY3dnajViWEdWenpMMTZudURpbm5MRzJjbVNsRzd3UnBELUc1MjRoTlBMaW1Pa2I5X2JLQXdIalhUeA?oc=5",
+      "pubDate": "Fri, 25 Dec 2026 04:02:22 GMT",
+      "source": "日本経済新聞",
+      "sourceUrl": "https://www.nikkei.com",
+      "descHref": "",
+      "category": "global",
+      "resolvedUrl": "https://www.nikkei.com/article/DGXZMSZ9264144V21C26A2000000/",
+      "img": "https://www.nikkei.com/.resources/k-components/rectangle.rev-d54ea30.png",
+      "summary": "グローバルX　グローバルリーダーズ－日本株式　ETF(2641)"
+    },
+    {
+      "title": "小野田紀美経済安保相、「適切ではなかった」 公務で親族と万博訪問 - 日本経済新聞",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1OQmxlT2NoU3lyQ2ZqOWQyYktEQ2JqVVJTUXlOMnVsVDRrZTViX0s4TUx5Yl9sS1BlNXcwRjVWTHE5aTZyUlAwdXJGamMzS1hoMVhxUG1panRFcThVS2hNZHRjQ3BWY2dqdWU2VA?oc=5",
+      "pubDate": "Fri, 25 Dec 2026 04:01:10 GMT",
+      "source": "日本経済新聞",
+      "sourceUrl": "https://www.nikkei.com",
+      "descHref": "",
+      "category": "global",
+      "resolvedUrl": "https://www.nikkei.com/article/DGXZQOUA253RN0V21C26A2000000/",
+      "img": "",
+      "summary": ""
+    },
+    {
+      "title": "ファーストリテイリング－岡三が新規「強気」 海外事業の利益成長余地は大きい〔DZH 個別株情報〕(時事通信) - Yahoo!ファイナンス",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOVjZWRzJIZUhERWZ5YU1nNjd1VmJKSkVDdXlBa2kyeUNpQUJzWmdLV2hhSG9BbzNzdVhFQkRuS3Y2VHBJWUFnSm1aUzExMFh0TFE3Y1ZwSWhrQjRXVWQ0c0kyQ2ZzRlIwdmg5bHdBYmhtQTVXM0xReUMxYzB6WVVuUjlTQlBSQms?oc=5",
+      "pubDate": "Fri, 25 Dec 2026 03:54:16 GMT",
+      "source": "Yahoo!ファイナンス",
+      "sourceUrl": "https://finance.yahoo.co.jp",
+      "descHref": "",
+      "category": "global",
+      "resolvedUrl": "https://finance.yahoo.co.jp/news/detail/9b4e386245e43d8c3c13423015f7c7e92a33eccf",
+      "img": "",
+      "summary": ""
+    },
+    {
+      "title": "サラ・ドゥテルテ前副大統領、弾劾で公職就任資格剥奪(フィリピン) | ビジネス短信 - ジェトロ（日本貿易振興機構）",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9kVGZ4T0FZYThtWTJSSWZfbk5CQ3FwbEhVWFZYLVc1MXRNREtuUGVKRmJ3cWlhQ2poQl9tX0xwOUU2NlM5eE1qVThETkVmREFuM0U0ZkNHRnhuNElSazJPeE9oTTFfVVM4cXBNLWpR?oc=5",
+      "pubDate": "Fri, 25 Dec 2026 03:35:44 GMT",
+      "source": "ジェトロ（日本貿易振興機構）",
+      "sourceUrl": "https://www.jetro.go.jp",
+      "descHref": "",
+      "category": "global",
+      "resolvedUrl": "https://www.jetro.go.jp/biznews/2026/12/301a138cdeeb4722.html",
+      "img": "",
+      "summary": ""
+    },
+    {
+      "title": "EU、企業向けデジタルウォレットの導入で政治合意、行政・企業間の手続きを電子化へ(EU) | ビジネス短信 - ジェトロ（日本貿易振興機構）",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE45MTA5Z1hwVEJFM19Cc0FCWHE4X1JveWRCa1VBXzlNN2EzMndKVGNueXVGMWZtOHE1ZFI4Zk1RalppVkxWSkRSVldxWmN3SGJrWjk0enBUYjZHNE5nWFhYN2tPT1lWbldaSlV1UnJB?oc=5",
+      "pubDate": "Fri, 25 Dec 2026 03:35:44 GMT",
+      "source": "ジェトロ（日本貿易振興機構）",
+      "sourceUrl": "https://www.jetro.go.jp",
+      "descHref": "",
+      "category": "global",
+      "resolvedUrl": "https://www.jetro.go.jp/biznews/2026/12/e93c508147e21698.html",
+      "img": "",
+      "summary": ""
+    },
+    {
+      "title": "パキスタンの11月郷里送金、前年同月比15.6％増の37億ドル(パキスタン) | ビジネス短信 - ジェトロ（日本貿易振興機構）",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE45d0xVaVpaSDFJLUhHUW13UU1jWXZWSU1lbHFyZ0V1al9OMlIzbmlqTmRBTm55aHcyVHZFSlExTmNxVGMtVkxWT0s1YzNScWJCTEd1Mzktcl9iUUNtWDE5Z1pqTjBiUmI1RGdKbWVn?oc=5",
+      "pubDate": "Fri, 25 Dec 2026 03:35:44 GMT",
+      "source": "ジェトロ（日本貿易振興機構）",
+      "sourceUrl": "https://www.jetro.go.jp",
+      "descHref": "",
+      "category": "global",
+      "resolvedUrl": "https://www.jetro.go.jp/biznews/2026/12/5e21918530e5260e.html",
+      "img": "",
+      "summary": ""
+    },
+    {
+      "title": "タイ保健省、詰め合わせ食品のラベル表示に関する新告示を施行(タイ) | ビジネス短信 - ジェトロ（日本貿易振興機構）",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5JdnJjcDJPNEdaWlVwX0tXM2IxRWVMeDZ2ZUgyVG82ZVhYQk9wOWd1VzExcGNRUXRUcktLMmJxb3o2MS0xdWNrZm1qaGJpRFoxQ1d5WjZ6b29SUEFST0gydFAxMEYwcWlBNjk1LUFR?oc=5",
+      "pubDate": "Fri, 25 Dec 2026 03:33:45 GMT",
+      "source": "ジェトロ（日本貿易振興機構）",
+      "sourceUrl": "https://www.jetro.go.jp",
+      "descHref": "",
+      "category": "global",
+      "resolvedUrl": "https://www.jetro.go.jp/biznews/2026/12/825795963788e217.html",
+      "img": "",
+      "summary": ""
+    },
+    {
+      "title": "日本が支援するAP州のグリーン水素、2029年までに日本へ輸出、州政府閣僚が発表(インド、日本) | ビジネス短信 - ジェトロ（日本貿易振興機構）",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9qZlpqd2pCUURLbmVvMncwWnpNVUdwQ1daU21FUEctOGc4R0tZaUdTTjE3OG14SVdabFNkQzJhZGwxaTdlU2hwWlp0MjRzWG0zbzU5Mjh4QUpIQVZJUWVWeUxHMTFDMkVJNmVTU3Rn?oc=5",
+      "pubDate": "Fri, 25 Dec 2026 03:33:45 GMT",
+      "source": "ジェトロ（日本貿易振興機構）",
+      "sourceUrl": "https://www.jetro.go.jp",
+      "descHref": "",
+      "category": "global",
+      "resolvedUrl": "https://www.jetro.go.jp/biznews/2026/12/8707d288a9ec77b4.html",
+      "img": "",
+      "summary": ""
+    },
+    {
+      "title": "ギンビス、受験生応援パッケージの「たべっ子どうぶつラムネ」を期間限定販売 - 日本経済新聞",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFA3MHh5bThLbHpFOXNuNjhKOVpMamlNUWJQMWZzVzliSE1NWG4yeFM3SEg4RWZPRkFfbEJOUnY2UXFJZHRzLUZGT1lQVDBybEdaalI0UTFCb2Rwb1JqU29iaVBOME00TXlSZ2ppbw?oc=5",
+      "pubDate": "Fri, 25 Dec 2026 03:33:10 GMT",
+      "source": "日本経済新聞",
+      "sourceUrl": "https://www.nikkei.com",
+      "descHref": "",
+      "category": "global",
+      "resolvedUrl": "https://www.nikkei.com/article/DGXZRSP717239_V21C26A2000000/",
+      "img": "https://article-image-ix.nikkei.com/https%3A%2F%2Fimgix-proxy.n8s.jp%2FDSXZQO4090038025122026000000-1.jpg?auto=compress&bg=FFFF&crop=focalpoint&fit=crop&fm=jpg&h=630&upscale=false&w=1200&s=c070538b9254a4c9d4dc26ee83841e33",
+      "summary": "【プレスリリース】発表日:2026年12月25日【頑張れ受験生！】どうぶつさんたちが受験生を応援！限定パッケージの「たべっ子どうぶつラムネ」が登場！〜2027年1月4（月）より期間限定で販売開始〜＊参考画像は添付の関連資料を参照株式会社ギンビス（本社 : 東京都中央区、代表取締役社長 : 宮本周治 以下、ギンビス）は、2027年1月4日（月）より受験生応援パッケージの「たべっ子どうぶ"
+    },
+    {
+      "title": "米カリフォルニア州、顧客向けチャットボット利用に係る情報開示を義務付け、2027年1月から(米国) | ビジネス短信 - ジェトロ（日本貿易振興機構）",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1oeG4wRTBrc3M4MFRHWW5fd1FnWHh4ck5xdUZPaUE2SWFWNjVERHBSOVlPY3ZsV1pRN19ld0Q5R2N1RW1MTGxCa29QSDdGNWk4WHdxdHRQSE5HVmRuUGVJcWFBN2Rlenl1ZWxSTnRn?oc=5",
+      "pubDate": "Fri, 25 Dec 2026 03:32:36 GMT",
+      "source": "ジェトロ（日本貿易振興機構）",
+      "sourceUrl": "https://www.jetro.go.jp",
+      "descHref": "",
+      "category": "global",
+      "resolvedUrl": "https://www.jetro.go.jp/biznews/2026/12/ec6c179fd986833b.html",
+      "img": "",
+      "summary": ""
+    },
+    {
+      "title": "M&amp;A買い手動向調査2026｜1万件超のオファーで分かった大手・上場企業の買収意向 - M&amp;Aサクシード - M&amp;Aサクシード",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBHbmltRk9TUnZ3VmdxeTBLcEp0Nl92NzNhWEtBQ1FtdUNqcU5RcUNCMHd3dHRJc2NLM2ppamEtcEJPYUhsdEdKc2NFcGs1dC1mbHVEZWhQRFFfbnVV?oc=5",
+      "pubDate": "Fri, 25 Dec 2026 03:29:45 GMT",
+      "source": "M&amp;Aサクシード",
+      "sourceUrl": "https://ma-succeed.jp",
+      "descHref": "",
+      "category": "ma",
+      "resolvedUrl": "https://ma-succeed.jp/content/news/pr/8j37-nu4xs",
+      "img": "",
+      "summary": ""
+    },
+    {
+      "title": "M&amp;Aキャピタルパートナーズ、「忘年会・居酒屋の利用実態とM&amp;Aによる事業承継に関する意識調査」の結果を発表 - 日本経済新聞",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB6cnhwblhuUGNLMl9HdEZVUTlOcHpMVlNwTXd3ZDNZQkR2RjFyRWZ0dU5FRmJyai1pbXpnNFZrcHVieW8tUHNPZG54TXp0RDhnMjlsOXlpWHp2NTVJQmZqblN2b1lmRnM4a3BBNg?oc=5",
+      "pubDate": "Fri, 25 Dec 2026 03:19:10 GMT",
+      "source": "日本経済新聞",
+      "sourceUrl": "https://www.nikkei.com",
+      "descHref": "",
+      "category": "ma",
+      "resolvedUrl": "https://www.nikkei.com/article/DGXZRSP717232_V21C26A2000000/",
+      "img": "https://article-image-ix.nikkei.com/https%3A%2F%2Fimgix-proxy.n8s.jp%2FDSXZQO4089933025122026000000-1.jpg?auto=compress&bg=FFFF&crop=focalpoint&fit=crop&fm=jpg&h=630&upscale=false&w=1200&s=49f5ef5209f802b18ef9fadca7dc1829",
+      "summary": "【プレスリリース】発表日:2026年12月25日【忘年会・居酒屋の利用実態とM&Aに関する意識調査】約7割が行きつけの居酒屋の閉店・撤退を経験 約6割がM&Aによる存続に肯定的〜肯定的な理由、「お気に入りの店が存続することにつながるから」が55.4%と最多〜M&Aキャピタルパートナーズ株式会社（東京都中央区・代表取締役社長 中村悟）は、居酒屋（チェーン居酒屋・個人"
+    },
+    {
+      "title": "NHK紅白歌合戦、大トリは白組「ミセス」 紅組はMISIAさん - 日本経済新聞",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1pOFBmTjBWbC0wdGsySWpyNmNWb3hPSVJyeTA2ZVdCaU9NbnlWRzJlbTFhNllENl94NDJtbXlJTjNCYXZoRFlMZnNsWFo3bkZiR050aWpiQ3VqU3ktNzZtOXhycXNOU0gtU3VmVw?oc=5",
+      "pubDate": "Fri, 25 Dec 2026 03:15:04 GMT",
+      "source": "日本経済新聞",
+      "sourceUrl": "https://www.nikkei.com",
+      "descHref": "",
+      "category": "global",
+      "resolvedUrl": "https://www.nikkei.com/article/DGXZQOUD252Y20V21C26A2000000/",
+      "img": "https://article-image-ix.nikkei.com/https%3A%2F%2Fimgix-proxy.n8s.jp%2FDSXZQO4089850025122026000000-1.jpg?auto=compress&bg=FFFF&crop=focalpoint&fit=crop&fm=jpg&fp-x=0.68&fp-y=0.44&h=630&w=1200&s=5c12eaca9430ab9ae0bace489f2d32d0",
+      "summary": "NHKは25日、大みそかに放送する第77回紅白歌合戦の曲順を発表した。出場者の最後を飾る大トリは、白組のロックバンド「Mrs. GREEN APPLE（ミセスグリーンアップル）」が務め、「大みそか紅白スペシャルメドレー2026」を歌う。紅組のトリはMISIAさん。オープニングは、ミセスや「=LOVE（イコールラブ）」、「M!LK」「モナキ」ら"
+    },
+    {
+      "title": "人事、BlueMeme - 日本経済新聞",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB0N3VOcnlnel9USGdKMXJFRnY5QWFNVHAtRE5IOUo4WFE2UmR4TE43WEg5OW10R2kwUjBQOXUyUEhCOHMwZHU4TS1WWl92NC1ZVkt2X3hNblJUSXdzN3lBTW45YUZNeDM4UW82VQ?oc=5",
+      "pubDate": "Fri, 25 Dec 2026 03:10:55 GMT",
+      "source": "日本経済新聞",
+      "sourceUrl": "https://www.nikkei.com",
+      "descHref": "",
+      "category": "global",
+      "resolvedUrl": "https://www.nikkei.com/article/DGXZTSJD60101_V21C26A2000000/",
+      "img": "https://www.nikkei.com/.resources/k-components/rectangle.rev-d54ea30.png",
+      "summary": "（12月24日）退"
+    },
+    {
+      "title": "人事、GMOフィナンシャルゲート - 日本経済新聞",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1MTEN3ZWFWTXU0R1pPdUZyX09xYU82Ny1oa3l2SUFPeTBZdmg2Y2pCczUwRnpla1VzVDN3eG50elN5ajNQUGt6Zm55UDFGWEp6NXo3ZlVobzhPX0w4S0dBZ1J0WHZjZm5DRlFSdw?oc=5",
+      "pubDate": "Fri, 25 Dec 2026 03:10:13 GMT",
+      "source": "日本経済新聞",
+      "sourceUrl": "https://www.nikkei.com",
+      "descHref": "",
+      "category": "global",
+      "resolvedUrl": "https://www.nikkei.com/article/DGXZTSJD60201_V21C26A2000000/",
+      "img": "",
+      "summary": ""
+    },
+    {
+      "title": "アライドテレシス、10G/100Gイーサネット対応のユニファイド・マネージメント・スイッチなどをリリース - 日本経済新聞",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBFLVpRNWNDUDRGQ2lFUkxOM2FqZnladW5UMTVQTDJJWUVmZzJBNGtSRmYxUEE1eUxtb0tXU1h6N0dQb0lhaUxtcDh6T3BkaEhaS2VIb3pRUGV6QlNveHdPeU0wS0pxY3BFMWxINA?oc=5",
+      "pubDate": "Fri, 25 Dec 2026 03:01:44 GMT",
+      "source": "日本経済新聞",
+      "sourceUrl": "https://www.nikkei.com",
+      "descHref": "",
+      "category": "global",
+      "resolvedUrl": "https://www.nikkei.com/article/DGXZRSP717230_V21C26A2000000/",
+      "img": "https://article-image-ix.nikkei.com/https%3A%2F%2Fimgix-proxy.n8s.jp%2FDSXZQO4089823025122026000000-1.jpg?auto=compress&bg=FFFF&crop=focalpoint&fit=crop&fm=jpg&h=630&upscale=false&w=1200&s=d0efc4f8951e9915a44cf82f9e4be230",
+      "summary": "【プレスリリース】発表日:2026年12月25日増大する通信トラフィックへの対応とネットワーク管理の効率化を支援する10G/100G対応スイッチとAlliedWare Plus（AW+）の機能拡張をリリース〜高速・大容量ネットワークの構築からWi-Fiの安定運用まで〜アライドテレシス株式会社（本社 : 東京都品川区、代表取締役社長 : サチエ オオシマ）は、10G/100Gイーサネットに"
+    },
+    {
+      "title": "「モンスト」のグローバル版「STRIKE WORLD」のゲームプレイやRPG要素が大幅リニューアル！年度内の全世界展開も視野に - Gamer",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1DQ1NaS0c1czlVeEVtRFY0aEI3RkFkN25kc0dqc1ZxRm5VQk8zaTlmS3lXdGlGSjZGejBKVWMyYXFEYmJiOG8yeUtPVDRiV1hJenhjZw?oc=5",
+      "pubDate": "Fri, 25 Dec 2026 02:59:00 GMT",
+      "source": "Gamer",
+      "sourceUrl": "https://www.gamer.ne.jp",
+      "descHref": "",
+      "category": "global",
+      "resolvedUrl": "https://www.gamer.ne.jp/news/202612250014/",
+      "img": "",
+      "summary": ""
+    },
+    {
+      "title": "人事、マツダ - 日本経済新聞",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBKNDZjMU40aTB5ZTZwS0U4U256alhwdEhsLUo2emM0MUI1UXNoNFhxaTd0V3ZTQ1BGaTNob0NwUjBpOS1iUzVOOFJDakRfeUd0SFV6WDBOaUt4Rl9XT0JOWDNYU0c4U3ZIc2dUQg?oc=5",
+      "pubDate": "Fri, 25 Dec 2026 02:39:50 GMT",
+      "source": "日本経済新聞",
+      "sourceUrl": "https://www.nikkei.com",
+      "descHref": "",
+      "category": "global",
+      "resolvedUrl": "https://www.nikkei.com/article/DGXZTSJH60301_V21C26A2000000/",
+      "img": "https://www.nikkei.com/.resources/k-components/rectangle.rev-d54ea30.png",
+      "summary": "（2027年1月1日）クルマ開発本部領域長、上野正樹▽車両実研、作村雅之▽先進安全車両開発、平井浩司▽品質保証、松岡龍R&D革新本部主査（品質本部品質保証）佐道淳志▽同本部シニアエキスパート"
+    },
+    {
+      "title": "人事、プロテリアル - 日本経済新聞",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9vUVNNcDVab2JnRFNKTmRTQ1hLUi1meWdQUXlHNFdxZVoxSkp1VnF6a0NTWk4teGpvYWF3cG40V2dYM2s0TW9QZ21acTdiZ254UTZqNXZXdTRBOVRYMk1LRDEzWTZuSG5CU0FJQg?oc=5",
+      "pubDate": "Fri, 25 Dec 2026 02:39:48 GMT",
+      "source": "日本経済新聞",
+      "sourceUrl": "https://www.nikkei.com",
+      "descHref": "",
+      "category": "global",
+      "resolvedUrl": "https://www.nikkei.com/article/DGXZTSJA60401_V21C26A2000000/",
+      "img": "https://www.nikkei.com/.resources/k-components/rectangle.rev-d54ea30.png",
+      "summary": "（2027年1月1日）航空&産業アロイSBU特殊鋼事業部工具鋼セグメント営業、工具鋼セグメント長黒田克典▽パワー&エレクトロニクスマテリアルSBU電子部品セグメント営業（営業本部中日本支社パワーエレクトロニクス営業兼西日本支社パワーエレクトロニクス営業）鏑木徹〔営業本部〕中日本支社特殊鋼営業、三神光二▽同パワー&エレクトロニクスマテリアル営業、冨田英一郎▽西日本支社パワ"
+    },
+    {
+      "title": "人事、大同特殊鋼 - 日本経済新聞",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBCbTI2NmtXTFczNUZOdGVKNl94cXFWZ1RvVXUwR0ZyNlRCc014SnNybU1VRXB5UHVmVDFucHlHRTFNaXhBT0gtSTdvVmtFWnVOYnpCaURIS2RtYlhBZFVUSDZ1UjJOdlg3Zmo1Qw?oc=5",
+      "pubDate": "Fri, 25 Dec 2026 02:39:47 GMT",
+      "source": "日本経済新聞",
+      "sourceUrl": "https://www.nikkei.com",
+      "descHref": "",
+      "category": "global",
+      "resolvedUrl": "https://www.nikkei.com/article/DGXZTSJA60501_V21C26A2000000/",
+      "img": "https://www.nikkei.com/.resources/k-components/rectangle.rev-d54ea30.png",
+      "summary": "（2027年1月1日）IT統括部担当兼IT統括部長（IT企画部担当）常務執行役員狩野隆D"
+    },
+    {
+      "title": "人事、ルネサンス - 日本経済新聞",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBmQlNhSVdaQWhVSFI1a0ZIZmMzLXpjenh0blJPYXpjLWxWa2VVb2EteVpxcGxwSDEyUW5EbXFLekdjVDJOWW9yWEQ1VllqSHpwcUxhbmxMVS1YWlprOFp6dFhvbVhzVTZUOUdHaw?oc=5",
+      "pubDate": "Fri, 25 Dec 2026 02:39:02 GMT",
+      "source": "日本経済新聞",
+      "sourceUrl": "https://www.nikkei.com",
+      "descHref": "",
+      "category": "global",
+      "resolvedUrl": "https://www.nikkei.com/article/DGXZTSJJ60101_V21C26A2000000/",
+      "img": "https://www.nikkei.com/.resources/k-components/rectangle.rev-d54ea30.png",
+      "summary": "（2027年1月1日）アクティブエイジング本部長（アクティブエイジング）常務執行役員シナプソロジー研究所長鈴木有加里▽新規事業推進室長（ヘルスケア事業本部長）常務執行役員武藤亮夫▽執行役員ホームフィットネス事業本部副本部長（常務執行役員スポーツクラブ事業統括本部副本部長兼第3営業）落合浩二▽スポーツクラブ事業統括本部健康経営共創部管掌（健康ソリューション部管掌）執行役員熊坂克哉▽第3営業兼スポー"
+    },
+    {
+      "title": "人事、アイチコーポレーション - 日本経済新聞",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9RX2VyUFhxQUx5VnJscy1XNjk5d0dlcnRObEk0Q3JrdGQwUlg4YVVHZngwTFJCQTIyVVBfeXNwRjBKNUhsZFRPQ3BwTzZ5U3RXVndrbjZ0UUtMbFMwMXlvVW9jWW1fMEZBOXFtag?oc=5",
+      "pubDate": "Fri, 25 Dec 2026 02:39:02 GMT",
+      "source": "日本経済新聞",
+      "sourceUrl": "https://www.nikkei.com",
+      "descHref": "",
+      "category": "global",
+      "resolvedUrl": "https://www.nikkei.com/article/DGXZTSJF60101_V21C26A2000000/",
+      "img": "",
+      "summary": ""
+    },
+    {
+      "title": "人事、ファインシンター - 日本経済新聞",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5aa0tBNk8td3FkZDRLblo3SGZCamRrdFprM0NpdGdCYnNxVXUxNm5YbEhJak9wNk01NFg5WTRYR1ZOTy1kYzhtWWswWG5WdFZqTFZHSjZqVFRtMjNiUHpJR1pvWklLdEJZX3FLTg?oc=5",
+      "pubDate": "Fri, 25 Dec 2026 02:38:57 GMT",
+      "source": "日本経済新聞",
+      "sourceUrl": "https://www.nikkei.com",
+      "descHref": "",
+      "category": "global",
+      "resolvedUrl": "https://www.nikkei.com/article/DGXZTSJH60201_V21C26A2000000/",
+      "img": "",
+      "summary": ""
+    },
+    {
+      "title": "人事、愛知製鋼 - 日本経済新聞",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9scHI1RmNyTmR4VjlXYWJZd0Q3WTJwVVdmLTdWU25JMWwwSnN6V2FDZG5CZ1lfb3VXNF9BbU40ZjF0d2ZHV3lVQVNEQXl5cVhPWmNVaGM0NGJycFhJV0FZeUdSbEVRRnJfRkE5Vw?oc=5",
+      "pubDate": "Fri, 25 Dec 2026 02:38:54 GMT",
+      "source": "日本経済新聞",
+      "sourceUrl": "https://www.nikkei.com",
+      "descHref": "",
+      "category": "global",
+      "resolvedUrl": "https://www.nikkei.com/article/DGXZTSJA60201_V21C26A2000000/",
+      "img": "",
+      "summary": ""
+    },
+    {
+      "title": "人事、オートバックスセブン - 日本経済新聞",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFA2bF9mU19pS212NUVYNjNRUkhydTBNUkwxWVh2OE1xc0pCN18welp0VVFkaVdRM2h2MXBmeTJ3RFgwa2VFczRtMnRSWHR1cVpZc1VMaVdXU3NoUTYzZkJIQzdXdUsxQ1dsNVRwTw?oc=5",
+      "pubDate": "Fri, 25 Dec 2026 02:38:24 GMT",
+      "source": "日本経済新聞",
+      "sourceUrl": "https://www.nikkei.com",
+      "descHref": "",
+      "category": "global",
+      "resolvedUrl": "https://www.nikkei.com/article/DGXZTSJR60101_V21C26A2000000/",
+      "img": "https://www.nikkei.com/.resources/k-components/rectangle.rev-d54ea30.png",
+      "summary": "（2027年4月1日）南日本事業部長（オートバックス中部販売取締役愛知カンパニー社長）浅野光昭▽デジタル事業部長（ネット事業部長）柳川恵市▽北海道運営、中野寛士▽東京・千葉運営、辻智浩▽北関東運営（東京・千葉運営）竹野健二▽阪奈和運営、平井真由▽九州運営、馬場良介▽オートバックス事業戦略（九州運営）東卓宏▽フリート営業、岩本幸英▽商品企画兼カスタム&ブランド推進（カーライフ商品）千葉泉穂"
+    },
+    {
+      "title": "人事、長大 - 日本経済新聞",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB4Y3JxeEtvWnpmWEhfMGd4SVM2bzNVa1lqbDFTa0E1bU5XQ3NNeU1KNGpBeWVNQlBMOFJTTVd5clM5VlhiWF80ZnV1dV9BR1FCeHRhTkhmZVVGZFdUTFF3OVVxekpRVHYyQXZmZA?oc=5",
+      "pubDate": "Fri, 25 Dec 2026 02:38:19 GMT",
+      "source": "日本経済新聞",
+      "sourceUrl": "https://www.nikkei.com",
+      "descHref": "",
+      "category": "global",
+      "resolvedUrl": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB4Y3JxeEtvWnpmWEhfMGd4SVM2bzNVa1lqbDFTa0E1bU5XQ3NNeU1KNGpBeWVNQlBMOFJTTVd5clM5VlhiWF80ZnV1dV9BR1FCeHRhTkhmZVVGZFdUTFF3OVVxekpRVHYyQXZmZA?oc=5",
+      "img": "",
+      "summary": ""
+    },
+    {
+      "title": "人事、三菱自動車 - 日本経済新聞",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB1YTdENkJGWHZtQ0dYbXp6RW0zUGllelhkclVUd29DVzBZY08tcWw4NGsya1JKYi0tZDRiREpCenJvOHZRRGxGNHkxd1pObTdVOUdXRHpkWWszUXZnVWtrc1diZ2c2c0lhTTV5bg?oc=5",
+      "pubDate": "Fri, 25 Dec 2026 02:38:18 GMT",
+      "source": "日本経済新聞",
+      "sourceUrl": "https://www.nikkei.com",
+      "descHref": "",
+      "category": "global",
+      "resolvedUrl": "https://www.nikkei.com/article/DGXZTSJH60101_V21C26A2000000/",
+      "img": "",
+      "summary": ""
+    },
+    {
+      "title": "ジェトロ、インドのプネにミッション派遣、3大学を訪問、日本企業と学生・教育機関との接点創出 - ジェトロ（日本貿易振興機構）",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE16ZTdGdERtQ3BRM1JqRUZzWWJ1TmVwUGFFY2JTVk10OTlJM2ozT25rZFBoRFFseWJNVktyekJVZktKMk03TkIxUGNuTEtoeUhsWnRkcGtlNjZBZHFGRk10Y2xqNWFzVzBiTGl0dUd3?oc=5",
+      "pubDate": "Fri, 25 Dec 2026 02:35:44 GMT",
+      "source": "ジェトロ（日本貿易振興機構）",
+      "sourceUrl": "https://www.jetro.go.jp",
+      "descHref": "",
+      "category": "global",
+      "resolvedUrl": "https://www.jetro.go.jp/biznews/2026/12/1d77d32fc717ce4e.html",
+      "img": "",
+      "summary": ""
+    },
+    {
+      "title": "フィジカルAIに特化した「ヒューマノイド・サミット」が米シリコンバレーで開催(米国) | ビジネス短信 - ジェトロ（日本貿易振興機構）",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBEV3BoR0xzdFlMa3N2X196TnJYaE1mOXVnaDhZUEViRmFlREFpbncyazQ3emVybVBEUHhUSFMxLWFjVEs3a3h0b3pjTEh4ZnAwMTBiSkY2YzU4S3pTZWtjNEY5QWN6N1E2dGdtZUtR?oc=5",
+      "pubDate": "Fri, 25 Dec 2026 02:35:44 GMT",
+      "source": "ジェトロ（日本貿易振興機構）",
+      "sourceUrl": "https://www.jetro.go.jp",
+      "descHref": "",
+      "category": "global",
+      "resolvedUrl": "https://www.jetro.go.jp/biznews/2026/12/af3a55352e746b7b.html",
+      "img": "",
+      "summary": ""
+    },
+    {
+      "title": "ハノイで「ベトナム・日本・オーストラリアフォーラム2026」開催(ベトナム、日本、オーストラリア) | ビジネス短信 - ジェトロ（日本貿易振興機構）",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1NQ2FLTGU1VDdHNUctT1ZNakg1RVp5N21TYmphUC1hYU9odFhTRkJVdzBTWS1FZ0lOeVRNMS1mRll4amN0RmlFLXlSX0FoQlB2LUxCdXlnUXRIc01tNnltYUU1Wmw0ZWV0M1Y5ZzJR?oc=5",
+      "pubDate": "Fri, 25 Dec 2026 02:35:44 GMT",
+      "source": "ジェトロ（日本貿易振興機構）",
+      "sourceUrl": "https://www.jetro.go.jp",
+      "descHref": "",
+      "category": "global",
+      "resolvedUrl": "https://www.jetro.go.jp/biznews/2026/12/7cbc980450c517c6.html",
+      "img": "",
+      "summary": ""
+    },
+    {
+      "title": "日EUの生命科学・医療分野での研究協力・ビジネス連携に関する説明会が開催(日本、EU) | ビジネス短信 - ジェトロ（日本貿易振興機構）",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9LVnlzWGR3ODNOUVZzaTM3Z3VNMWtXaWlJR0hhX21JTlMxTjNwZUkya1ZtTW9fd0liRTV4UXQ2NDc0ckYyUDhOUmUwRE00ekFVM1JIY3hnYkljSGc5NEVRVV9URVdEd2ZaNGNpVWhR?oc=5",
+      "pubDate": "Fri, 25 Dec 2026 02:35:44 GMT",
+      "source": "ジェトロ（日本貿易振興機構）",
+      "sourceUrl": "https://www.jetro.go.jp",
+      "descHref": "",
+      "category": "global",
+      "resolvedUrl": "https://www.jetro.go.jp/biznews/2026/12/5b71d69bae81b3ad.html",
+      "img": "",
+      "summary": ""
+    },
+    {
+      "title": "ラゴス国際見本市のジャパンパビリオンで「Super Japan」開催、来場者は延べ4万6,000人超(日本、ナイジェリア) | ビジネス短信 - ジェトロ（日本貿易振興機構）",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBXNXhQbkFuOE81V2JMU1BET2xpSmc2TjNPRDZfdVVSSnpRczVvbmxwV1c4NHJkN2NLblpNUmRTRXVyN1d1QkZRTS01MDY3UHRTRlVGckltMzVmbjZUQVMyZVYteWx6bkpVaWhhaW1n?oc=5",
+      "pubDate": "Fri, 25 Dec 2026 02:35:44 GMT",
+      "source": "ジェトロ（日本貿易振興機構）",
+      "sourceUrl": "https://www.jetro.go.jp",
+      "descHref": "",
+      "category": "global",
+      "resolvedUrl": "https://www.jetro.go.jp/biznews/2026/12/c45190225e1e9ff4.html",
+      "img": "",
+      "summary": ""
+    },
+    {
+      "title": "イラク首相が1月7日から来日、高市首相と首脳会談へ 政府決定 - 日本経済新聞",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBHNThMQW5yd1dLdUllZnVIbkI0YjRKdWg1MVA1VWM1dnhfMzVjUjBqRG9sZXNBWlREV0JORFFtQ1JCYmNhaDZlTDJzallKalkyOE01OWh6T0RDOG5tVF9MYjVhTmVWQW91TkhXMw?oc=5",
+      "pubDate": "Fri, 25 Dec 2026 02:32:29 GMT",
+      "source": "日本経済新聞",
+      "sourceUrl": "https://www.nikkei.com",
+      "descHref": "",
+      "category": "global",
+      "resolvedUrl": "https://www.nikkei.com/article/DGXZQOUA251ST0V21C26A2000000/",
+      "img": "https://article-image-ix.nikkei.com/https%3A%2F%2Fimgix-proxy.n8s.jp%2FDSXZQO4089361025122026000000-1.jpg?auto=compress&bg=FFFF&crop=focalpoint&fit=crop&fm=jpg&fp-x=0.4&fp-y=0.61&h=630&w=1200&s=5a8fb87d13d27da9e6f8f6eaba19ca10",
+      "summary": "政府は25日、イラクのザイディ首相が2027年1月7〜8日の日程で来日すると発表した。イラクの首相が日本を訪れるのは18年4月以来、およそ9年ぶりとなる。高市早苗首相との会談を予定する。木原稔官房長官は25日の"
+    },
+    {
+      "title": "MLB:田口麗斗、レンジャーズとマイナー契約 ヤクルトから戦力外 - 日本経済新聞",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5ZZW1VYklKV3g2bXJlR0tpOTg1di1ZUFJncjg2OTRHS3dSQzJ0bnFVTFdHRUFsM3RsejBoeTZONWdFNHU3c0VGdWNYSXFJZ3JsVFZwNEZvZVRjZGxOZHhyN21ZZURIMWJsWE1aOA?oc=5",
+      "pubDate": "Fri, 25 Dec 2026 02:30:12 GMT",
+      "source": "日本経済新聞",
+      "sourceUrl": "https://www.nikkei.com",
+      "descHref": "",
+      "category": "global",
+      "resolvedUrl": "https://www.nikkei.com/article/DGXZQOKC251UR0V21C26A2000000/",
+      "img": "https://article-image-ix.nikkei.com/https%3A%2F%2Fimgix-proxy.n8s.jp%2FDSXZQO4089408025122026000000-2.jpg?auto=compress&bg=FFFF&fill=blur&fit=fill&fm=jpg&h=630&upscale=false&w=1200&s=0867e651697017b5ba33e0d77ba69fa8",
+      "summary": "【ロサンゼルス=共同】プロ野球ヤクルトから戦力外通告を受けた田口麗斗投手（31）が米大リーグ、レンジャーズにマイナー契約で入団することが25日までに分かった。田口が現在プレーしているプエルトリコのウインターリーグの球団が公式インスタグラムで発表した。田"
+    },
+    {
+      "title": "ニューウェルブランズ・ジャパン、コールマンがスクエア型バックパック「シールドII」シリーズ5種を発売 - 日本経済新聞",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1UUi1UdXJxWk9XRlhpa09VdGc4Q3B4bVd6bUhlMlRJeTFsY3g4Y3VpZVpPcWE2RVU5YS1HUm0wbE10RjJyOHZ3RTRoRnpRTlJwTFhQLXh0UFcwdld5TllrdlRoWElCSndsR1dwTw?oc=5",
+      "pubDate": "Fri, 25 Dec 2026 02:25:12 GMT",
+      "source": "日本経済新聞",
+      "sourceUrl": "https://www.nikkei.com",
+      "descHref": "",
+      "category": "global",
+      "resolvedUrl": "https://www.nikkei.com/article/DGXZRSP717224_V21C26A2000000/",
+      "img": "https://article-image-ix.nikkei.com/https%3A%2F%2Fimgix-proxy.n8s.jp%2FDSXZQO4089516025122026000000-1.jpg?auto=compress&bg=FFFF&crop=focalpoint&fit=crop&fm=jpg&h=630&upscale=false&w=1200&s=b3321a2a5d168d483bc9dc64faaa920d",
+      "summary": "【プレスリリース】発表日:2026年12月25日コールマン、スクエア型バックパック「シールドII」シリーズ5種を発売定番シリーズをアップデートし、2027年1月より展開！※参考画像（1）は添付の関連資料を参照ニューウェルブランズ・ジャパン合同会社コールマン事業部（本社 : 東京都港区、社長 : マーク・パンサール、以下、コールマン）は、通勤・通学に便利な定番のスクエア型バックパックを"
+    },
+    {
+      "title": "バンダイナムコフィルムワークス、情報発信サイト「Bandai Namco Filmworks EYE」を正式オープン - 日本経済新聞",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBBb0hlM2VkeVphb2xER0cyMXdmNU1ITEFrUjBMbGtqTU1ERFVLMGk0SnhBdkxRaF80QksyUTRwMEwwdlhTODFjVTNwU1dLcUdJQlNOaG93bC0wN2RQOUFESkhrVW1kb3hNcGdZag?oc=5",
+      "pubDate": "Fri, 25 Dec 2026 02:25:07 GMT",
+      "source": "日本経済新聞",
+      "sourceUrl": "https://www.nikkei.com",
+      "descHref": "",
+      "category": "global",
+      "resolvedUrl": "https://www.nikkei.com/article/DGXZRSP717225_V21C26A2000000/",
+      "img": "https://article-image-ix.nikkei.com/https%3A%2F%2Fimgix-proxy.n8s.jp%2FDSXZQO4089515025122026000000-1.png?auto=compress&bg=FFFF&crop=focalpoint&fit=crop&fm=jpg&h=630&upscale=false&w=1200&s=6f22e0f82d79bf27a9a3be113613ea26",
+      "summary": "【プレスリリース】発表日:2026年12月25日バンダイナムコフィルムワークスの新たな情報発信サイト「Bandai Namco Filmworks EYE」12月25日正式オープン！株式会社バンダイナムコフィルムワークス［住所 : 東京都杉並区、代表取締役社長 : 河野 聡］は、これまで運営してきた情報サイト「V-STORAGE（ビー・ストレージ）」の役割を継承するとともに、より分かり"
+    },
+    {
+      "title": "消費税減税の農家・外食支援に88億円 26年度予備費の支出決定 - 日本経済新聞",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBwYVpvRzlVOUc5MVZtTUtEX2xQUU11eWtna01NSjJDOFNfcndZZnFtOTI5TGVaWlc1NE1EVG5zY0l1RW5xcDRLTHRvM2pGdHVXOVYzaUZTMlpibF9SMTdHUFBPYndjY09MdGRENg?oc=5",
+      "pubDate": "Fri, 25 Dec 2026 02:23:25 GMT",
+      "source": "日本経済新聞",
+      "sourceUrl": "https://www.nikkei.com",
+      "descHref": "",
+      "category": "global",
+      "resolvedUrl": "https://www.nikkei.com/article/DGXZQOUA2517N0V21C26A2000000/",
+      "img": "https://article-image-ix.nikkei.com/https%3A%2F%2Fimgix-proxy.n8s.jp%2FDSXZQO4089332025122026000000-1.jpg?auto=compress&bg=FFFF&crop=focalpoint&fit=crop&fm=jpg&h=630&w=1200&s=3786e25aa33d326e9e15aa721ef08deb",
+      "summary": "政府は25日、飲食料品の消費税減税で影響を受ける外食産業や農林漁業者の支援に向けて、2026年度の予備費から88億円支出することを閣議決定した。このうち外食の飲食代の7%程度分を割り引けるクーポン券の発行支援に、48億円を充てる。食料品の消費税減税で外食は店内飲食の税率が10%の一方、持ち帰りは1%と税率差が"
+    },
+    {
+      "title": "東急建設、近畿地方整備局発注工事において配筋AI自動検査システム「Sma-Easy」を現場試行 - 日本経済新聞",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE91cFR3bXFzTVlGNVg2VW9LLXpock5RQ2YzandyU2Zsbm1TMkpvY216YzhaeXpyZUhNUmJsam93MzZfVk9sem8zUk1lSXJRVGMxdjNZeEVNVm4yMGxqNFgxMXhNd08yNTMtMnNCRg?oc=5",
+      "pubDate": "Fri, 25 Dec 2026 02:19:13 GMT",
+      "source": "日本経済新聞",
+      "sourceUrl": "https://www.nikkei.com",
+      "descHref": "",
+      "category": "global",
+      "resolvedUrl": "https://www.nikkei.com/article/DGXZRSP717221_V21C26A2000000/",
+      "img": "https://article-image-ix.nikkei.com/https%3A%2F%2Fimgix-proxy.n8s.jp%2FDSXZQO4089471025122026000000-1.jpg?auto=compress&bg=FFFF&crop=focalpoint&fit=crop&fm=jpg&h=630&upscale=false&w=1200&s=3f92a6acff5c8265ab8a4ad2d441cd0c",
+      "summary": "【プレスリリース】発表日:2026年12月25日配筋AI自動検査システム「Sma-Easy」（スマイージ）を現場試行－ 近畿地方整備局発注工事で配筋検査立会業務の効率改善30%を実現 －東急建設株式会社（本社 : 東京都渋谷区、社長 : 久田浩司、以下「東急建設」）は、近畿地方整備局発注の「国立京都国際会館展示施設増築他建築工事」において、配筋AI自動検査システム「Sma-Easy」（"
+    },
+    {
+      "title": "東京商工リサーチ、2026年7-9月の上場ビジネス・シティホテル「客室単価・稼働率」調査結果を発表 - 日本経済新聞",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1mWHVIZTBLWFFuSlU0a2ZaRnl1YTNFNFllU1NmeU1YSUNFMVZmeTNNTFRMNFhoZGRKeU1HbWVIbEF3OFkza00wYXlPTWN0LS1laUhyTFNlbkQ0aUZTenl6akk2ek13TDJ1b1pfcw?oc=5",
+      "pubDate": "Fri, 25 Dec 2026 02:19:05 GMT",
+      "source": "日本経済新聞",
+      "sourceUrl": "https://www.nikkei.com",
+      "descHref": "",
+      "category": "funding",
+      "resolvedUrl": "https://www.nikkei.com/article/DGXZRSP717219_V21C26A2000000/",
+      "img": "",
+      "summary": ""
+    },
+    {
+      "title": "【海外進出】いーふらん、おたからや台湾6号店「北車公園店（台北車站）」をオープン！台湾全土の交通拠点「台北駅エリア」へ - ニコニコニュース",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5ELV9MeFlzWDA2aGdtcUlRWC1NZzBOMnZPVlMzTG1SNi0zUVg0N0hJU2I2QXAwZDlTWkhDSXBaYlFtbDRsSV9nMkE3eGRFdXdGeHhvSjJZRTA5RUs2OVZvZlhLUW41VkNR?oc=5",
+      "pubDate": "Fri, 25 Dec 2026 02:15:13 GMT",
+      "source": "ニコニコニュース",
+      "sourceUrl": "https://news.nicovideo.jp",
+      "descHref": "",
+      "category": "global",
+      "resolvedUrl": "https://news.nicovideo.jp/watch/nw20175714?news_ref=20_20",
+      "img": "",
+      "summary": ""
+    },
+    {
+      "title": "日産自動車株が一進一退 「トヨタとホンダに出資要請」報道で様子見 - 日本経済新聞",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5qZUdsbm9vUGk1dmFaeExaNFpmWWJKMmRFcVpZaXM1NENoSlVMbVBucHp2MmdUbmRuNFNHc1EtcHJFS0VLdG53bnQwdDhIQ1c3MF92YVp2M0g4SkxtUFFPQlVFQmpNc3hObm9uZw?oc=5",
+      "pubDate": "Fri, 25 Dec 2026 02:03:48 GMT",
+      "source": "日本経済新聞",
+      "sourceUrl": "https://www.nikkei.com",
+      "descHref": "",
+      "category": "funding",
+      "resolvedUrl": "https://www.nikkei.com/article/DGXZQOFL250UO0V21C26A2000000/",
+      "img": "https://article-image-ix.nikkei.com/https%3A%2F%2Fimgix-proxy.n8s.jp%2FDSXZQO4089215025122026000000-1.jpg?auto=compress&bg=FFFF&crop=focalpoint&fit=crop&fm=jpg&h=630&w=1200&s=1bf4eba556713a9153ab911c522ed952",
+      "summary": "（9時30分、プライム、コード7201）日産自が前日終値（288円20銭）を挟んで一進一退となっている。日本経済新聞電子版は23日、「経営再建中の日産自はホンダ（7267）に続き、トヨタ（7203）とも提携交渉に入った」と報じた。日産自は両社に出資を"
+    },
+    {
+      "title": "半導体競争を展望 7日にNikkei Asia がウェビナー - 日本経済新聞",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9ub1ZQVVFuSGxKSjhEMHBLSXJaVnUzNUZuT0xybHZ0N0FlczZUMnU2VHE3bWRnamFjVkJIMHhGczRidXFiSWFIeTg2blZlS2V4ZGlIdHh1eGpvaTVPdW1SQ1JldEVkMmVtaTJpbg?oc=5",
+      "pubDate": "Fri, 25 Dec 2026 02:00:00 GMT",
+      "source": "日本経済新聞",
+      "sourceUrl": "https://www.nikkei.com",
+      "descHref": "",
+      "category": "global",
+      "resolvedUrl": "https://www.nikkei.com/article/DGXZQOCB104ZO0Q6A211C2000000/",
+      "img": "",
+      "summary": ""
+    },
+    {
+      "title": "リース事業協会、11月のリース統計を発表 - 日本経済新聞",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBJeVdBUzl0UE5mS0UxeHpRak5pTUx6OFF0YnZDbXNQeXVSZVExbGR6bDRSY0o3VXhVZEg4aDhqU2Z5WDBqQ200VDF6NFVZTHlqaEtLdzU1RWpKSVVGN3NVZEt5eWpXXzVaT0V6aQ?oc=5",
+      "pubDate": "Fri, 25 Dec 2026 01:53:02 GMT",
+      "source": "日本経済新聞",
+      "sourceUrl": "https://www.nikkei.com",
+      "descHref": "",
+      "category": "global",
+      "resolvedUrl": "https://www.nikkei.com/article/DGXZRSP717215_V21C26A2000000/",
+      "img": "https://www.nikkei.com/.resources/k-components/rectangle.rev-d54ea30.png",
+      "summary": "【プレスリリース】発表日:2026年12月25日リース統計(2026年11月)2026年11月のリース取扱高は3,463億円、前年同月比1.9%減、4ヵ月連続の減少となった。機種別にみると、事務用機器（1.5%増）、輸送用機器（1.0%増）、医療機器（4.6%増）がそれぞれ増加した。一方で、情報通信機器（4.0%減）、産業機械（3.2%減）、工作機械（1.1%減）、土木建設機械（5.3"
+    },
+    {
+      "title": "銀座コージーコーナー、2027年の干支の未（ひつじ）に縁起物などをデザインした焼菓子ギフト4品を年末年始限定販売 - 日本経済新聞",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5VYlF3UHl4RjY5RDFkMHRmbW9OeTlOR3dBQkRQVDFCa3huMGtHM2MwaTlHcGVRWEhQTW1CUFZJTlVlaFlyUC1pSFV4NUJTY0Q0N3FJOWd0SUg1TF9LVXM0V0ZvOFQxTHhtR3RUTg?oc=5",
+      "pubDate": "Fri, 25 Dec 2026 01:47:52 GMT",
+      "source": "日本経済新聞",
+      "sourceUrl": "https://www.nikkei.com",
+      "descHref": "",
+      "category": "global",
+      "resolvedUrl": "https://www.nikkei.com/article/DGXZRSP717212_V21C26A2000000/",
+      "img": "https://article-image-ix.nikkei.com/https%3A%2F%2Fimgix-proxy.n8s.jp%2FDSXZQO4089230025122026000000-1.png?auto=compress&bg=FFFF&crop=focalpoint&fit=crop&fm=jpg&h=630&upscale=false&w=1200&s=00636076738558eb01c961e596274d06",
+      "summary": "【プレスリリース】発表日:2026年12月25日干支の未をデザインした、\"メェ〜\"でたい 焼菓子が登場！オリジナル保冷バッグ入り福袋や招き猫デザインなど多彩にラインアップ新春限定焼菓子ギフト4品を、12月26日頃から販売株式会社銀座コージーコーナー＜代表取締役社長 庄野和彦 東京都中央区＞は、2026年12月26日（土）頃から、全国の店舗（※）で新春限定焼菓子ギフト4品を販売します。"
+    },
+    {
+      "title": "「小型化の壁」を超える日本の精密技術 欧州エレクトロニクス市場に挑む - ジェトロ（日本貿易振興機構）",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5CeVdoZkluUWtDY0N4V1Bad1Y4SUh2bEtZdzFqamk1OFRaSWpwMUlpR282TnZnX290SjZSa2duX0dzY1VUblhpR3pnd0xZT19OTXNEamUteHZLQ3BGZURhUjQ1QnV3cGdMVHR2T2hyX01sVUk?oc=5",
+      "pubDate": "Fri, 25 Dec 2026 01:47:48 GMT",
+      "source": "ジェトロ（日本貿易振興機構）",
+      "sourceUrl": "https://www.jetro.go.jp",
+      "descHref": "",
+      "category": "global",
+      "resolvedUrl": "https://www.jetro.go.jp/tv/internet/2026/12/27087f941d8063ce.html",
+      "img": "",
+      "summary": ""
+    },
+    {
+      "title": "ゴディバ、「ピクミン」とコラボした「ゴディバ meets ピクミン」コレクションを数量・期間限定販売 - 日本経済新聞",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1jS29iQ0ZuRDJTR1VuenJ3LXBKVjVKNGl1X3pNNjlST0NMTXR4TWhaUXhyTkliNnExdDlFb3RCTDN1NDFuQ250dzR2c28tNDhfSWhqZlNOR001dmwtd1NvLWswbk1aY2R5YmxRbw?oc=5",
+      "pubDate": "Fri, 25 Dec 2026 01:41:11 GMT",
+      "source": "日本経済新聞",
+      "sourceUrl": "https://www.nikkei.com",
+      "descHref": "",
+      "category": "global",
+      "resolvedUrl": "https://www.nikkei.com/article/DGXZRSP717211_V21C26A2000000/",
+      "img": "",
+      "summary": ""
+    },
+    {
+      "title": "ジェトロ、新潟でフードテックイベントを開催、ASEANスタートアップ3社と日本企業3社がピッチ - ジェトロ（日本貿易振興機構）",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1meDU2cG00bVNaUmdjODZKOXFjR1c2QzRLbkxLQktKWjJKaHFBSXREVkZldURqVndxa1hlUXN4VklJWG5FODIyckVNTXlBMzl1VDNMdTQzN3Z2QUJ6clFKTTRmVnRHNUVubTZ4NXln?oc=5",
+      "pubDate": "Fri, 25 Dec 2026 01:32:36 GMT",
+      "source": "ジェトロ（日本貿易振興機構）",
+      "sourceUrl": "https://www.jetro.go.jp",
+      "descHref": "",
+      "category": "global",
+      "resolvedUrl": "https://www.jetro.go.jp/biznews/2026/12/aadd0feaae660b80.html",
+      "img": "",
+      "summary": ""
+    },
+    {
+      "title": "第24回広州モーターショー、新エネルギー車が展示車両の6割超、スマート化にも注目(中国) | ビジネス短信 - ジェトロ（日本貿易振興機構）",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5uQzlRclVMQUNXSHZ3SDdjTm5wTjZ0cTRBbk0xR0gzdFhqLUYtYTdLMTd5MTRLZjlaYVBOcmwtZTVWcF94TmVKZkFCdnBqTHVJTzdnQ3ZfamJ2RElDaDZrbm5udjNoSGN1alhKaEp3?oc=5",
+      "pubDate": "Fri, 25 Dec 2026 01:32:36 GMT",
+      "source": "ジェトロ（日本貿易振興機構）",
+      "sourceUrl": "https://www.jetro.go.jp",
+      "descHref": "",
+      "category": "global",
+      "resolvedUrl": "https://www.jetro.go.jp/biznews/2026/12/a07d81d649de2687.html",
+      "img": "",
+      "summary": ""
+    },
+    {
+      "title": "ガイキンド、自動車展示会「オート・ウィーク」開催、10都市同時は初(インドネシア) | ビジネス短信 - ジェトロ（日本貿易振興機構）",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE54UWdTUmRQSUVnY2dDdU9GS2JpcEQyZXpwRWpjVDRTQVFwdUItVXlCVVdoUmpwNF9XNDdBVGFNWG5iVzNremN4dHZpT09CMTNmZWxWamZwUWJQVG9pUnV2ZmxLSXdiVFlLUUFqS2lB?oc=5",
+      "pubDate": "Fri, 25 Dec 2026 01:32:36 GMT",
+      "source": "ジェトロ（日本貿易振興機構）",
+      "sourceUrl": "https://www.jetro.go.jp",
+      "descHref": "",
+      "category": "global",
+      "resolvedUrl": "https://www.jetro.go.jp/biznews/2026/12/1dc0ceeed9613b16.html",
+      "img": "",
+      "summary": ""
+    },
+    {
+      "title": "アフリカビジネスセミナー開催、南部美人が取り組みを紹介(アフリカ) | ビジネス短信 - ジェトロ（日本貿易振興機構）",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1LWkJmOVFPclVCNHdXWWRzZFZzY3JmT0d6d3hQYkx0R0tJYVBKcnBRcXQzWFNCbUtyRDhzSGJxN2gyZElPRlBsVnl0bDduaEpZMWcxNnd5d0s5Ri1VazB3Z2VFZDdoV3JzYmF5Zl9n?oc=5",
+      "pubDate": "Fri, 25 Dec 2026 01:32:36 GMT",
+      "source": "ジェトロ（日本貿易振興機構）",
+      "sourceUrl": "https://www.jetro.go.jp",
+      "descHref": "",
+      "category": "global",
+      "resolvedUrl": "https://www.jetro.go.jp/biznews/2026/12/734c51262919af62.html",
+      "img": "",
+      "summary": ""
+    },
+    {
+      "title": "１０時の注目株＝食品消費減税や海外展開で関心(ウエルスアドバイザー) - Yahoo!ファイナンス",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNbUtpYjdHYmpGc2dVZzJCS2M0VWszWWhxZDJEZ1J5TzZ0d3hKTnQ3bkN2LUt2REwySUNhSS05dzBlQjhtQ1FfYkphbVVBZ05DLXZhdC01RnRsRXBvRVBKUjVwWWNCcDNCS2N4R0ltS1VEbGV0MHN1Rm8tTTZqZEJ3XzREZG9DUEE?oc=5",
+      "pubDate": "Fri, 25 Dec 2026 01:00:36 GMT",
+      "source": "Yahoo!ファイナンス",
+      "sourceUrl": "https://finance.yahoo.co.jp",
+      "descHref": "",
+      "category": "global",
+      "resolvedUrl": "https://finance.yahoo.co.jp/news/detail/df0db953c85eacfce9090ba29de736b67841b7ff",
+      "img": "",
+      "summary": ""
+    },
+    {
+      "title": "北米・欧州に376億円投資、海外事業を拡大／日清オイリオグループ - フードウイークリーWEB",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBqQ1JOS0x0TkhqLUMzWVU3NVdtUUEwNkotYnh2eFpYMmhTajNZZDFUVmpTZVJpNmNVOVNtdTZJVlVEMzJ6NjNFamtWd0xDLW9C?oc=5",
+      "pubDate": "Fri, 25 Dec 2026 00:24:55 GMT",
+      "source": "フードウイークリーWEB",
+      "sourceUrl": "https://f-weeklyweb.com",
+      "descHref": "",
+      "category": "global",
+      "resolvedUrl": "https://f-weeklyweb.com/pickup20261225/",
+      "img": "",
+      "summary": ""
+    },
+    {
+      "title": "名古屋でまたスプレー強盗事件、3日連続 20代男女が被害 - 日本経済新聞",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5MSlZObEFFcXVWU0M2dVVBVkNDOTFVOV91clZMdXJkZWtsajgtQzA2UFZZdHNZN1h6XzdqMUpjSUFIc3huQmJZaHVSbGFDLTR1RDk3M0pWY3BySkN6NDFnanlTcjlHOWdxSFVWZA?oc=5",
+      "pubDate": "Fri, 25 Dec 2026 00:00:00 GMT",
+      "source": "日本経済新聞",
+      "sourceUrl": "https://www.nikkei.com",
+      "descHref": "",
+      "category": "global",
+      "resolvedUrl": "https://www.nikkei.com/article/DGXZQOUD250LB0V21C26A2000000/",
       "img": "",
       "summary": ""
     },
@@ -27,18 +951,6 @@
       "descHref": "",
       "category": "ma",
       "resolvedUrl": "https://www.nikkei.com/article/DGXZQOUC250L40V21C26A2000000/",
-      "img": "",
-      "summary": ""
-    },
-    {
-      "title": "11月の有効求人倍率1.20倍、2カ月ぶり上昇 - 日本経済新聞",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9wSlFuWEQ1S2ZoV2pTMTNac1o1akVUWXFUcTJFVXJkckhDejNRa2xUeWFmVDlmZnIxQlFDYnRxRW5XUTk4UzNFcHhJeDRQQkpLa3h2NVRkOUpMbG1FQjVSazBhWTM4X1JMR3loag?oc=5",
-      "pubDate": "Thu, 24 Dec 2026 23:30:00 GMT",
-      "source": "日本経済新聞",
-      "sourceUrl": "https://www.nikkei.com",
-      "descHref": "",
-      "category": "global",
-      "resolvedUrl": "https://www.nikkei.com/article/DGXZQOUA244UQ0U6A221C2000000/",
       "img": "",
       "summary": ""
     },
@@ -79,30 +991,6 @@
       "summary": ""
     },
     {
-      "title": "光ファイバーとは 最新ニュース・解説 - 日本経済新聞",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1GV1VWZXlzekVEakZYd2g1dGZCeFJ6M1FQekpCUXFwb2dxd2JKOGtiX1JEdjBWSHdSWVFici1WU1NDVnpUWnNPX1BhVTVUZU5RaVFBTFNUN015QQ?oc=5",
-      "pubDate": "Thu, 24 Dec 2026 22:37:45 GMT",
-      "source": "日本経済新聞",
-      "sourceUrl": "https://www.nikkei.com",
-      "descHref": "",
-      "category": "global",
-      "resolvedUrl": "https://www.nikkei.com/topics/22A00124?page=14",
-      "img": "",
-      "summary": ""
-    },
-    {
-      "title": "米軍、クリスマス恒例のサンタクロース追跡 専用サイトで - 日本経済新聞",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE4tSVFpVkwwUVVjTUx4X00wdlo0NWs4RDZYWHFBU2Fqd1ZYdHJpUTA5SWttVHI5cFZlem1nWmppLVIzdTVoUGNsbnNubjY5TFB1VkNqOTdrVmtyN1pVTHduNFlEbTFzWkppWWExNw?oc=5",
-      "pubDate": "Thu, 24 Dec 2026 22:19:23 GMT",
-      "source": "日本経済新聞",
-      "sourceUrl": "https://www.nikkei.com",
-      "descHref": "",
-      "category": "global",
-      "resolvedUrl": "https://www.nikkei.com/article/DGXZQOCB2507R0V21C26A2000000/",
-      "img": "",
-      "summary": ""
-    },
-    {
       "title": "飲食業界のM&amp;Aが過去最多ペース…「コロワイド」440億円が首位、「吉野家」や「サンマルク」など大手の買収が続々 - Infoseek",
       "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE51V2Y3R00wQjN6Q3lQdkVNczRkR0Z5WjlEZm5yM214QzFIMDhmRURsNlp0cjJTZDluR2lzRXJzTDM2OXM5WmFEMks4TVp6Y3FGU2dmajkzSWRpMkplTk05S2t1UQ?oc=5",
       "pubDate": "Thu, 24 Dec 2026 22:15:00 GMT",
@@ -115,16 +1003,16 @@
       "summary": ""
     },
     {
-      "title": "2/17～19 - ニコニコニュース",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1VR1M3SUg4WjF0QVFTb09TTU5Pam9NdHZNYzhQeE02N0ZpLVhUS0JrSERPczhOemtNNHV1WkhYNUlKb0NFT1c1TGxlZVM3S1BOTTFiNmdFR0M3elBvY2x2RjI0bDk3OHU3?oc=5",
-      "pubDate": "Thu, 24 Dec 2026 20:21:14 GMT",
-      "source": "ニコニコニュース",
-      "sourceUrl": "https://news.nicovideo.jp",
+      "title": "日本経済新聞 朝刊 - 日本経済新聞",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOQThWYmZnQ19NcmxCbUlaQUU5Tjd0c1NvYjJuWXNLMHh0YzZYRnhBRXlpRDMzaEZUaVRuVXZrT1pMdFZnZ0Q5WlQyUm4wUGxVMHJpNzlsOTNqVTZaVmtVZkRTMHd1bWx0bklNT2h1MzlsVkx4NjZ6M1Q2NHlfU2hXUmpEanp2Z2NTUnF0UFVFYmUwWDdteG84Q3ozcmN3b0U?oc=5",
+      "pubDate": "Thu, 24 Dec 2026 21:10:06 GMT",
+      "source": "日本経済新聞",
+      "sourceUrl": "https://www.nikkei.com",
       "descHref": "",
       "category": "global",
-      "resolvedUrl": "https://news.nicovideo.jp/watch/nw20174797?news_ref=20_20",
-      "img": "",
-      "summary": ""
+      "resolvedUrl": "https://www.nikkei.com/nkd/company/jinji/article/?scode=1801&ba=1&NewsItemID=NIRKDB20261225NKM0361",
+      "img": "https://assets.nikkei.jp/release/v3.8.13/parts/ds/images/common/icon_ogpnikkei.png",
+      "summary": "日本経済新聞の電子版。日経や日経BPの提供する経済、企業、国際、政治、マーケット、情報・通信、社会など各分野のニュース。ビジネス、マネー、IT、スポーツ、住宅、キャリアなどの専門情報も満載。"
     },
     {
       "title": "ニデック問題、企業統治問う 弁護士が注目した2026年の法務案件 - 日本経済新聞",
@@ -139,6 +1027,18 @@
       "summary": ""
     },
     {
+      "title": "ダイキン、低採算事業の整理前倒し 高橋CFO「1〜2年で判断」 - 日本経済新聞",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5qUWk3YXRQYnZ2bXY3NmlySWpaTWxNWVlHQWlTQmtISWZzUzlRY2U0XzhTZGtOZmRvUU9Bcnc1TFRycm5JYXZqWTZTdnVQUDV1eWFUNE1pcTNQV09iZzVLSUIxX1ZuTk1KanI3bQ?oc=5",
+      "pubDate": "Thu, 24 Dec 2026 20:00:00 GMT",
+      "source": "日本経済新聞",
+      "sourceUrl": "https://www.nikkei.com",
+      "descHref": "",
+      "category": "ma",
+      "resolvedUrl": "https://www.nikkei.com/article/DGXZQOUF123830S6A211C2000000/",
+      "img": "https://article-image-ix.nikkei.com/https%3A%2F%2Fimgix-proxy.n8s.jp%2FDSXZQO4029351014122026000000-2.jpg?auto=compress&bg=FFFF&crop=focalpoint&fit=crop&fm=jpg&fp-x=0.51&fp-y=0.25&h=630&w=1200&s=c192d341d039328c76b4d365523f4953",
+      "summary": "ダイキン工業は低採算事業の売却や撤退を含めた見直しの時期を早める。3年以内に見極める計画だったが、1〜2年で判断する。2029年3月期に自己資本利益率（ROE）を12%まで高める目標達成に向け、収益改善を急ぐ。高橋孝一副社長執行役員最高財務責任者（CFO）が日本経済新聞の取材に対し、方針を明らかにした。「市場から（意思決定が）遅いとの声が多かった」という。ダイキンは5月、31年3月期まで5カ"
+    },
+    {
       "title": "タカラトミー、タイでベイブレード世界大会 東南アジア展開拡大に期待 - 日本経済新聞",
       "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFA5WFhEclBCeUNiZ0dQbUJUX1dldllyaUF0cm5ZSXl3cjRMTmtSZ3lrVDN5T19FdlplRXY0UThneHBlcWVqUW9DdXlOVHFCZnpzNTFiWGRpVUtvczBZcktkeEJwZ0NaeGM1ZlpESw?oc=5",
       "pubDate": "Thu, 24 Dec 2026 20:00:00 GMT",
@@ -151,13 +1051,25 @@
       "summary": ""
     },
     {
+      "title": "星野リゾートが「AI降伏作戦」 星野代表に聞く、ブランド戦略転換の必要性 - 日経ビジネス電子版",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1xWkFXSWtpUEJqdXN4Q0xyUE05NjhJMTdfVTA3VXFVM0ZXOXN4ajFZMk5Fa0c1US1ISnpmZkxDaG5oMjRDaUFFa0E4SGQ3Q2lDOFE4bXdWWFlURWdGeFlMWENRNVpiUXc?oc=5",
+      "pubDate": "Thu, 24 Dec 2026 20:00:00 GMT",
+      "source": "日経ビジネス電子版",
+      "sourceUrl": "https://business.nikkei.com",
+      "descHref": "",
+      "category": "global",
+      "resolvedUrl": "https://business.nikkei.com/atcl/gen/19/00959/122100003/",
+      "img": "https://business.nikkei.com/atcl/gen/19/00959/122100003/fb.jpg",
+      "summary": "インバウンド（訪日外国人）数の変調や人工知能（AI）の進化などを受け、観光業界は「今までとは違う、難しい時代に入っている」と話すのは星野リゾートの星野佳路代表だ。時代の変化を冷静にとらえ、先手を打ち続ける同氏に今後の戦略を聞いた。"
+    },
+    {
       "title": "すかいらーく、博多ラーメンに120億円の高値 300店構想甘くない - 日本経済新聞",
       "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE11N1BmOEMtMXRVZlp3d2JWTnZFSHg3NzhVS1c2Mm1iZ1pyQ2FLT2h0R01pSGdfZWpIWklFVjBFZV9xQktNLW1YY0szRmVxWmVRLTBuUHlhNXdLTFEwRnpKdWxxVkZ4ZEx4ODFyWQ?oc=5",
       "pubDate": "Thu, 24 Dec 2026 19:00:00 GMT",
       "source": "日本経済新聞",
       "sourceUrl": "https://www.nikkei.com",
       "descHref": "",
-      "category": "ma",
+      "category": "funding",
       "resolvedUrl": "https://www.nikkei.com/article/DGXZQOUC075TQ0X01C26A2000000/",
       "img": "https://article-image-ix.nikkei.com/https%3A%2F%2Fimgix-proxy.n8s.jp%2FDSXZQO4029785014122026000000-1.jpg?auto=compress&bg=FFFF&crop=focalpoint&fit=crop&fm=jpg&h=630&w=1200&s=eb0702be2ced5d60547f32659c55379e",
       "summary": "すかいらーくホールディングス（HD）がラーメン事業に乗り出した。博多ラーメンの人気店を約120億円で買収し、2031年度までに国内外で300店を出す計画を打ち出した。外食業界に根強い「高値づかみ」との見方を覆せるかは、出店拡大の成否にかかっている。11月末にラーメン店「Shin-Shin（シンシン）」の運営会社を完全子会社にした。Shin-Shinは03年の創業で、福岡県内に7店舗を構える。濃"
@@ -199,7 +1111,7 @@
       "summary": "【この記事でわかること】・歯科機器、具体的にはどんな製品？・事業と販路の拡大が欠かせないワケ・事業拡大で必要な人材、どう手当？ランキング7位に入ったナカニシは歯を治療する機器の世界大手だ。積極投資に動いており、2021年12月期から25年12月期の5年間で設備に約231億円、研究開発に約171億円を投じた。M&A（合併・買収）も積極的で、歯科分野で培った「削る技術」を外科領域に広げている"
     },
     {
-      "title": "レスター、パワー半導体販社の東芝デバイス買収 専門人材を取り込み - 日本経済新聞",
+      "title": "レスター、東芝系のパワー半導体販社を買収 専門人材を取り込み - 日本経済新聞",
       "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE92cWdDdmxKaG5mcUl2OWdfNHlzUm1QTmpVd3FrSU82VGVwS0ttUEZ2NF9kbUFvc2FNUGRwU3RPbEV4S1JQV24zN2ZWOXIxT01aVWx5Z05Fei1YVUNyZ052ODRKemJjTDBscnFPUw?oc=5",
       "pubDate": "Thu, 24 Dec 2026 17:00:00 GMT",
       "source": "日本経済新聞",
@@ -247,30 +1159,6 @@
       "summary": ""
     },
     {
-      "title": "考える葦、独占できない時代 - 日経ビジネス電子版",
-      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9TaURBbHZGbkhBQURab3BLeHd6U1plR0tSclB1Zk5jb1J3RDlXNFBRX1pCYTlxU1Q2MzhwMkFSdjVTTHFWdDd3c3FXcU8za0lMQ0h5LUMxWkx1R3dBdGF1TWZ3?oc=5",
-      "pubDate": "Thu, 24 Dec 2026 15:00:00 GMT",
-      "source": "日経ビジネス電子版",
-      "sourceUrl": "https://business.nikkei.com",
-      "descHref": "",
-      "category": "global",
-      "resolvedUrl": "https://business.nikkei.com/atcl/NBD/19/00107/00415/",
-      "img": "https://business.nikkei.com/atcl/NBD/19/00107/00415/fb.jpg",
-      "summary": "「人間は考える葦（あし）である」。思考することの尊厳をこう表現したフランスの思想家パスカルも、今の状況を想像することは難しかったでしょう。人工知能（AI）は、人類の前に壁として立ちはだかってきた数学の難問さえもあっさりと解き始めました。人間の知性を凌駕（りょうが）する存在を目の当たりにしたとき、何に自らの価値を見いだすべきなのか。私たちは今、根源的な問いに直面しています。そしてこれから当面、悩み続けることになるでしょう。"
-    },
-    {
-      "title": "世界はどこに向かうのか、2050年から今を照らす - 日経ビジネス電子版",
-      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1heGVNVWJzek9FeUNEQXVYdE9rX0Z0NFVuczBYNGliLTN5RjdqZ0l3NDJvQ0w0NHEzNjJ3NmJGVGJfaDJjdGMycFdtbi1pN1lOUC1PamtzeUREd2hVbG1pbUs0QzA?oc=5",
-      "pubDate": "Thu, 24 Dec 2026 15:00:00 GMT",
-      "source": "日経ビジネス電子版",
-      "sourceUrl": "https://business.nikkei.com",
-      "descHref": "",
-      "category": "global",
-      "resolvedUrl": "https://business.nikkei.com/atcl/NBD/19/special/02745/",
-      "img": "https://business.nikkei.com/atcl/NBD/19/special/02745/fb.jpg",
-      "summary": "2027年、新たな年が幕を開ける。振り返れば、26年は激動の1年だった。人工知能（AI）が急速に台頭し、人間の存立基盤を揺さぶった。海の向こうで続く戦火はサプライチェーン（供給網）の混乱という形で生活を脅かし、気候変動を背景とする異常気象が、世界各地で災害を引き起こした。"
-    },
-    {
       "title": "卓球Tリーグ、日本生命が勝つ - 日本経済新聞",
       "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1SV2hqNlJvdzE1dDFFb0RLRXBTRGxidjh4c1VlZjdsQ29ORE9oeHcxU0IwUV9uRDh0MFB0emc4aS1RMXZqY2E4VjFQSVhkNW1JUXNkSk9DMnlId195RWlvejY5T0c1VE52WU1taw?oc=5",
       "pubDate": "Thu, 24 Dec 2026 14:20:25 GMT",
@@ -283,6 +1171,18 @@
       "summary": "卓球のノジマTリーグは24日、東京・代々木第二体育館で1試合が行われ、女子の日本生"
     },
     {
+      "title": "ロンドン株24日 続伸 銀行株が上昇 たばこのインペリアルに買い - 日本経済新聞",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBKc0xSc3lOT0p3RU1OX0gxSWhxcGpsbkJwZERHWHBTNDZibXdSa3ZxZklOaXl2THJxTzh0QnNILV96R1hzMUFEQ2VmOTZXbVF3QlJ0M3F2WHA1WC00cVBuQl94ZXZJRDZ3WDYzNw?oc=5",
+      "pubDate": "Thu, 24 Dec 2026 13:49:50 GMT",
+      "source": "日本経済新聞",
+      "sourceUrl": "https://www.nikkei.com",
+      "descHref": "",
+      "category": "ma",
+      "resolvedUrl": "https://www.nikkei.com/article/DGXZQOFL24A9K0U6A221C2000000/",
+      "img": "https://www.nikkei.com/.resources/k-components/rectangle.rev-d54ea30.png",
+      "summary": "24日のロンドン株式市場で英FTSE100種総合株価指数は6日続伸し、終値は前日比38.90ポイント（0.35%）高の1万0946.32だった。HSBCホールディングスやロイズ・バンキング・グループ、英バークレイズといった銀行株が上昇し、指数を押し上げた。日本たばこ産業（JT）と米たばこ大手アルトリア・グループが提案した5度目の買収価格約302億ポンド（約6.2兆円）に賛同する意向を表明した"
+    },
+    {
       "title": "ラグビーリーグワン、経常収益38億円 配信権料で3億円増収 - 日本経済新聞",
       "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1OcW83OXE1MkVINlgtZzkwTWlLZDEtaFo3eWhveVRoN1IxNTBlWEpYZlV1aWMzb0tid2NpWVBtY0wzYkxSS0hIMnYyeXVTdlJIbUZueVhzTE1xZnY2RTJnVHJSZ2tBUm9HZjFIMQ?oc=5",
       "pubDate": "Thu, 24 Dec 2026 11:55:09 GMT",
@@ -293,6 +1193,18 @@
       "resolvedUrl": "https://www.nikkei.com/article/DGXZQODH24AN40U6A221C2000000/",
       "img": "",
       "summary": ""
+    },
+    {
+      "title": "名古屋の1億円強盗巡り男逮捕、逃走車運転か 車のナンバー偽装疑い - 日本経済新聞",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9TZnpqQkdEZUNlcGFtdWZTTUFyQi1ZWEJlbVJ3a05xaktHbUFDMDdnaERUaDJEV3RTYU9OVlN4VnZaeUZtWEplVC1nemdCcjhzMzd1WVF4aG5kZ3ZwcmR2MHRpRnVET1B5UENkTA?oc=5",
+      "pubDate": "Thu, 24 Dec 2026 11:41:28 GMT",
+      "source": "日本経済新聞",
+      "sourceUrl": "https://www.nikkei.com",
+      "descHref": "",
+      "category": "funding",
+      "resolvedUrl": "https://www.nikkei.com/article/DGXZQOUD24AQO0U6A221C2000000/",
+      "img": "https://article-image-ix.nikkei.com/https%3A%2F%2Fimgix-proxy.n8s.jp%2FDSXZQO4087520024122026000000-1.jpg?auto=compress&bg=FFFF&crop=focalpoint&expires=1798642799&fit=crop&fm=jpg&h=630&w=1200&s=1ec365578186b52981ef1ea392cb7ee9",
+      "summary": "名古屋市東区で現金約1億2千万円が奪われた路上強盗事件に関連し、愛知県警は24日までに、いずれも自称大阪府熊取町の自営業、杉本陸斗容疑者（23）を道路運送車両法違反容疑で現行犯逮捕した。逮捕容疑は23日午後7時50分ごろ、岐阜県各務原市で別の車から外したナンバープレートを付けた車を運転した疑い。この車は現場から逃走したワゴン車とみられる。県警によると、ナンバーの偽装について「知らなかった」と"
     },
     {
       "title": "ビデオコマースプラットフォームを提供するShoplive社が東京都に日本拠点を設立 | 2026年 - お知らせ - 対日投資 - ジェトロ（日本貿易振興機構）",
@@ -367,30 +1279,6 @@
       "summary": ""
     },
     {
-      "title": "NHKエンタープライズとNHKプロモーション合併へ - 日本経済新聞",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9rUlBCNmdyZDVMMnR5U1RCVHpYeHhyM19FcWpfdlhsbEdfQWNxZWpVUlBqVG1TQlBjS0lLRm1lYmFKWEdjSHBVTVh0SmdtY3ZFaHp4VndKWVkyTTJSbU1NRVlLUjUxaWtEaE1HZg?oc=5",
-      "pubDate": "Thu, 24 Dec 2026 10:42:50 GMT",
-      "source": "日本経済新聞",
-      "sourceUrl": "https://www.nikkei.com",
-      "descHref": "",
-      "category": "global",
-      "resolvedUrl": "https://www.nikkei.com/article/DGXZQOUC24A110U6A221C2000000/",
-      "img": "",
-      "summary": ""
-    },
-    {
-      "title": "競馬の有馬記念枠順、ダノンデサイルは1枠2番 ファン投票1位 - 日本経済新聞",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1Gdy02UlpGQ250SWtKWUJ4c0lYTlhTT1UxV2VDY2p5TkJ5aGxieVlRRlItV1liOFBIVEZYS05vdUNzcGprQjNYck5UYjc3eHVIVDZ3ckczdVRUcXMtRjEtNURSQzlBQXhLdjktVw?oc=5",
-      "pubDate": "Thu, 24 Dec 2026 10:34:54 GMT",
-      "source": "日本経済新聞",
-      "sourceUrl": "https://www.nikkei.com",
-      "descHref": "",
-      "category": "global",
-      "resolvedUrl": "https://www.nikkei.com/article/DGXZMSK3IHR02_U6A221C2000000/",
-      "img": "",
-      "summary": ""
-    },
-    {
       "title": "三菱電機、次世代宇宙基地の米社に出資 補給事業で参画狙う - 日本経済新聞",
       "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9pVU1fVEdSVmN5SjROa1JGT2NlUy16bmdOZXJ4dlNxSjlDQmNEQlRyWHIwNlFyeHczQjBXSHViYWo0a2poc29hcEJPYzJNRFZpcjAzUWpOeUV3SWN6N0FmMDRuVFF2U3hMeGd2aw?oc=5",
       "pubDate": "Thu, 24 Dec 2026 10:17:17 GMT",
@@ -401,18 +1289,6 @@
       "resolvedUrl": "https://www.nikkei.com/article/DGXZQOUC2482J0U6A221C2000000/",
       "img": "https://article-image-ix.nikkei.com/https%3A%2F%2Fimgix-proxy.n8s.jp%2FDSXZQO4086718024122026000000-1.jpg?auto=compress&bg=FFFF&crop=focalpoint&fit=crop&fm=jpg&h=630&w=1200&s=c31e43bf1682c4dc0cf78e1d333619fe",
       "summary": "三菱電機が国際宇宙ステーション（ISS）の後継基地開発を目指す米スターラブスペースに出資したと発表した。ISSは2030年ごろに退役が予定されている。三菱電機はISS向けの物資補給機などを手掛けた実績があり、後継基地でも補給事業参画を目指す。米テキサス州に本社を置くスターラブは、ISSの老朽化に伴い後継基地の開発・運営を目指している。米欧"
-    },
-    {
-      "title": "北洋銀行・北海道銀行、古いiOSでのアプリ利用停止 不正送金防ぐ - 日本経済新聞",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFAzbE1jYTRNYS1PblBTcEVrLWNFZHdiZkVxS3pHUjJacnNzVVJJdmdMWnYwMEZuNm41NlNHUjFUb0Mtc1VpcEZINWE0YVpPU2Znal9wbmNzQlhLbndsNjc5NmNqNmY2WlVkYnhUbw?oc=5",
-      "pubDate": "Thu, 24 Dec 2026 10:11:30 GMT",
-      "source": "日本経済新聞",
-      "sourceUrl": "https://www.nikkei.com",
-      "descHref": "",
-      "category": "global",
-      "resolvedUrl": "https://www.nikkei.com/article/DGXZQOFC249410U6A221C2000000/",
-      "img": "https://article-image-ix.nikkei.com/https%3A%2F%2Fimgix-proxy.n8s.jp%2FDSXZQO4086673024122026000000-1.jpg?auto=compress&bg=FFFF&crop=focalpoint&fit=crop&fm=jpg&h=630&w=1200&s=25a92cf38cc632a642c8b6e366aa0088",
-      "summary": "北洋銀行と北海道銀行は24日、基本ソフト（OS）が「iOS18」未満のiPhoneでの銀行アプリ利用について、28日午後4時以降にサー"
     },
     {
       "title": "住友化学、東レの電池材料韓国子会社を買収 膜製造と塗工を一体化 - 日本経済新聞",
@@ -451,30 +1327,6 @@
       "summary": ""
     },
     {
-      "title": "人事、兼松エレクトロニクス - 日本経済新聞",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5zWU5Qc2otZlk0RlVwNkF1RnJsRXVxbHYxVEZkT0FVN3ZkWmUwcU9tcWh1eUR3WlBOd0R0MXVaaDd4Q1NvSURtOVl0VlNwTVc1Zjl0eG9tMjZLcDhwRlgwTGVaMENsM0lWM3NLMw?oc=5",
-      "pubDate": "Thu, 24 Dec 2026 09:48:39 GMT",
-      "source": "日本経済新聞",
-      "sourceUrl": "https://www.nikkei.com",
-      "descHref": "",
-      "category": "global",
-      "resolvedUrl": "https://www.nikkei.com/article/DGXZTSJD50601_U6A221C2000000/",
-      "img": "",
-      "summary": ""
-    },
-    {
-      "title": "人事、伊藤忠テクノソリューションズ - 日本経済新聞",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE0xaTZtcmd5bVBPdzd2UEJaTmplSzVqME1xeUtNWU9NRU14QTdvOW85dGlnUEQtNjBjNnRtdDFCbG9TZVJMX005Ni1na2VnNkZ0US0tN1FCVnZwcmllc3BZb1Z2c2loV1VoUWdZcw?oc=5",
-      "pubDate": "Thu, 24 Dec 2026 09:48:19 GMT",
-      "source": "日本経済新聞",
-      "sourceUrl": "https://www.nikkei.com",
-      "descHref": "",
-      "category": "global",
-      "resolvedUrl": "https://www.nikkei.com/article/DGXZTSJD50201_U6A221C2000000/",
-      "img": "",
-      "summary": ""
-    },
-    {
       "title": "人事、リケンNPR - 日本経済新聞",
       "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1wR2FlWnlXa1BJLWg2aFlhblNiYXhpQVpNLXZKMTc4aEpfWm9jdk8xR29FSFF5NUhvbVdDQ19velROVkxVVjVxQlRUV29Kc3NpUEg4OHlBWEJ6XzhRdEZrenNnV0xDZDZxOEgtSQ?oc=5",
       "pubDate": "Thu, 24 Dec 2026 09:48:18 GMT",
@@ -483,18 +1335,6 @@
       "descHref": "",
       "category": "global",
       "resolvedUrl": "https://www.nikkei.com/article/DGXZTSJH50501_U6A221C2000000/",
-      "img": "",
-      "summary": ""
-    },
-    {
-      "title": "人事、Joshin - 日本経済新聞",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE96UE5Pc0U1dWVzcHZaVktkb2ctd19ZbHFXbjF1empweWZTMHlNanktM2VPdGxkb1FiU0UtZUFtLVZENU1KMTcySjNDMzVQUU5UM2s4MzF1bUlDNWl0akw3UUZLdlFBSFdocmlqag?oc=5",
-      "pubDate": "Thu, 24 Dec 2026 09:48:18 GMT",
-      "source": "日本経済新聞",
-      "sourceUrl": "https://www.nikkei.com",
-      "descHref": "",
-      "category": "global",
-      "resolvedUrl": "https://www.nikkei.com/article/DGXZTSJR50301_U6A221C2000000/",
       "img": "",
       "summary": ""
     },
@@ -511,6 +1351,18 @@
       "summary": ""
     },
     {
+      "title": "人事、双日 - 日本経済新聞",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE4xMTVobWJNbHhlNWpCSzhlT2JzRjZPNjNfRjYybXdmTTZVa25ha0xfU29jYmJSNWxUZVFZN0VtUnFBR3B0NDR0UEhIZ3RCb0VGSkpOak13REdMb05EWWRVU0k4Y0g1S3N4VXh4UQ?oc=5",
+      "pubDate": "Thu, 24 Dec 2026 09:47:15 GMT",
+      "source": "日本経済新聞",
+      "sourceUrl": "https://www.nikkei.com",
+      "descHref": "",
+      "category": "ma",
+      "resolvedUrl": "https://www.nikkei.com/article/DGXZTSJQ50201_U6A221C2000000/",
+      "img": "https://www.nikkei.com/.resources/k-components/rectangle.rev-d54ea30.png",
+      "summary": "（2027年3月1日）経営企画（無機化学品）左藤富士紀（3月31日）顧問（専務執行役員）尾藤雅彰▽同（常務執行役員関西支社長）高浜悟▽同（同航空・交通インフラ本部長）橋本政和▽同（執行役員中東・アフリカ総支配人）岡村太郎（4月1日）CHRO、代表取締役兼社長兼CEO植村幸祐▽CSO、同兼専務執行役員兼CFO渋谷誠▽取締役（代表取締役）会長藤本昌義▽CAIO（CDOデジタル推進担当本部長）取締"
+    },
+    {
       "title": "人事、河西工業 - 日本経済新聞",
       "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFAwSk1ZVUlDWjRaWEJSaXBqa2piRmdkYjQwSHZCNVd2NWZZMWVGWWhqRTBWUjJzTFhXN2Y0WHFFc0VRNGhBMnpmT0hYZ3RhUHVJcUtreGVtVGIxZmI4dFZZRl9RdXlJbEh1RFlYSQ?oc=5",
       "pubDate": "Thu, 24 Dec 2026 09:47:14 GMT",
@@ -519,54 +1371,6 @@
       "descHref": "",
       "category": "global",
       "resolvedUrl": "https://www.nikkei.com/article/DGXZTSJH50101_U6A221C2000000/",
-      "img": "",
-      "summary": ""
-    },
-    {
-      "title": "人事、川崎重工業 - 日本経済新聞",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1zNjFDZEZVZUJTdlBrMHNqX3d6amR2alItek03R2FHa0tPZVZXTDhaT1BMWXBhTnkwbGItMjZlQlUyTEtSVkh0cF9XaEdqQWc0SFFfSm00VjFUZlJVX28xU3ktc3JPZGJ6MXliMg?oc=5",
-      "pubDate": "Thu, 24 Dec 2026 09:47:08 GMT",
-      "source": "日本経済新聞",
-      "sourceUrl": "https://www.nikkei.com",
-      "descHref": "",
-      "category": "global",
-      "resolvedUrl": "https://www.nikkei.com/article/DGXZTSJF51201_U6A221C2000000/",
-      "img": "",
-      "summary": ""
-    },
-    {
-      "title": "人事、三菱化工機 - 日本経済新聞",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5mR2pwb3JtLURvWjBLUmpUWlhfTkdfRlhOT2VrQ0RTUF8zbTd1U0tKeTI4WFFtdFZpWGJndWkzUlRxODVwSE1NcWdVWEwyY3pkeGhYZXBTYjFxa1pTQ0pLaHNfUnFsU3BEUDJlMQ?oc=5",
-      "pubDate": "Thu, 24 Dec 2026 09:46:24 GMT",
-      "source": "日本経済新聞",
-      "sourceUrl": "https://www.nikkei.com",
-      "descHref": "",
-      "category": "global",
-      "resolvedUrl": "https://www.nikkei.com/article/DGXZTSJF50701_U6A221C2000000/",
-      "img": "",
-      "summary": ""
-    },
-    {
-      "title": "人事、日本CMK - 日本経済新聞",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1qaDRmRkxheE00aEZtUFBmTDdzOWVlV3YtNEx2VzNpWnBMUHZvS1BLOXJQNXdqNGM0SmtDRjBRZm0wQ1R3ZC1neGxHVXh6NzhfdDZiOE80YmdvYXhrT3lWR2t1RGJrSlNWQ0YtTw?oc=5",
-      "pubDate": "Thu, 24 Dec 2026 09:46:21 GMT",
-      "source": "日本経済新聞",
-      "sourceUrl": "https://www.nikkei.com",
-      "descHref": "",
-      "category": "global",
-      "resolvedUrl": "https://www.nikkei.com/article/DGXZTSJC50301_U6A221C2000000/",
-      "img": "",
-      "summary": ""
-    },
-    {
-      "title": "人事、JDSC - 日本経済新聞",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE4wUXhsSm51T2ZoSHI1NWtLRHpWSENZejlNazBXbnVmRy1teWZKaS1HdUxsQzFLVHdUZVNjeXR5RUVmczlaVlRtcC1rT2lnTi1XVHdVT196QTczemIwYVpkTGN0N19NcTc3aDBYWA?oc=5",
-      "pubDate": "Thu, 24 Dec 2026 09:46:21 GMT",
-      "source": "日本経済新聞",
-      "sourceUrl": "https://www.nikkei.com",
-      "descHref": "",
-      "category": "global",
-      "resolvedUrl": "https://www.nikkei.com/article/DGXZTSJD50301_U6A221C2000000/",
       "img": "",
       "summary": ""
     },
@@ -595,25 +1399,13 @@
       "summary": ""
     },
     {
-      "title": "人事、テルモ - 日本経済新聞",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE05bGxxNmluQ21BQmUwVWhCdXZMQ3pJTXZodENNU0N2Rmx1U1hjUXQxSFNGUE5xNUdEOFRQT0c0UUxEbnZBQzdYUW04aHc5SkUteUxoaVZFZmd3ckZVNWZuNXRLeVBRQUZVZGljNw?oc=5",
-      "pubDate": "Thu, 24 Dec 2026 09:45:14 GMT",
-      "source": "日本経済新聞",
-      "sourceUrl": "https://www.nikkei.com",
-      "descHref": "",
-      "category": "global",
-      "resolvedUrl": "https://www.nikkei.com/article/DGXZTSJF50301_U6A221C2000000/",
-      "img": "https://www.nikkei.com/.resources/k-components/rectangle.rev-d54ea30.png",
-      "summary": "（2027年1月1日、地名は支店長、Bはブロックの略）メディカルケアソリューションズカンパニーMEセンター長、西川尚穂〔国内営業統括部〕首都圏B長兼東京（心臓血管カンパニー国内営業推進）小川隆弘▽"
-    },
-    {
       "title": "人事、ダイダン - 日本経済新聞",
       "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBfWXlHUHZKWHkxaHlKRU9yMXgyeUlRdzdBY2gwRTA0TGItVzJtRUVSUXNHYWlZeFFscnpmUlp1TVRFZTJkVFV3eDg2LVpSX2hUS0RGTURPNWU3MUNZbndBWFphZDVnd2VFcW5SQQ?oc=5",
       "pubDate": "Thu, 24 Dec 2026 09:45:12 GMT",
       "source": "日本経済新聞",
       "sourceUrl": "https://www.nikkei.com",
       "descHref": "",
-      "category": "ma",
+      "category": "global",
       "resolvedUrl": "https://www.nikkei.com/article/DGXZTSJP50601_U6A221C2000000/",
       "img": "",
       "summary": ""
@@ -655,18 +1447,6 @@
       "summary": ""
     },
     {
-      "title": "人事、池田泉州銀行 - 日本経済新聞",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE8tSEdQd3hmX042cFNNbXEzNUhpTGE1OVIxempvNDZBb3NqNU96QkxwQUVVSGMwR01wWi1nMjd2UUNCUXlva0Yzdl9uV0FWQzRKZlFXZWwzeGZTMVhHVWEzTWlhYWtDWlBFX0kzQg?oc=5",
-      "pubDate": "Thu, 24 Dec 2026 09:44:14 GMT",
-      "source": "日本経済新聞",
-      "sourceUrl": "https://www.nikkei.com",
-      "descHref": "",
-      "category": "global",
-      "resolvedUrl": "https://www.nikkei.com/article/DGXZTSJT50101_U6A221C2000000/",
-      "img": "https://www.nikkei.com/.resources/k-components/rectangle.rev-d54ea30.png",
-      "summary": "（2027年1月4日、地名は支店長）高槻、阪井邦匡▽泉南兼樽井（津"
-    },
-    {
       "title": "人事、三菱食品 - 日本経済新聞",
       "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBMa1BiaHhyMWZJbEZkekE0UkRlZlQtSFgweEtoOG1KZ09NdVdIcFo5S2E2S3hVcG5xRmVBWUVxSDlheWkwbUMtM3g1UjQ0bUxaODd5Ry02TzRpQ05yVUlySHhwZVViaVJXTGFhNw?oc=5",
       "pubDate": "Thu, 24 Dec 2026 09:44:13 GMT",
@@ -689,30 +1469,6 @@
       "resolvedUrl": "https://www.nikkei.com/article/DGXZTSJP50101_U6A221C2000000/",
       "img": "",
       "summary": ""
-    },
-    {
-      "title": "人事、バンドー化学 - 日本経済新聞",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE55ZGU1LXpRR2JacUViRFFqdkg0cGdyOHNCVTBwME1HaEtzOUFyeG5wLVIzRWlFVEZFb0dTVVRXazVCWEdpM3plVVhzUFprSmMyWlZ0dTJPZC1pa05VS3FSaVg3YzZJZzF4Ui1yYw?oc=5",
-      "pubDate": "Thu, 24 Dec 2026 09:44:04 GMT",
-      "source": "日本経済新聞",
-      "sourceUrl": "https://www.nikkei.com",
-      "descHref": "",
-      "category": "global",
-      "resolvedUrl": "https://www.nikkei.com/article/DGXZTSJA50301_U6A221C2000000/",
-      "img": "",
-      "summary": ""
-    },
-    {
-      "title": "パートナーと育てるインド事業（富山・東邦工業） - ジェトロ（日本貿易振興機構）",
-      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNRXl3OVBTc2lpN1R6REFVUlZWV1pDeG1CVk5UU0FLMjdiRnVSUEM0dGhEVVRkbDh0TVdRSGlEckdoLXBRWXI5ZTNUS2pSMkY5RW9kMUtkd1ZTY2d1VFVpS2xqVW9UcWRlaHlkbjdNUjJCWnVKdEsydURHM3V2NVlpaTRxZ1Y5UQ?oc=5",
-      "pubDate": "Thu, 24 Dec 2026 09:41:23 GMT",
-      "source": "ジェトロ（日本貿易振興機構）",
-      "sourceUrl": "https://www.jetro.go.jp",
-      "descHref": "",
-      "category": "global",
-      "resolvedUrl": "https://www.jetro.go.jp/biz/areareports/special/2026/1003/e1d59a7ba650710a.html",
-      "img": "",
-      "summary": "富山県の東邦工業は、1970年代に始まったインド企業との交流をきっかけに現地展開を進め、現在は合弁会社TMKIを通じて精密プラスチック製ベアリング保持器を製造する。長年築いたパートナーとの信頼関係を強みに、インド事業を拡大している。"
     },
     {
       "title": "価値提案型営業で挑むインド市場開拓（富山・トヨックス） - ジェトロ（日本貿易振興機構）",
@@ -749,6 +1505,18 @@
       "resolvedUrl": "https://www.jetro.go.jp/biz/areareports/2026/47dd515fee7c23d4.html",
       "img": "",
       "summary": "2026年2月以降の中東情勢悪化を受け、タイでは原油価格や物価が上昇。政府の対策や企業動向、経済指標を基に影響を検証した結果、タイ経済全体への影響は当初懸念されたほど深刻ではなかった。"
+    },
+    {
+      "title": "パートナーと育てるインド事業（富山・東邦工業） - ジェトロ（日本貿易振興機構）",
+      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNRXl3OVBTc2lpN1R6REFVUlZWV1pDeG1CVk5UU0FLMjdiRnVSUEM0dGhEVVRkbDh0TVdRSGlEckdoLXBRWXI5ZTNUS2pSMkY5RW9kMUtkd1ZTY2d1VFVpS2xqVW9UcWRlaHlkbjdNUjJCWnVKdEsydURHM3V2NVlpaTRxZ1Y5UQ?oc=5",
+      "pubDate": "Thu, 24 Dec 2026 09:41:23 GMT",
+      "source": "ジェトロ（日本貿易振興機構）",
+      "sourceUrl": "https://www.jetro.go.jp",
+      "descHref": "",
+      "category": "global",
+      "resolvedUrl": "https://www.jetro.go.jp/biz/areareports/special/2026/1003/e1d59a7ba650710a.html",
+      "img": "",
+      "summary": "富山県の東邦工業は、1970年代に始まったインド企業との交流をきっかけに現地展開を進め、現在は合弁会社TMKIを通じて精密プラスチック製ベアリング保持器を製造する。長年築いたパートナーとの信頼関係を強みに、インド事業を拡大している。"
     },
     {
       "title": "重層化するFTA網、利用をどう見極める（オーストラリア、ニュージーランド） | 地域・分析レポート - 海外ビジネス情報 - ジェトロ（日本貿易振興機構）",
@@ -799,6 +1567,18 @@
       "summary": ""
     },
     {
+      "title": "プレスリリース：［2/17～19 開催］「海外ビジネスEXPO2027オンライン」現地の専門家から“海外進出の成功例”を直接聞き、次の一手を掴む3日間（PR TIMES） - 毎日新聞",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5wdFBCcE5GeGJPTkRxRFgtZ1cxVXVKNXdpbkRRcEttNFRoblZjbkhQOHJUTTk4M3pHaXAySkptZ3BJTGRGUHI2ck9acFJ4YW5UYUE1RlVDNk4wTXlnaG81dTZUekRYQ0Nj?oc=5",
+      "pubDate": "Thu, 24 Dec 2026 09:22:51 GMT",
+      "source": "毎日新聞",
+      "sourceUrl": "https://mainichi.jp",
+      "descHref": "",
+      "category": "global",
+      "resolvedUrl": "https://mainichi.jp/articles/20261224/pr2/00m/020/950000c",
+      "img": "",
+      "summary": ""
+    },
+    {
       "title": "米税関、IOR要件厳格化に関する段階的施行措置の公示予定を発表(カナダ) | ビジネス短信 - ジェトロ（日本貿易振興機構）",
       "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1HZGh4RFR4aEN2ZkJPTnJudTN3dldWcVFqclJwZHlZTkVOS1NUYkdhb05QVFY1Mk1lYlpzVU40SzRMVDlDV1J4SG92QWdXckpxMURrcXE4NkpGOGhzckVQckpnRm9oSzRQQ3RZOHp3?oc=5",
       "pubDate": "Thu, 24 Dec 2026 09:20:42 GMT",
@@ -811,50 +1591,14 @@
       "summary": ""
     },
     {
-      "title": "アイリスオーヤマの顧客情報漏洩、100万人増え最大875万人と特定 - 日本経済新聞",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE53aDVONEZRLUNuMERfTFZsa2lxY1hId01CYXR5aTBBcGtrajA1YXpVTFZKOGo0MVByeENzOXMxc3dFOHFXTUR3ZXJnYUhVd1pSaDdvZndmdW11SmI0X2ZNa202YUJJSjBDdjZQMw?oc=5",
-      "pubDate": "Thu, 24 Dec 2026 09:20:00 GMT",
-      "source": "日本経済新聞",
-      "sourceUrl": "https://www.nikkei.com",
-      "descHref": "",
-      "category": "global",
-      "resolvedUrl": "https://www.nikkei.com/article/DGXZQOCC248H50U6A221C2000000/",
-      "img": "https://article-image-ix.nikkei.com/https%3A%2F%2Fimgix-proxy.n8s.jp%2FDSXZQO4086361024122026000000-1.jpg?auto=compress&bg=FFFF&crop=focalpoint&fit=crop&fm=jpg&h=630&w=1200&s=24339b327bcc26bdff6d7a900ab2b5c1",
-      "summary": "アイリスオーヤマ（仙台市）は24日、公式通販サイト「アイリスプラザ」への不正アクセスによる個人情報の漏洩件数が最大約875万人と特定したと発表した。11月の発表では最大約770万人としていたが、外部専門機関による調査で新たに約100万人分の情報漏洩の可能性を確認した。現時点で不正利用や金銭被害などは確認されていない。同社は情報漏洩の"
-    },
-    {
       "title": "萩原テクノソリューションズ社長に木村守孝氏 - 日本経済新聞",
       "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBTV0pHV0hwYnZnZW1TTkdhUFhvQ3UzWFBzVDRiNkdaczlOQk5VcnAyeVJkTVFwYUlucFRGc0dySS1xNjU4MTRBMC1mYjJMNTJQQklfZFpKMmRnMzBOUm1zeE1xS096a1N0TmxqSw?oc=5",
       "pubDate": "Thu, 24 Dec 2026 09:19:42 GMT",
       "source": "日本経済新聞",
       "sourceUrl": "https://www.nikkei.com",
       "descHref": "",
-      "category": "global",
-      "resolvedUrl": "https://www.nikkei.com/article/DGXZQODZ00003_U6A221C2000000/",
-      "img": "",
-      "summary": ""
-    },
-    {
-      "title": "金井芳朗のニュース・発言など最新記事 - 日本経済新聞",
-      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB5cFJ0SUdHSEhTejlyYmRSZktSRF9USFctc2MtZHJwZDNENG9XdUVLNmJmOFExaGVmTzd0ZngtVkpsRVBDOHg3TkxHeHN0eF9mRGc5Y3NZcmdiaWhtT25Rdk5DZ2ZTeXo2em5xNHluMDlndjUyV2c?oc=5",
-      "pubDate": "Thu, 24 Dec 2026 09:19:31 GMT",
-      "source": "日本経済新聞",
-      "sourceUrl": "https://www.nikkei.com",
-      "descHref": "",
       "category": "ma",
-      "resolvedUrl": "https://www.nikkei.com/persons/%E9%87%91%E4%BA%95%E8%8A%B3%E6%9C%97",
-      "img": "",
-      "summary": ""
-    },
-    {
-      "title": "【2/17～19 開催】「海外ビジネスEXPO2027オンライン」現地の専門家から“海外進出の成功例”を直接聞き、次の一手を掴む3日間 - Infoseek",
-      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9EQWY4M2dzeUM1NFEyU1VJX1ZQWmh4NHE2NnlGTHJkZVJ4akx0NTUwcDdaTmNrLUZ4ak04V1FsRWdpSjY5VlNobUdqYU9xRWo2OWFJNUVYdG9OSU5lSXRabUpQYTZFUWlQdGlTS0hwd3I1Zw?oc=5",
-      "pubDate": "Thu, 24 Dec 2026 09:15:25 GMT",
-      "source": "Infoseek",
-      "sourceUrl": "https://news.infoseek.co.jp",
-      "descHref": "",
-      "category": "global",
-      "resolvedUrl": "https://news.infoseek.co.jp/article/prtimes_000000108_000011922/",
+      "resolvedUrl": "https://www.nikkei.com/article/DGXZQODZ00003_U6A221C2000000/",
       "img": "",
       "summary": ""
     },
@@ -889,7 +1633,7 @@
       "source": "日本経済新聞",
       "sourceUrl": "https://www.nikkei.com",
       "descHref": "",
-      "category": "global",
+      "category": "funding",
       "resolvedUrl": "https://www.nikkei.com/article/DGXZQOUB242SH0U6A221C2000000/",
       "img": "",
       "summary": ""
@@ -955,30 +1699,6 @@
       "summary": ""
     },
     {
-      "title": "あおぞら銀行、アルペンの株式取得について発表 - 日本経済新聞",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9QSk41ZlMyQkF6V3BaWGpwWlREMTlKOFVIakVvU3hPT3NMNDM0dEY2U3NTVVAwVjIzU0dRLUVuRnFrbUp3Uk1hNmc2SDBLcjBybmt3Mk84S3ZRYlk0dmNBYThhSl8wbUNlRUlEcw?oc=5",
-      "pubDate": "Thu, 24 Dec 2026 08:23:53 GMT",
-      "source": "日本経済新聞",
-      "sourceUrl": "https://www.nikkei.com",
-      "descHref": "",
-      "category": "global",
-      "resolvedUrl": "https://www.nikkei.com/article/DGXZRSP717202_U6A221C2000000/",
-      "img": "https://www.nikkei.com/.resources/k-components/rectangle.rev-d54ea30.png",
-      "summary": "【プレスリリース】発表日:2026年12月24日株式会社アルペン株式（コード番号 : 3028）の取得に関するお知らせ当行は、2026年12月23日付株式流通支援信託に係る信託契約に基づき、下記のとおり株式を取得する予定であるところ、当該株式の取得は金融商品取引法施行令第31条に規定する買集め行為に該当することとなるため、同第30条第1項第2号に基づき、お知らせいたします。　　記"
-    },
-    {
-      "title": "ライフカード、グラント・イーワンズと提携し「Grant E One's Business Card」の募集を開始 - 日本経済新聞",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9tNlA3c1M3YlA1MHVpMkJ3MHFVeGNEeUNEcXFWbDRIbTVTMzFZOHBkdTF1aXFPbHItR2J5VVc2NFlwQllLa1ZmaDhJcnNJbzlOUVpWYV9BWDJRZnpoSzlZaWlybUtGdXI5QWxxTQ?oc=5",
-      "pubDate": "Thu, 24 Dec 2026 08:17:11 GMT",
-      "source": "日本経済新聞",
-      "sourceUrl": "https://www.nikkei.com",
-      "descHref": "",
-      "category": "global",
-      "resolvedUrl": "https://www.nikkei.com/article/DGXZRSP717201_U6A221C2000000/",
-      "img": "",
-      "summary": ""
-    },
-    {
       "title": "日本酸素HD、サーモスをオランダ企業と折半出資に 産業ガスに注力 - 日本経済新聞",
       "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1PZWZjUm1ZZFNfVVVoQkhPV2haQzFNTUwtTVlVejFacXk4ZVBRbmRNMmx2ekJ1amNMQXZHT1lraUdfazNZZGp3R2Z6cGg0dGFxaG15bENRZE5WUXVBNThWTnZIX0NUZjMtejl1Tw?oc=5",
       "pubDate": "Thu, 24 Dec 2026 08:16:14 GMT",
@@ -989,42 +1709,6 @@
       "resolvedUrl": "https://www.nikkei.com/article/DGXZQOUC2443Y0U6A221C2000000/",
       "img": "https://article-image-ix.nikkei.com/https%3A%2F%2Fimgix-proxy.n8s.jp%2FDSXZQO4085423024122026000000-1.png?auto=compress&bg=FFFF&crop=focalpoint&fit=crop&fm=jpg&h=630&w=1200&s=4d497e5b74817bf08499a19aac7dc6df",
       "summary": "日本酸素ホールディングス（HD）は24日、携帯用魔法瓶事業をオランダ企業との折半出資に切り替えると発表した。国内外の同事業を完全子会社のサーモス（東京・港）に集約した上で資本を受け入れる。中核の産業ガス事業に経営資源を集中させる。これまで日本と韓国の事業はサーモスが、その他の地域はオランダに本社を置くゴールドグローブホールディングス（GGH）傘下で台湾などで事業を展開する企業との合弁会社を通じ"
-    },
-    {
-      "title": "東京海上日動あんしん生命、「あんしん変額年金」を発売 - 日本経済新聞",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5Yc0czd0VFN3RzVUNmS09CSHRpQ0RYWlFOSEtlWWlUUk1SZmpKS1cydGo3QVlBQjg0SVk2dDE1dEFHUWxyQXRjLWR4bmRrUzBSN0ktN0JlNWpLV01ybThLUTZkNHlIMVJDZ3lINg?oc=5",
-      "pubDate": "Thu, 24 Dec 2026 08:13:11 GMT",
-      "source": "日本経済新聞",
-      "sourceUrl": "https://www.nikkei.com",
-      "descHref": "",
-      "category": "global",
-      "resolvedUrl": "https://www.nikkei.com/article/DGXZRSP717200_U6A221C2000000/",
-      "img": "",
-      "summary": ""
-    },
-    {
-      "title": "アーク社長に山田倫靖氏 - 日本経済新聞",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBtdGxSRzlFcVcyMksxYWxKR3FqUkxJNTlpaVBTV1NMSms5Y1FTTS0zSzNfY0UxOExBeDY4VGE1TVB3bmdNVEVQR0JVa0k2T0t0c3IydnFTNFhFc3BCdVN2MkF3X3lMVnB5OGZ0Tw?oc=5",
-      "pubDate": "Thu, 24 Dec 2026 08:06:29 GMT",
-      "source": "日本経済新聞",
-      "sourceUrl": "https://www.nikkei.com",
-      "descHref": "",
-      "category": "global",
-      "resolvedUrl": "https://www.nikkei.com/article/DGXZQODZ00002_U6A221C2000000/",
-      "img": "",
-      "summary": ""
-    },
-    {
-      "title": "JALと熊川財団、世界へ挑む若きバレエダンサー支援に向けたパートナーシップ契約を締結 - 日本経済新聞",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1DeWlZaU1VTENadEctVWV0cHpZVktOZWF2Wm9idmcxd1FsTDRVNjRrOW5xVl90MlRSNWdEeXBJYTBOZm55ZU5WdVdmYWhya3VCYzJ3NjV6VmtQX0lHODdncW1oanVLQ0lpOGw3OQ?oc=5",
-      "pubDate": "Thu, 24 Dec 2026 08:02:14 GMT",
-      "source": "日本経済新聞",
-      "sourceUrl": "https://www.nikkei.com",
-      "descHref": "",
-      "category": "global",
-      "resolvedUrl": "https://www.nikkei.com/article/DGXZRSP717196_U6A221C2000000/",
-      "img": "",
-      "summary": ""
     },
     {
       "title": "少人数チームでも世界を狙える。アプリ外課金、年齢確認、AIデータ分析―運営と海外展開を支える5社【GTMF2026】 - GameBusiness.jp",
@@ -1051,18 +1735,6 @@
       "summary": "2026年11月下旬～12月上旬に、中国広東省広州市で広州国際汽車展覧会（以下、広州MS）が開催された。1000台を超える車両が展示されたものの、中国のモーターショーの風物詩と言えるKOL(インフルエンサー)の数は少なく盛り上がりに欠ける。中国では「内巻」と呼ばれる過当競争が激しくなる中、北京・上海に次ぐ規模を誇るモーターショーで何が起きているのか。"
     },
     {
-      "title": "DMM TV、オリジナル作品の海外展開を強化 台湾の動画配信プラットフォーム「LINE TV」と包括的戦略パートナーシップ契約を締結 - Infoseek",
-      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE55N05pazFhX2Vud2w2dzd4cy1ieElaaEQ5eDRmdHREREt4NVN2ZDVwbkltYm1HMWhIUmkxLXVBQVJ3RS1EWkotOGw3ZWo2REU5dnB2UDZ0Q3dWVjFySUF0MTdOelJIU2dWeUI3bFhjVDY4dw?oc=5",
-      "pubDate": "Thu, 24 Dec 2026 08:00:00 GMT",
-      "source": "Infoseek",
-      "sourceUrl": "https://news.infoseek.co.jp",
-      "descHref": "",
-      "category": "global",
-      "resolvedUrl": "https://news.infoseek.co.jp/article/prtimes_000000440_000122725/",
-      "img": "",
-      "summary": ""
-    },
-    {
       "title": "中国のネット利用者11億人突破、生成AIも7億人超え ショートドラマ海外展開も加速 - 中国経済新聞",
       "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFA5QS1PVlptMUpHSVpxdjc4UnRoMHFGcTNnMmlCYXk2QmFfbUJQWWFDUFYxcWcwNDVZYjNqQkYyOUs1amlsZ2xUcFB6WQ?oc=5",
       "pubDate": "Thu, 24 Dec 2026 08:00:00 GMT",
@@ -1075,14 +1747,14 @@
       "summary": ""
     },
     {
-      "title": "海保が船長152人を刑事告発、航海日当不正受給の疑い - 日本経済新聞",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1wV3ZHcmw0S2c4WGhPbk42ZnNLaVgzVTUyaTVKdml1LVluNjJ6cFQySEtWOVNieV9oVm9BYVlZWHdJX04xMzZtMWFpb3RHc1JwWUdBRVRjQ1dOQ3dNTVRFM0dFeGJYZmN1ZmlvOQ?oc=5",
-      "pubDate": "Thu, 24 Dec 2026 07:58:51 GMT",
-      "source": "日本経済新聞",
-      "sourceUrl": "https://www.nikkei.com",
+      "title": "DMM TV、オリジナル作品の海外展開を強化 台湾の動画配信プラットフォーム「LINE TV」と包括的戦略パートナーシップ契約を締結 - Infoseek",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE55N05pazFhX2Vud2w2dzd4cy1ieElaaEQ5eDRmdHREREt4NVN2ZDVwbkltYm1HMWhIUmkxLXVBQVJ3RS1EWkotOGw3ZWo2REU5dnB2UDZ0Q3dWVjFySUF0MTdOelJIU2dWeUI3bFhjVDY4dw?oc=5",
+      "pubDate": "Thu, 24 Dec 2026 08:00:00 GMT",
+      "source": "Infoseek",
+      "sourceUrl": "https://news.infoseek.co.jp",
       "descHref": "",
       "category": "global",
-      "resolvedUrl": "https://www.nikkei.com/article/DGXZQOUD247LD0U6A221C2000000/",
+      "resolvedUrl": "https://news.infoseek.co.jp/article/prtimes_000000440_000122725/",
       "img": "",
       "summary": ""
     },
@@ -1097,30 +1769,6 @@
       "resolvedUrl": "https://www.pwc.com/jp/ja/seminars/o1270119.html",
       "img": "",
       "summary": ""
-    },
-    {
-      "title": "Ｍ＆Ａキャピタルパートナーズ[6080]：臨時報告書 決議結果報告 (有価証券報告書) ：日経会社情報DIGITAL - 日本経済新聞",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBRQ3dDdlNmWE0weGVEQzZQOE85RThBeGlJaHBQQXFPbDdfU25FbDlFelg3VF9qUkZacDkzWjQza1J6NU1oRU9yY1ZZck50MjBac1M1Ulkya3prTWZaZFhXN3laMDctYXpTRmk1aw?oc=5",
-      "pubDate": "Thu, 24 Dec 2026 07:55:05 GMT",
-      "source": "日本経済新聞",
-      "sourceUrl": "https://www.nikkei.com",
-      "descHref": "",
-      "category": "ma",
-      "resolvedUrl": "https://www.nikkei.com/nkd/disclosure/ednr/20261224S100ZQLK/",
-      "img": "",
-      "summary": ""
-    },
-    {
-      "title": "大阪製鉄(5449)配当異動 - 日本経済新聞",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE55V0hsSzNxenF0RzNzQWRDYVFpRnhfR1FLRXl5T0EzdV9ZWXNuWHl3NjhQaERkWFNHSHJRZjJGdUpuSnQ3WkdlNlVBd3ZQOE9DWDJpMjNad09TNFhFNjVYdkhVaEMwazNWazA5bQ?oc=5",
-      "pubDate": "Thu, 24 Dec 2026 07:41:07 GMT",
-      "source": "日本経済新聞",
-      "sourceUrl": "https://www.nikkei.com",
-      "descHref": "",
-      "category": "global",
-      "resolvedUrl": "https://www.nikkei.com/article/DGXZMSZ9544933U6A221C2000000/",
-      "img": "https://www.nikkei.com/.resources/k-components/rectangle.rev-d54ea30.png",
-      "summary": "大阪製鉄(5449)1株配（円）"
     },
     {
       "title": "オーストラリア、全議員にGPS付き緊急通報装置を支給 脅迫相次ぎ - 日本経済新聞",
@@ -1159,18 +1807,6 @@
       "summary": ""
     },
     {
-      "title": "EBRD、シリアの加盟手続きの第1段階を承認(シリア、中東、欧州) | ビジネス短信 - ジェトロ（日本貿易振興機構）",
-      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9PN2Z3N0lhZFdhNEhPMVlJS1Z4Um0waTYtSmpKVk8xT0MwVGhCcDFDczFiN2lvWmE2eGRFaV9vbTdNQU9taXhLdExqaF9xOUVJb2lHSVdWRFUzbm1BUkxLODhZY3JxSnN0ZWJvWmxn?oc=5",
-      "pubDate": "Thu, 24 Dec 2026 07:36:42 GMT",
-      "source": "ジェトロ（日本貿易振興機構）",
-      "sourceUrl": "https://www.jetro.go.jp",
-      "descHref": "",
-      "category": "global",
-      "resolvedUrl": "https://www.jetro.go.jp/biznews/2026/12/62595b061632cd2a.html",
-      "img": "",
-      "summary": ""
-    },
-    {
       "title": "世界銀行、レバノンとイエメンの2026年成長率予測を下方修正、紛争激化で景気後退が深刻化 - ジェトロ（日本貿易振興機構）",
       "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9DQ0o1dGhUczQ1dHVSZEFXMlEwdXBOTHFhOWVXX1phZ2w0TmJSbGFYRVBpRFFyeVdBQ2VDZEYzMjZtc3NmTDQyR0R2ckxOMHFnSldQSW5Bd3ZfbEd5Yk90bkVVdVJ0VzI3XzRSVmJB?oc=5",
       "pubDate": "Thu, 24 Dec 2026 07:36:42 GMT",
@@ -1179,6 +1815,18 @@
       "descHref": "",
       "category": "global",
       "resolvedUrl": "https://www.jetro.go.jp/biznews/2026/12/be2f5f15115f0933.html",
+      "img": "",
+      "summary": ""
+    },
+    {
+      "title": "EBRD、シリアの加盟手続きの第1段階を承認(シリア、中東、欧州) | ビジネス短信 - ジェトロ（日本貿易振興機構）",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9PN2Z3N0lhZFdhNEhPMVlJS1Z4Um0waTYtSmpKVk8xT0MwVGhCcDFDczFiN2lvWmE2eGRFaV9vbTdNQU9taXhLdExqaF9xOUVJb2lHSVdWRFUzbm1BUkxLODhZY3JxSnN0ZWJvWmxn?oc=5",
+      "pubDate": "Thu, 24 Dec 2026 07:36:42 GMT",
+      "source": "ジェトロ（日本貿易振興機構）",
+      "sourceUrl": "https://www.jetro.go.jp",
+      "descHref": "",
+      "category": "global",
+      "resolvedUrl": "https://www.jetro.go.jp/biznews/2026/12/62595b061632cd2a.html",
       "img": "",
       "summary": ""
     },
@@ -1203,18 +1851,6 @@
       "descHref": "",
       "category": "global",
       "resolvedUrl": "https://www.jetro.go.jp/biznews/2026/12/0fecde6acf84507f.html",
-      "img": "",
-      "summary": ""
-    },
-    {
-      "title": "東遠グループ、役員16人の人事　物流・海外事業を強化 - Chosunbiz",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBxbkV2RlFfaXVqUkpLWndqZmJPbm04Q05MTWU2cGJ4ZjN3d1NVdXZOYVFDNXAwSmFndjc3SGZRbG5oTElGVjd4Q29uWUxSU0V4Um1NUFdPOUpSd1lwT013ZDNwTF9UOExGaG1FMjJFYjRmQm5FODY5SUdad2Z3SW_SAZMBQVVfeXFMTXp5Uk1raWtiaEZDTnFJR2tOS2E3M2Rva1h3RXRiUHVaYnJoSmJxRzBFSDNDWTY4XzhkTE43MzBIU25KM0tVTTU1d05Pb1pxQVNjR0FBWG1TTjZ3Tk95ampHTjNZX1UxaUlfQlpCY0hOdmxQMnpxVGhYaHZUTVVuc3lQVkx1ZnBXRHVod1Q1VndKNFBF?oc=5",
-      "pubDate": "Thu, 24 Dec 2026 07:35:00 GMT",
-      "source": "Chosunbiz",
-      "sourceUrl": "https://biz.chosun.com",
-      "descHref": "",
-      "category": "global",
-      "resolvedUrl": "https://biz.chosun.com/jp/jp-retail/2026/12/24/XUYAD37Z7NE5NDBOMJLPWPBH5Y/",
       "img": "",
       "summary": ""
     },
@@ -1267,18 +1903,6 @@
       "summary": ""
     },
     {
-      "title": "日本Ｍ＆Ａ - 日本経済新聞",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9YNUFuVnltYVVsTUlyRUdPQVl4bktNTk01VDJrWXZzb2pnY2pIVXRybEtzQkdEYmJza1FGYkI3YzlXei11dmZvakE2VXdYUUxQTjgyNXlKamdYUHVEV19GWl9Yb1ptdmlmM3c?oc=5",
-      "pubDate": "Thu, 24 Dec 2026 07:30:00 GMT",
-      "source": "日本経済新聞",
-      "sourceUrl": "https://www.nikkei.com",
-      "descHref": "",
-      "category": "ma",
-      "resolvedUrl": "https://www.nikkei.com/nkd/disclosure/tdnr/20261224502886/",
-      "img": "",
-      "summary": ""
-    },
-    {
       "title": "英インペリアル、JTと米社の6.2兆円買収案に賛同 1月に正式提案へ - 日本経済新聞",
       "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9leHN6Z1UzbkFxTXBvMTg4UE5hNFZNZExIZDJhMDUtVGVnTXg5MjhON2pSeG1LcEtyU3VxSDk1NzBWOENYT1JfY0M0YlFCWU9hdHVGUWRuTHA4bE9GNmhzWnVMSlp6VW9ZSkd4bw?oc=5",
       "pubDate": "Thu, 24 Dec 2026 07:23:45 GMT",
@@ -1327,54 +1951,6 @@
       "summary": "【NQN香港=山下唯】24日の韓国株式市場で総合株価指数（KOSPI）は続伸した。終値は前日比22.99ポイント（0.44%）高の5246.43だった。前日の米株式相場の上昇が支えとなり、韓国市場でも投資家心理の改善を映した買いが優勢となった。もっとも、クリスマスシーズンとあって薄商いとなるなか、あす25日の休場を控えた持ち高調整"
     },
     {
-      "title": "ギックス(9219)配当異動 - 日本経済新聞",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB0eHVfVjA3eFdZWWU3U3BweDBsalppRmdmSjRmdFNrUkVYdThLdG9rdzZPRU5SQVVmS3p3Sm5wajUwNTIya1ZCLV9EQ0RsTUJJRGtlaTJ2VHJKeUMzVlRhVlF6dHlDbjEwV05Jbw?oc=5",
-      "pubDate": "Thu, 24 Dec 2026 06:52:17 GMT",
-      "source": "日本経済新聞",
-      "sourceUrl": "https://www.nikkei.com",
-      "descHref": "",
-      "category": "global",
-      "resolvedUrl": "https://www.nikkei.com/article/DGXZMSZ9921933U6A221C2000000/",
-      "img": "https://www.nikkei.com/.resources/k-components/rectangle.rev-d54ea30.png",
-      "summary": "ギックス(9219)1株配（円）26."
-    },
-    {
-      "title": "人事、住友不動産ハウジング - 日本経済新聞",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9lTEFWMHZuNUhiSTBJS0RoVEVRcFEyeFJWZlNEMWlPXzN3XzlRX1VGOUtNRFpjWkgtNF9uRjlqZElyaEFRSkFzNXN3QUlLT3pnVThmYXU1VGh2Z08tNWZ4ZnRMekUyQWp4N0hHVg?oc=5",
-      "pubDate": "Thu, 24 Dec 2026 06:47:29 GMT",
-      "source": "日本経済新聞",
-      "sourceUrl": "https://www.nikkei.com",
-      "descHref": "",
-      "category": "global",
-      "resolvedUrl": "https://www.nikkei.com/article/DGXZTSJP50401_U6A221C2000000/",
-      "img": "https://www.nikkei.com/.resources/k-components/rectangle.rev-d54ea30.png",
-      "summary": "（2027年1月1日）戸建新築そっくりさん事業本部北日本事業所長（北関東信越事業所長）井上寛隆▽同北関東信越事業所長、"
-    },
-    {
-      "title": "人事、H.U.グループホールディングス - 日本経済新聞",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5HeTdMbnV3UHFrUUFUNVNDMnJ2d0NUWXh5VFpGTVZHVWFoTmgzUzNyS3dMdzdTREdpTWZ3NVZBVUYyWDZOMG5FcVBuZ2ZYUkNfM2JoT3pxS240OGxUYUpmOWlpVEYxT2x2b1pWSQ?oc=5",
-      "pubDate": "Thu, 24 Dec 2026 06:47:27 GMT",
-      "source": "日本経済新聞",
-      "sourceUrl": "https://www.nikkei.com",
-      "descHref": "",
-      "category": "global",
-      "resolvedUrl": "https://www.nikkei.com/article/DGXZTSJJ50301_U6A221C2000000/",
-      "img": "",
-      "summary": ""
-    },
-    {
-      "title": "人事、富士精工 - 日本経済新聞",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9wY2lJT3dkX055SzNrdllSMGktMDhwUEIzNVVUR0JEX2xJbUdGUE9Nd0F6QUVISy1mcUt6U1U0dnZmeHlYeVU0VUdNZWd2bExlN29hSTlUN2xTM1J2b2NEN0dhSFdlLVBSX1p6Ng?oc=5",
-      "pubDate": "Thu, 24 Dec 2026 06:47:27 GMT",
-      "source": "日本経済新聞",
-      "sourceUrl": "https://www.nikkei.com",
-      "descHref": "",
-      "category": "global",
-      "resolvedUrl": "https://www.nikkei.com/article/DGXZTSJF51001_U6A221C2000000/",
-      "img": "https://www.nikkei.com/.resources/k-components/rectangle.rev-d54ea30.png",
-      "summary": "（2027年3月1日）技術部門開発（ACCUROMMCentralEurope社長）岩堀敦志▽同技術（生産技術）勝田淳哉▽生産部門調達（本社製造）天満"
-    },
-    {
       "title": "三菱自、11月の生産・販売・輸出実績を発表 - 日本経済新聞",
       "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5sbzFyT1hadE9qYmlMNXNHN1dyYXNXOXdQZ2M4MDhKZV9YRmFucHVqUHdyVDBMS05kWWd5ZFhTZlFSOGYyYmdNbldRZnFvREFLb1l6Y0I1SjgtS0VsQWFOa01Ic0pXcFEtTkV3WQ?oc=5",
       "pubDate": "Thu, 24 Dec 2026 06:45:04 GMT",
@@ -1421,18 +1997,6 @@
       "resolvedUrl": "https://www.nikkei.com/article/DGXZRSP717181_U6A221C2000000/",
       "img": "",
       "summary": ""
-    },
-    {
-      "title": "ホンダ、11月の生産・販売・輸出実績を発表 - 日本経済新聞",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1TWWVWbDBIR195WXpuR1BSR0RaUU5mLW81QjM0bmxzRUJoZGVERG1lem4zVnZ4ckN3Z3E2cFo5OENxaGtUYUxLU2U4RENTcnA4UkVsWFN0c2FYS2VUU1M2dVJXdVQxODNSdkdlWA?oc=5",
-      "pubDate": "Thu, 24 Dec 2026 06:37:02 GMT",
-      "source": "日本経済新聞",
-      "sourceUrl": "https://www.nikkei.com",
-      "descHref": "",
-      "category": "global",
-      "resolvedUrl": "https://www.nikkei.com/article/DGXZRSP717180_U6A221C2000000/",
-      "img": "https://www.nikkei.com/.resources/k-components/rectangle.rev-d54ea30.png",
-      "summary": "【プレスリリース】発表日:2026年12月24日2026年11月度 四輪車 生産・販売・輸出実績■生産※「生産」の表資料は添付の関連資料を参照■国内販売※「国内販売」の表資料は添付の関連資料を参照■日本からの輸出※「日本からの輸出」の表資料は添付の関連資料を参照"
     },
     {
       "title": "韓国サムスン電子、米テキサス州の先端半導体製造への投資を総額最大1,330億ドルに拡大(韓国、米国) | ビジネス短信 - ジェトロ（日本貿易振興機構）",
@@ -1495,18 +2059,6 @@
       "summary": ""
     },
     {
-      "title": "フクダ電子[6960]：当社株式の大規模買付行為に関する対応策（買収への対応方針）に基づく企業価値評価特別委員会委員の一部変更のお知らせ 2026年12月24日(適時開示) ：日経会社情報DIGITAL - 日本経済新聞",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9KdS1BNVVNMzdCQVN4QkFvcl80enBDRG54anU5VEFmeFZ5NjZFdzlKbnRCUHFFSmY1NEgtdjItLTZEeEw4VnNXZEw4bTBWNThVUWN6NGN2MWpUQUs4N3dPNUtzZ3FZaXlhR3c?oc=5",
-      "pubDate": "Thu, 24 Dec 2026 06:30:00 GMT",
-      "source": "日本経済新聞",
-      "sourceUrl": "https://www.nikkei.com",
-      "descHref": "",
-      "category": "ma",
-      "resolvedUrl": "https://www.nikkei.com/nkd/disclosure/tdnr/20261221599917/",
-      "img": "",
-      "summary": ""
-    },
-    {
       "title": "1000億ドル超の大型買収から国内再編まで 2026年の半導体M&amp;A動向：半導体大手はAI関連技術の獲得を急ぐ（1/3 ページ） - EE Times Japan",
       "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE15SkhjRGEwd1NlUGtzTUVLNlNMZm5yLXBSaHRoVUpGVmQxRnJfckg4WGZMS1hqb3ZYcXUyaW1Ob3JZdzNjSDFPNXFVY1c5MDNaNmNsQ3ZXZVJjdU40SFNlSHFlUjc1UVZvc1FQTW9CUQ?oc=5",
       "pubDate": "Thu, 24 Dec 2026 06:30:00 GMT",
@@ -1515,42 +2067,6 @@
       "descHref": "",
       "category": "ma",
       "resolvedUrl": "https://eetimes.itmedia.co.jp/ee/articles/2612/24/news075.html",
-      "img": "",
-      "summary": ""
-    },
-    {
-      "title": "人事、ミラタップ - 日本経済新聞",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9leTN4Zms3dHY0VjdPeFdlQ1U3aDNJM2tyOVdoelVlVVpiZ3Nud3g2dEd2SE5TX0RtVDJ0QUJoamd1SkdGbmZpT1lxZE5qUExpZjU3c1BCWHN1dkRwV296dWNfaHRpUzV6cFM2RQ?oc=5",
-      "pubDate": "Thu, 24 Dec 2026 06:27:42 GMT",
-      "source": "日本経済新聞",
-      "sourceUrl": "https://www.nikkei.com",
-      "descHref": "",
-      "category": "global",
-      "resolvedUrl": "https://www.nikkei.com/article/DGXZTSJR50101_U6A221C2000000/",
-      "img": "",
-      "summary": ""
-    },
-    {
-      "title": "人事、ベリサーブ - 日本経済新聞",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1CckRoUTlIbTluRFZQdmYzYlNHcUZFSHRHV01pbk9URXBsQVdORHZ6Tzl1T0NZRG85YUFJc0xXeDhiMmRiM1ctejVoVmY4cXI1VUk2anhUY3Jpcnc0YVlFMU9mNXppaVAzMWd2MQ?oc=5",
-      "pubDate": "Thu, 24 Dec 2026 06:27:36 GMT",
-      "source": "日本経済新聞",
-      "sourceUrl": "https://www.nikkei.com",
-      "descHref": "",
-      "category": "global",
-      "resolvedUrl": "https://www.nikkei.com/article/DGXZTSJD50101_U6A221C2000000/",
-      "img": "",
-      "summary": ""
-    },
-    {
-      "title": "人事、富士電機 - 日本経済新聞",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFA1VlA5aU5HUTczY3ltMVZHVm1IOS1JM1FQQkdmQkd0d2ZHd2FaVzhyQnhtRmZIbWxGakpFZ1Q5LTJOWXNIU2V2N1htc0lFUUJVaVVwWlB6YndEZE9UU0g3TTRpX0ExUEYyZzJrTA?oc=5",
-      "pubDate": "Thu, 24 Dec 2026 06:27:35 GMT",
-      "source": "日本経済新聞",
-      "sourceUrl": "https://www.nikkei.com",
-      "descHref": "",
-      "category": "global",
-      "resolvedUrl": "https://www.nikkei.com/article/DGXZTSJC50201_U6A221C2000000/",
       "img": "",
       "summary": ""
     },
@@ -1565,138 +2081,6 @@
       "resolvedUrl": "https://www.nikkei.com/article/DGXZQOUC243XH0U6A221C2000000/",
       "img": "https://article-image-ix.nikkei.com/https%3A%2F%2Fimgix-proxy.n8s.jp%2FDSXZQO4083322024122026000000-1.jpg?auto=compress&bg=FFFF&crop=focalpoint&fit=crop&fm=jpg&h=630&w=1200&s=16b7820dc42a0da09a65bb6e0af1070a",
       "summary": "アルフレッサホールディングス（HD）は24日、バイオ医薬品の後発薬（バイオシミラー）生産を目指すアルフェナックスバイオロジクス（東京・中央）に追加出資し、子会社化すると発表した。将来の事業化をにらみ、子会社化で意思決定を迅速化する。アルフェナックスバイオロジクスはアルフレッサHDのほか、台湾のバイオ医薬品企業マイセナックス・バイオテク、バイオ新興のキッズウェル・バイオ、カイオム・バイオサイエンス"
-    },
-    {
-      "title": "人事、三井化学 - 日本経済新聞",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1qQkd1VUtHMU9TbjRGY1VyV25INWNtaGhaQjJuQUZuOENITDhmVUIxVEl6QWI2ZEFqRU91TUd3c2lPMXc1SjZ1endkSXhxNi1TTUNtVG5ZQXpoaDBrS25TN053N0QzYVZHVWkxMQ?oc=5",
-      "pubDate": "Thu, 24 Dec 2026 06:21:18 GMT",
-      "source": "日本経済新聞",
-      "sourceUrl": "https://www.nikkei.com",
-      "descHref": "",
-      "category": "global",
-      "resolvedUrl": "https://www.nikkei.com/article/DGXZTSJA50501_U6A221C2000000/",
-      "img": "https://www.nikkei.com/.resources/k-components/rectangle.rev-d54ea30.png",
-      "summary": "（2027年1月1日）二軸経営推進室担当兼二軸経営推進室長、執行役員経営企画・石井俊光〔ライフ&ヘルスケアソリューション事業本部〕ビジョンケア材料事業部長（ビジョンケア材料事業部副事業"
-    },
-    {
-      "title": "人事、東洋カーマックス - 日本経済新聞",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1ScG5iaXdTUmp1N0U2T0tCOEFKdXNDNGU2eGNGN0VBM1B4c2dUWTZkVEVBdjd6UHd6aV84emg4YWJUQzF6ejdVYzY5LWE2LU5OSFRnenVzLTdhMzR4azRRcFdRdnYyanJUNGRFRQ?oc=5",
-      "pubDate": "Thu, 24 Dec 2026 06:21:15 GMT",
-      "source": "日本経済新聞",
-      "sourceUrl": "https://www.nikkei.com",
-      "descHref": "",
-      "category": "global",
-      "resolvedUrl": "https://www.nikkei.com/article/DGXZTSJA50401_U6A221C2000000/",
-      "img": "",
-      "summary": ""
-    },
-    {
-      "title": "JR西日本と日本旅行、団体専用臨時列車「つながる・めぐる能登」号の運転について発表 - 日本経済新聞",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5iOGlrYk1ST1FRNW1UZ0trc1lrdlFzdDREUGdPZGZwdHNoaHVWeFhJNUNPZTZiN0hhU0Z5NnNheGIyemMtTGlHRE5RRU1EWjdDQmxsdm85YTFweWFhbDhqOXhlZGxsZlBzbHN5ag?oc=5",
-      "pubDate": "Thu, 24 Dec 2026 06:13:10 GMT",
-      "source": "日本経済新聞",
-      "sourceUrl": "https://www.nikkei.com",
-      "descHref": "",
-      "category": "global",
-      "resolvedUrl": "https://www.nikkei.com/article/DGXZRSP717173_U6A221C2000000/",
-      "img": "",
-      "summary": ""
-    },
-    {
-      "title": "人事、ニッセイ・ウェルス生命保険 - 日本経済新聞",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1tTGhPb0RwWTBaemo1OUxueXc2dFNnQUVITEo5TlUzbGlKd2NuNHBPU0NVMVVySzBZSTdlRjhxbGtSYXdBenpDcUZFbnliMHBQZzlsd2h0LVdSOGhXeVR1RVpSYkR1aXd5OXhVZg?oc=5",
-      "pubDate": "Thu, 24 Dec 2026 06:06:42 GMT",
-      "source": "日本経済新聞",
-      "sourceUrl": "https://www.nikkei.com",
-      "descHref": "",
-      "category": "global",
-      "resolvedUrl": "https://www.nikkei.com/article/DGXZTSJU50101_U6A221C2000000/",
-      "img": "",
-      "summary": ""
-    },
-    {
-      "title": "Looop、2027年4月からのエアコン省エネ基準引き上げを前に「家電の買い替えに関する調査」の結果を発表 - 日本経済新聞",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE51ZjRKenFYX3ZraW1NaFY0Z05QOTdXTXRieUhsaXljVTBmaGU4YXJNVnJabDRmNmhrbnRKaTQ5bjJCQ0V0dmM1X0llbHJEWHlpdFZHZEx6S2JWMXJuakpfOXFZZmhkRWd2aWdOTA?oc=5",
-      "pubDate": "Thu, 24 Dec 2026 06:04:05 GMT",
-      "source": "日本経済新聞",
-      "sourceUrl": "https://www.nikkei.com",
-      "descHref": "",
-      "category": "global",
-      "resolvedUrl": "https://www.nikkei.com/article/DGXZRSP717169_U6A221C2000000/",
-      "img": "",
-      "summary": ""
-    },
-    {
-      "title": "人事、豊田自動織機 - 日本経済新聞",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBwY1pOVUhTaWItenVlVU5Db3U0SW1STDlMdGVfMFoyRWxIRkljOE9nSzY4Q3NzLWI5VE9LbkZnNS0tNC1oTGtQUGlkMzRGZks2WHB5TkswZHg3cnkzc0tOd25LOWhJRXJuN0NSUg?oc=5",
-      "pubDate": "Thu, 24 Dec 2026 06:00:22 GMT",
-      "source": "日本経済新聞",
-      "sourceUrl": "https://www.nikkei.com",
-      "descHref": "",
-      "category": "global",
-      "resolvedUrl": "https://www.nikkei.com/article/DGXZTSJF50401_U6A221C2000000/",
-      "img": "",
-      "summary": ""
-    },
-    {
-      "title": "「小型化の壁」を超える日本の精密技術 欧州エレクトロニクス市場に挑む - ジェトロ（日本貿易振興機構）",
-      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5CeVdoZkluUWtDY0N4V1Bad1Y4SUh2bEtZdzFqamk1OFRaSWpwMUlpR282TnZnX290SjZSa2duX0dzY1VUblhpR3pnd0xZT19OTXNEamUteHZLQ3BGZURhUjQ1QnV3cGdMVHR2T2hyX01sVUk?oc=5",
-      "pubDate": "Thu, 24 Dec 2026 05:53:52 GMT",
-      "source": "ジェトロ（日本貿易振興機構）",
-      "sourceUrl": "https://www.jetro.go.jp",
-      "descHref": "",
-      "category": "global",
-      "resolvedUrl": "https://www.jetro.go.jp/tv/internet/2026/12/27087f941d8063ce.html",
-      "img": "",
-      "summary": ""
-    },
-    {
-      "title": "人事、日清紡メカトロニクス - 日本経済新聞",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1zUnZQZzNuZ0tmTnhNelAtR0JidDhCcFNXdWtDMWZfVUljRXdkY3NMbnNQTmJVSG5TSUV1S3NzSGc4Rk1VTFpXTzhVSlcwWnVzQUowcGwyRUdaR1NSM0hON2RNV0J4Y2cwdm5OcA?oc=5",
-      "pubDate": "Thu, 24 Dec 2026 05:43:47 GMT",
-      "source": "日本経済新聞",
-      "sourceUrl": "https://www.nikkei.com",
-      "descHref": "",
-      "category": "global",
-      "resolvedUrl": "https://www.nikkei.com/article/DGXZTSJF50201_U6A221C2000000/",
-      "img": "",
-      "summary": ""
-    },
-    {
-      "title": "人事、TAフロンティア - 日本経済新聞",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1qRmV6Vzh3bUZEZEg2NW5SOXBmbGtRcXpGNk5oYXdTSC1fRlJJQ2h0QnExc2UzWDg0ekgyd01FcWF0RG9iNHlEVHg3eDFKVXdjYzMtT195VjBQelNKVTdyRXlaNm1Hbk80UU9TTA?oc=5",
-      "pubDate": "Thu, 24 Dec 2026 05:43:40 GMT",
-      "source": "日本経済新聞",
-      "sourceUrl": "https://www.nikkei.com",
-      "descHref": "",
-      "category": "global",
-      "resolvedUrl": "https://www.nikkei.com/article/DGXZTSJA50201_U6A221C2000000/",
-      "img": "https://www.nikkei.com/.resources/k-components/rectangle.rev-d54ea30.png",
-      "summary": "（2027年1月1日）生活製品本部長、取締役兼執行役員産業資材部門長辻岡彰▽東京支社長（名古屋支社長"
-    },
-    {
-      "title": "人事、帝人 - 日本経済新聞",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1VOV85R1JDWk5NNklHaGJ1cUpEQ2szOWZmYWtNQTdmbnZ1SXBUSEtPdzV3N1RXTFkwRlFXampIeERaczNMN3ZFemhDR1duX2k4OVp4TmlfWXVQS0ZvcFpYY3U3MVB4TWRvOHBzbQ?oc=5",
-      "pubDate": "Thu, 24 Dec 2026 05:43:38 GMT",
-      "source": "日本経済新聞",
-      "sourceUrl": "https://www.nikkei.com",
-      "descHref": "",
-      "category": "global",
-      "resolvedUrl": "https://www.nikkei.com/article/DGXZTSJA50101_U6A221C2000000/",
-      "img": "",
-      "summary": ""
-    },
-    {
-      "title": "ANAHD、海外ツアー参加者2.4万人の個人情報漏洩 マイル番号も流出 - 日本経済新聞",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFA5UHY3ZUhxT3RacENVRWRpSWpTdHlQZURBMjdTOWlJTkVBWXZONGlmNzFkNDliMGpubU5RMS1PSnJDMVV3aFhxbHltRGRIdUtkTW1XQUVIUFVwV3lQVHpxRE1lVk01Y2FnbVVweA?oc=5",
-      "pubDate": "Thu, 24 Dec 2026 05:42:13 GMT",
-      "source": "日本経済新聞",
-      "sourceUrl": "https://www.nikkei.com",
-      "descHref": "",
-      "category": "global",
-      "resolvedUrl": "https://www.nikkei.com/article/DGXZQOUC243SG0U6A221C2000000/",
-      "img": "https://article-image-ix.nikkei.com/https%3A%2F%2Fimgix-proxy.n8s.jp%2FDSXZQO4083286024122026000000-1.jpg?auto=compress&bg=FFFF&crop=focalpoint&fit=crop&fm=jpg&h=630&w=1200&s=0bb903d60f184796e6db860c31bd475f",
-      "summary": "ANAホールディングス（HD）は24日、海外旅行のツアー参加者2万4800人の個人情報が漏洩したと発表した。ツアーの企画や手配に利用しているシステムに不正アクセスがあった。対象は2023年8月24日から26年12月8日にかけて、旅行商品「ANAトラベラーズ海外ツアー」を"
     },
     {
       "title": "中国、「標準必須特許ライセンスガイドライン」を公表(中国) | ビジネス短信 - ジェトロ（日本貿易振興機構）",
@@ -1731,18 +2115,6 @@
       "descHref": "",
       "category": "global",
       "resolvedUrl": "https://www.jetro.go.jp/biznews/2026/12/6e90888046207caf.html",
-      "img": "",
-      "summary": ""
-    },
-    {
-      "title": "企業の海外進出や人材確保を支援 宇都宮大学とジェトロが協定（とちぎテレビ） - Yahoo!ニュース",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9XWVVoa0t0dlFnYzR4R1lkSGV6akN3M0N6NWJqdUJpSUxqZUthSzZXeTFpd1dhcU9Hd0xId0hjSW53MXZOYTdGMy1vczR5Z3dKRTNLeDI4WjI2OUxTa1pnblUxSHNKNjUwbHVJelVpTFpXd1BYZDFmTi1Eckc2Znc?oc=5",
-      "pubDate": "Thu, 24 Dec 2026 05:35:01 GMT",
-      "source": "Yahoo!ニュース",
-      "sourceUrl": "https://news.yahoo.co.jp",
-      "descHref": "",
-      "category": "global",
-      "resolvedUrl": "https://news.yahoo.co.jp/articles/bb909eb5f003655672026aeef2912bbbf3cb86ce",
       "img": "",
       "summary": ""
     },
@@ -1793,30 +2165,6 @@
       "resolvedUrl": "https://www.nikkei.com/article/DGXZRSP717160_U6A221C2000000/",
       "img": "https://article-image-ix.nikkei.com/https%3A%2F%2Fimgix-proxy.n8s.jp%2FDSXZQO4083745024122026000000-1.jpg?auto=compress&bg=FFFF&crop=focalpoint&fit=crop&fm=jpg&h=630&upscale=false&w=1200&s=0e1d9f9df0cfcdc5c33cd4cb9c303d49",
       "summary": "【プレスリリース】発表日:2026年12月24日三菱商事グループのASEANファンド「AIGF III」への出資ついて〜ASEAN地域における新たな事業機会創出と食農関連産業の発展に向けて〜農林中央金庫（以下、「当金庫」）は、このたび、三菱商事株式会社の100%子会社であり、シンガポールを拠点にASEAN地域で投資ファンドを運営するAIGF Advisors Pte.Ltd.（CEO&"
-    },
-    {
-      "title": "人事、クラシエ - 日本経済新聞",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1Vd1RENjZlc1dpQ3NBX3I2bzNGN1N3OVdtVmgyWUJwTE9GRTZvS0dKODFIdXdJQklscjY5QVNlNzkyc1ZINUV2ME1CdzdXQjk0Rmd3Y3gtOWZBMW5jUFRua3BISEtaWmZXcjZOZg?oc=5",
-      "pubDate": "Thu, 24 Dec 2026 05:20:05 GMT",
-      "source": "日本経済新聞",
-      "sourceUrl": "https://www.nikkei.com",
-      "descHref": "",
-      "category": "global",
-      "resolvedUrl": "https://www.nikkei.com/article/DGXZTSJJ50101_U6A221C2000000/",
-      "img": "",
-      "summary": ""
-    },
-    {
-      "title": "東京スター銀行、フロンティア・マネジメントとM&amp;A等に関する業務提携契約を締結 - 日本経済新聞",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBZWm00RzVhZU5fZXBERHZUTldKYXVzWkplYTNKdTBVSEVFNTdfMnB4TlZpUXktc0FQR1dSYXJidDVWb0JsZjVqZW1uNTJSYmtrRnFDMVkxZUo1ZmwxcXE1RjBjcVFPZHFWVE15OQ?oc=5",
-      "pubDate": "Thu, 24 Dec 2026 05:19:01 GMT",
-      "source": "日本経済新聞",
-      "sourceUrl": "https://www.nikkei.com",
-      "descHref": "",
-      "category": "ma",
-      "resolvedUrl": "https://www.nikkei.com/article/DGXZRSP717158_U6A221C2000000/",
-      "img": "https://www.nikkei.com/.resources/k-components/rectangle.rev-d54ea30.png",
-      "summary": "【プレスリリース】発表日:2026年12月24日フロンティア・マネジメント株式会社とM&A等に関する業務提携契約を締結台湾ネットワークとM&Aの専門性を生かし、クロスボーダーM&Aや事業承継への対応を強化株式会社東京スター銀行（東京都港区、代表執行役頭取 伊東 武）は、このたび、フロンティア・マネジメント株式会社（東京都港区、代表取締役 大西 正一郎）と、M&"
     },
     {
       "title": "日本のクリエイターに、世界という選択肢を。MOSH×Pensight、海外事業展開支援を2027年より本格始動 - PR TIMES",
@@ -1939,18 +2287,6 @@
       "summary": ""
     },
     {
-      "title": "シナジーを最大化するJTのM＆A 【第1回】M＆Aは人財戦略である：デジタル：日立 - Hitachi Global",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOYkhxdFlURkFjR25sZHJCQU9PZHdnVjFIeFhmSVhGSXFxTkFkUXNXWlNuR0d1RE90T2t2VGZLUzRmeUFTUktrdnlpZjBkYXZQWkd3WTVtRHp5NjlpLUdyeTlFWm1qQ0lFdjduU2ZuY3MyWjNiMEZIUl9pWW9lanNxX2JIWWpidFlmQzZZVTJZTGlsNUJTLTJRV01IdU1JRFd1LXdB?oc=5",
-      "pubDate": "Thu, 24 Dec 2026 03:49:33 GMT",
-      "source": "Hitachi Global",
-      "sourceUrl": "https://www.hitachi.com",
-      "descHref": "",
-      "category": "ma",
-      "resolvedUrl": "https://www.hitachi.com/ja-jp/products/digital/highlights/insights/new-corporate-management/17236939/",
-      "img": "",
-      "summary": ""
-    },
-    {
       "title": "「Lumadaのグローバル展開の加速」～グローバルDXパートナーに向けて～ 【第2回】グローバルロジック社 プレジデント&amp;CEO シャシャンク・サマント HSIF2021講演 - Hitachi Global",
       "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPR3FEV3BPVi1CX0t1RWpSZkpWYlFNWms4eE01OXV2emdTTFYzUl9vOVh3dEpWVDBkUjItRFVoWmpyWl9lUEZWOEVlcVp3N2RWOGJtcDZkSnhJU2tpcVduNlZXNkZBZElkb0stZTRhdTQzYWFwRDZHQ2lma0hSbFV1MmEta0pLc180eHc?oc=5",
       "pubDate": "Thu, 24 Dec 2026 03:49:29 GMT",
@@ -2035,6 +2371,18 @@
       "summary": ""
     },
     {
+      "title": "EC・小売の当事者がつくる、コマース専門のM&amp;Aの場」CommerceX M&amp;A、小売・EC・Webマーケ領域に特化したM&amp;Aメディアプラットフォーム「CXMA」の提供を開始 - PR TIMES",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBERGpybTF2M0JFN0FGTU1fV2Rwd3pRazJkQUZqZERBaEVCRU5RU256eXN5LXhkcUZkVTZkaVphRW0tS2w4YlpRbkZJUTVkcUNqUndIQlBkYkljUmNIcGUyLWE2TEpMa2dzc2Z3?oc=5",
+      "pubDate": "Thu, 24 Dec 2026 02:00:02 GMT",
+      "source": "PR TIMES",
+      "sourceUrl": "https://prtimes.com",
+      "descHref": "",
+      "category": "ma",
+      "resolvedUrl": "https://prtimes.com/main/html/rd/p/000000002.000195603.html",
+      "img": "",
+      "summary": ""
+    },
+    {
       "title": "セブン成長戦略で明暗 データ活用へ外部連携、東欧企業への出資は断念 - 日本経済新聞",
       "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9UUVdVWS10WmZFX2x1aVFYbmZsRTlGOUszc0NEbTJuZVJCT2VuY2h1WEJDRS1ERE51TFBrbnU2c09URnl0NzZLWHdlYmZuQUJ0OWxLZzYtM3drZ1lZWmdHWWVCNE9ZbTQ0Ri1udA?oc=5",
       "pubDate": "Thu, 24 Dec 2026 02:00:00 GMT",
@@ -2045,18 +2393,6 @@
       "resolvedUrl": "https://www.nikkei.com/article/DGXZQOUC1746G0X11C26A2000000/",
       "img": "https://article-image-ix.nikkei.com/https%3A%2F%2Fimgix-proxy.n8s.jp%2FDSXZQO4062274021122026000000-1.jpg?auto=compress&bg=FFFF&crop=focalpoint&fit=crop&fm=jpg&fp-x=0.26&fp-y=0.36&h=630&w=1200&s=0305514bf41e218d4937a9e0f900a537",
       "summary": "セブン&アイ・ホールディングス（HD）にとって2026年は国内外の成長戦略で明暗が分かれた年になった。国内では次世代店舗などの開発に向けてソフトバンクグループ（SBG）などと資本業務提携を決めた。一方で東欧企業への出資を断念するなど世界展開は停滞している。「27年は変革プログラム実行の年にする」。セブンのスティーブン・ヘイズ・デイカス社長は日本経済新聞社の取材に対して、こう意気込みを語った。念"
-    },
-    {
-      "title": "EC・小売の当事者がつくる、コマース専門のM&amp;Aの場」CommerceX M&amp;A、小売・EC・Webマーケ領域に特化したM&amp;Aメディアプラットフォーム「CXMA」の提供を開始 - AGARA 紀伊民報",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9KMm8ybVdzcGVXZ3BVenBjVEw1OGthUG91WXpadFM5MUlrMDRaWjRER001ZnNBU09YSmViaFk5SUpXeG5fR3NGOW03U19PSlF3R29rR243d2JadlRwdEs0WA?oc=5",
-      "pubDate": "Thu, 24 Dec 2026 02:00:00 GMT",
-      "source": "AGARA 紀伊民報",
-      "sourceUrl": "https://www.agara.co.jp",
-      "descHref": "",
-      "category": "ma",
-      "resolvedUrl": "https://www.agara.co.jp/article/731140?rct=pr_times",
-      "img": "",
-      "summary": ""
     },
     {
       "title": "車部品の輸入5年で7割増 中国製流入、トヨタ･日産提携交渉の背景に - 日本経済新聞",
@@ -2179,6 +2515,18 @@
       "summary": ""
     },
     {
+      "title": "JTとアルトリア、インペリアル・ブランズに「最終提案」 5度目で1株40ポンドの現金 ｜Seizo Trend - ビジネス+IT",
+      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1KMGpUQ1JsaDFqMmpuUlVIdFJBcHBMVnl6Q29JMFJPVHBpdDloZWxEbUl6R0ZiN2xUcnAyS19aUi05UHFLcWpsbmlocE9mOUU?oc=5",
+      "pubDate": "Wed, 23 Dec 2026 23:55:00 GMT",
+      "source": "ビジネス+IT",
+      "sourceUrl": "https://www.sbbit.jp",
+      "descHref": "",
+      "category": "ma",
+      "resolvedUrl": "https://www.sbbit.jp/article/st/189623",
+      "img": "",
+      "summary": ""
+    },
+    {
       "title": "タイガー・ウッズ氏ら創業の新リーグ運営TMRW Sports、評価額12億ドルでシリーズBを完了 - BRIDGE（ブリッジ）",
       "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9fclo1ZXNvMnZhTjhJUGtPNjFZSjFzUnNiQURzbWtVZ1ktVzVISjFQR1IyYUtEanI5SkN5a2xjUXJIY1ZJTDZtTjlvTlU3MHR4V01CSV9lTEppWlRpcVE?oc=5",
       "pubDate": "Wed, 23 Dec 2026 23:50:00 GMT",
@@ -2239,18 +2587,6 @@
       "summary": "人工知能（AI）を悪用したサイバー攻撃の急増は、2026年にセキュリティー市場を大きく変えた。米セキュリティー大手クラウドストライク・ホールディングスのジョージ・カーツ最高経営責任者（CEO）に脅威の見通しや日本との連携について聞いた。クラウドストライク・ホールディングス　米国を代表するセキュリティー企業。世界中からデータを集め、未知の攻撃からパソコンやサーバーをリアルタイムで守る技術が強み。11月に同業米ゼットスケーラーを7兆円で買収すると発表した。"
     },
     {
-      "title": "東電ＰＧ副社長・大石峰士氏に聞く／海外事業拡大に力 – - 電気新聞ウェブサイト",
-      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9sYVNUVXVTWUJBZ0NFT0R3N1NmNUlYQ2RUOXNmQU5GX0UwRk9faC10enh4TUNfZWpJa0RMVTJLVnFHRUZ2ZEpLMGR3aUZ1Nl9qQ250dHhNVQ?oc=5",
-      "pubDate": "Wed, 23 Dec 2026 21:02:59 GMT",
-      "source": "電気新聞ウェブサイト",
-      "sourceUrl": "https://www.denkishimbun.com",
-      "descHref": "",
-      "category": "global",
-      "resolvedUrl": "https://www.denkishimbun.com/archives/421917",
-      "img": "",
-      "summary": ""
-    },
-    {
       "title": "兼松･宮部社長が語るIDAJ500億円買収の狙い､商社の強み生かしICT事業起点に｢ソリューションプロバイダー｣へ進化 - 東洋経済オンライン",
       "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1nNDdXVlM2TFkwYlpHLWxMV3RWb3V0dlMtTlFzbnF3bXpiZGduNG1lczhFNXUtQlRJc0IycUlwWkNaanZYSXpseFhHTV8yTlE4YkpFMVpTTlVBem5ZV2dz?oc=5",
       "pubDate": "Wed, 23 Dec 2026 21:00:00 GMT",
@@ -2261,18 +2597,6 @@
       "resolvedUrl": "https://toyokeizai.net/articles/-/967592?display=b",
       "img": "https://tk.ismcdn.jp/mwimgs/d/2/1200xm/img_d236f9c5018d8a8bc50c4f32e1cad93a1015114.jpg",
       "summary": "――前26年3月期に過去最高純利益を更新し325億円を計上、今期予想も385億円に上方修正しました。好調な業績の背景は？稼ぎ頭はICTソリューション部門と電子・デバイス部門のモバイル（携帯電話販売代…"
-    },
-    {
-      "title": "愛知製鋼、ムギネ酸類を世界展開 農作物高温対策に - 化学工業日報 電子版",
-      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1lWWRzOGFodEt2LUFHd1FSZ05zMHpNeUVuWHZqMXcxV0VSeFM1MVNrcUZ3OXRVVHA2TmRsTDdBVUt1b2xadmF1VFZWZUxYZldYUG5F?oc=5",
-      "pubDate": "Wed, 23 Dec 2026 20:03:32 GMT",
-      "source": "化学工業日報 電子版",
-      "sourceUrl": "https://chemicaldaily.com",
-      "descHref": "",
-      "category": "global",
-      "resolvedUrl": "https://chemicaldaily.com/archives/896770",
-      "img": "",
-      "summary": ""
     },
     {
       "title": "北海道帯広のそらグループ、金融仲介好調 2カ月で預かり資産100億円 - 日本経済新聞",
@@ -2371,6 +2695,18 @@
       "summary": "かんぽ生命保険は大和証券グループ本社傘下の運用大手、大和アセットマネジメントにおよそ1000億円を追加出資する方針を固めた。出資比率を現在の20%から35%に引き上げる。大和アセットは調達した資金を活用し、運用会社の買収を検討する。近く発表する。大和アセットが第三者割当増資を実施し、かんぽ生命が全額引き受ける。かんぽ生命と大和証券グループ本社は2024年に資本業務提携した。かんぽ生命が大和ア"
     },
     {
+      "title": "エレファンテック、AI半導体基板で米国進出 70億円調達 - 日本経済新聞",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE03YU9GTHZneTNkb193YlFHbjM4dGRmZDBiaVQ4Y3hUNDZCRExLaWNzWUQwcXhDaF8zbWluc01EbldLcDJ0dGhrR09uejQxNnl1VWhZQ0RzNkozTF9CZ1hFQnpoUEdyaFhyRWtZQQ?oc=5",
+      "pubDate": "Wed, 23 Dec 2026 17:00:00 GMT",
+      "source": "日本経済新聞",
+      "sourceUrl": "https://www.nikkei.com",
+      "descHref": "",
+      "category": "funding",
+      "resolvedUrl": "https://www.nikkei.com/article/DGXZQOUC2327H0T21C26A2000000/",
+      "img": "https://article-image-ix.nikkei.com/https%3A%2F%2Fimgix-proxy.n8s.jp%2FDSXZQO4078039023122026000000-1.png?auto=compress&bg=FFFF&crop=focalpoint&fit=crop&fm=jpg&h=630&upscale=false&w=1200&s=79a60382c8ce9cf4381bbdb1271c67a9",
+      "summary": "半導体基板向けの材料や製造装置を開発するエレファンテック（東京・中央）は人工知能（AI）サーバー向けの事業に進出した。米国を拠点に大手半導体メーカーへの製品販売を目指す。事業資金として70億円を調達した。エレファンテックは2014年に設立された。金属インクと基板製造装置を開発し、半導体基板上に銅の層を作れる技術を持つ。従来は汎用半導体向けに基板材料や製造装置を提供してきたが、今後はAIサーバー"
+    },
+    {
       "title": "バッファロー、自社株買いで「海外株主」5割以下に 買収の制約解消 - 日本経済新聞",
       "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9tY0NjT3k4ektsS2xBWEI1WjZYS2lvLUhrRWg4SnpjNEs0b3Z3Q2lxTjB4ZklfVlRuV2lwajFCOERGUkxELUU0UkdSV2tfRlJGNUhpUlR3OTNqV0pGWEkyYVBjbVdhczlkUWVDcw?oc=5",
       "pubDate": "Wed, 23 Dec 2026 17:00:00 GMT",
@@ -2391,6 +2727,18 @@
       "descHref": "",
       "category": "global",
       "resolvedUrl": "https://www.jetro.go.jp/biznews/2026/12/eadc6c663bb030c7.html",
+      "img": "",
+      "summary": ""
+    },
+    {
+      "title": "11月の日本の中東からの輸入額は前年同月比57.5％増、貿易赤字が拡大(日本、中東) | ビジネス短信 - ジェトロ（日本貿易振興機構）",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9CeWZnVlVUVWNoZGlWdzRjeFZsWEEzUEhVdmlweXI5cTc5YWxYNHphRlBMamtVQVlHLXVIcHhLS1h6MkhsbUUtZzJQdVJfd2FYMk9hYldCQWVhbno0T3V2VlNnRVpvaTNhTnZZaWVB?oc=5",
+      "pubDate": "Wed, 23 Dec 2026 15:35:42 GMT",
+      "source": "ジェトロ（日本貿易振興機構）",
+      "sourceUrl": "https://www.jetro.go.jp",
+      "descHref": "",
+      "category": "global",
+      "resolvedUrl": "https://www.jetro.go.jp/biznews/2026/12/5891ea7cd2d395f2.html",
       "img": "",
       "summary": ""
     },
@@ -2479,6 +2827,18 @@
       "summary": "日経BP（東京・港）は24日、医療用人工知能（AI）のアイリス（東京・千代田）と資本業務提携したと発表した。アイリスが手掛ける医師向けの文献検索AI「Evidence Finder（エビデンスファインダー）」と、日経BPの医療情報サイト「日経メディカルOnline」を連携させる。出資額は非公表。エビデンスファインダーは医師の質問に対し、米国立医学図書館の文献データベース「PubMed（パブメド"
     },
     {
+      "title": "LINEヤフー陣営、カカクコム買収提案価格3900円程度に EQT案上回る - 日本経済新聞",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE80QnBSS0poUlhzbDRhbHpyWVdrOEJ0bWIydl9PMlYxeUM3YUJKNGJnVGl6Z244Skp1cVhHY0hJYWVabW5QVXU5cXBWLVFlRDZBNlpmUFlDZEVuem54SzVTcGFqSE9zdjF3UkNtcA?oc=5",
+      "pubDate": "Wed, 23 Dec 2026 14:46:05 GMT",
+      "source": "日本経済新聞",
+      "sourceUrl": "https://www.nikkei.com",
+      "descHref": "",
+      "category": "ma",
+      "resolvedUrl": "https://www.nikkei.com/article/DGXZQOUC23C7Y0T21C26A2000000/",
+      "img": "https://article-image-ix.nikkei.com/https%3A%2F%2Fimgix-proxy.n8s.jp%2FDSXZQO4080791023122026000000-1.jpg?auto=compress&bg=FFFF&crop=focalpoint&fit=crop&fm=jpg&h=630&w=1200&s=21f581e850135cc44eedf356c42a13e5",
+      "summary": "LINEヤフーと米投資ファンドのベインキャピタルが、「食べログ」などを運営するカカクコムの買収へ新たな提案を行ったことが23日分かった。TOB（株式公開買い付け）の想定価格は従前から5%程度上げ、1株あたり3900円程度とする方針だ。すでにTOBを始めている欧州系ファンドEQTの3750円を上回る。EQTは9日に現行のTOB価格を示し、17.7%の株を保有する大株主のKDDIから他陣営の買収提"
+    },
+    {
       "title": "クールジャパンの海外展開 - 国土交通省",
       "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQNGkyUnZaRGt4VXl1d1NjTENkdV9qU00wX2FmUEhseUxPM01tR2d1R2FIYlJhUUVqb1AyYXBpNlM4M0xRUkdFVmpseW1LbThackhzeE5fOVgyeUQ1YmQ0dGxFZ0htNUZSRnlXSlcyNHBfZ3VQRnVXdFZBX1JWNWJSeUVoQQ?oc=5",
       "pubDate": "Wed, 23 Dec 2026 14:25:56 GMT",
@@ -2539,18 +2899,6 @@
       "summary": "中国の比亜迪（BYD）の日本法人は軽自動車の電気自動車（EV）「ラッコ」の出荷を24日に再開する。認証手続きの資料に不備があったヘッドライトの仕様について、23日に国土交通省から必要な認可を取得した。ヘッドライトの照射方向を上下に自動で切り替える「ハイビームアシスト」機能について、照射方向を手動で切り替える仕様に変更することで認可を取得した。仕様の変更および適合を確認のうえ、完成検査に合格した"
     },
     {
-      "title": "JCRファーマ、伊製薬から34億円を調達 海外向け新薬開発を加速 - 日本経済新聞",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBLVW0wV2VVb1p6VjVpeXM3ZzM0aFpjYnB1N2p5VkwwR1NNcmxQQkdNSGVhYVhENFp3aU9JdnhIb214RE5zQlhhaDlhM2hJdEwxOHlTbHlJdngtRWdpcnlHMV83NG5USmxKT1ZwVQ?oc=5",
-      "pubDate": "Wed, 23 Dec 2026 10:15:00 GMT",
-      "source": "日本経済新聞",
-      "sourceUrl": "https://www.nikkei.com",
-      "descHref": "",
-      "category": "funding",
-      "resolvedUrl": "https://www.nikkei.com/article/DGXZQOUF238KI0T21C26A2000000/",
-      "img": "",
-      "summary": ""
-    },
-    {
       "title": "累計販売個数771万個を突破した日本発のインナーファッションブランド「tu-hacci」が海外展開を本格始動。第一弾として台湾公式越境ECサイトをオープン - 広島経済新聞",
       "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE0xVzh3V2hDQktkLVZXMlRiSzNXS1p0dC0tQ0FLWFFCaVE1U2xBcVZ3RjJyU1hGMUpDRjFnWE1IcnVwMGgxWUxyMnRKdUpqTC0zNUduUnhwNA?oc=5",
       "pubDate": "Wed, 23 Dec 2026 09:54:40 GMT",
@@ -2575,14 +2923,14 @@
       "summary": ""
     },
     {
-      "title": "七十七銀行、元支店長を懲戒解雇 融資先から「謝礼金」1285万円 - 日本経済新聞",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9PaXRNSWxvTVp4TF9HYUdRbnExVUZYY2FacldRV0lFT0g5TE45R0tFcl83NFQ0ZENIOWFGQVdqNGwxaktwRWczZW5jYzcyUkNjZ19EQlZZSTlKMUp0bHZUbVkyblpmcHc1eGpHVA?oc=5",
-      "pubDate": "Wed, 23 Dec 2026 09:30:00 GMT",
-      "source": "日本経済新聞",
-      "sourceUrl": "https://www.nikkei.com",
+      "title": "AI×越境ECで売る！越境ECセミナー | イベント情報 - ジェトロ（日本貿易振興機構）",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9Sb0plUEJBNmdUaENjZzduRDFXYm1vS1ppRndSN21aazBkUnFHWlh0Nmtza1lwZndzWkNpbFU4eGgwMW1vRWFuMnhvM1JSbW80WTE1ZDNLTUt0aDluX2FFNlFzOHJXcFE?oc=5",
+      "pubDate": "Wed, 23 Dec 2026 09:32:17 GMT",
+      "source": "ジェトロ（日本貿易振興機構）",
+      "sourceUrl": "https://www.jetro.go.jp",
       "descHref": "",
-      "category": "funding",
-      "resolvedUrl": "https://www.nikkei.com/article/DGXZQOCC236PR0T21C26A2000000/",
+      "category": "global",
+      "resolvedUrl": "https://www.jetro.go.jp/events/tcg/bfe81cb620edbfdf.html",
       "img": "",
       "summary": ""
     },
@@ -2623,28 +2971,16 @@
       "summary": ""
     },
     {
-      "title": "「クールジャパン機構」の反省ふまえアニメ・ゲーム・漫画などの海外展開支援のあり方は…コンテンツ支援法人をめぐり維新や自民が提言 | MBSニュース | 関西の最新ニュースを分かりやすく。 (1ページ) - TBS NEWS DIG",
-      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5DSmNTRFBpSWFqZjJUYnh4eW11Wlg4eW13TlAwUG9yQW9jcXNrWEczTkRWNGlhMG13bnQxUERYN2tyQWdlQnNnU012OVdqQjBUazJOcHliYy16NHhrZFd2ZjZxVm5HV0E?oc=5",
-      "pubDate": "Wed, 23 Dec 2026 09:11:21 GMT",
-      "source": "TBS NEWS DIG",
-      "sourceUrl": "https://newsdig.tbs.co.jp",
+      "title": "「クールジャパン機構」の反省ふまえアニメ・ゲーム・漫画などの海外展開支援のあり方は…コンテンツ支援法人をめぐり維新や自民が提言 - Yahoo!ニュース",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1QSTNGMzgyUDBzYWMxckgtZ3pPWUtZZzBGTDA5eTZobEtseEQ5ZkppRjFLM1YtN2h5YW9rX3hmbjl2czljX1lEN2RGX3RTM3pBMjl3TWRsUTZjWlowaEZQazhueUdEZHVBSGdDaUlwVnlncVhacVMycF95MDItZ0E?oc=5",
+      "pubDate": "Wed, 23 Dec 2026 09:09:16 GMT",
+      "source": "Yahoo!ニュース",
+      "sourceUrl": "https://news.yahoo.co.jp",
       "descHref": "",
       "category": "global",
-      "resolvedUrl": "https://newsdig.tbs.co.jp/articles/mbs/3179290?display=1",
+      "resolvedUrl": "https://news.yahoo.co.jp/articles/c44c05543fd83bc91c695b508ee02cd850a68a6d",
       "img": "",
       "summary": ""
-    },
-    {
-      "title": "第一ライフグループ、最終増益 - 日本経済新聞",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5vd2ozdnp5SFRJUm85N0tLdDh2YkdwWmI4NlVkTE5Dbmh0Z2dxN2Q2TmhsQnU1SFRESmk0UlRnQlRiQ1N2U2thX2tGVVJ4N1B2YTJ3NXJfejlwTTIyMk5mLVRTNkN6ZFRPekJXUw?oc=5",
-      "pubDate": "Wed, 23 Dec 2026 08:58:21 GMT",
-      "source": "日本経済新聞",
-      "sourceUrl": "https://www.nikkei.com",
-      "descHref": "",
-      "category": "ma",
-      "resolvedUrl": "https://www.nikkei.com/article/DGXZQOUB236690T21C26A2000000/",
-      "img": "https://www.nikkei.com/.resources/k-components/rectangle.rev-d54ea30.png",
-      "summary": "【最終増益】年金保険や貯蓄性商品の販売が拡大。豪州や米国など海外事業も復調。金利上昇で運用する債券からの利息収入が伸びるほか、株式の配当金収入や売却益が拡大し最終増益。【豪州生保買収】26年に豪"
     },
     {
       "title": "日本製紙、フィンランド子会社売却 事業価値見直しで特別損失80億円 - 日本経済新聞",
@@ -2659,30 +2995,6 @@
       "summary": "日本製紙は23日、レシートなどに使われる感熱紙を製造・販売するフィンランド子会社の十條サーマルを欧州の投資ファンドに売却すると発表した。売却額は明らかにしていない。事業価値の見直しなどに伴う構造改革費用として2027年3月期に特別損失80億円を計上する。十條サーマルは十條製紙（現日本製紙）が1992年に現地企業などと合弁で立ち上げ、14年に完全子会社化した。25年12月期の売り上げ規模は1億1"
     },
     {
-      "title": "阪急、大阪梅田駅再開発に8200億円 ツインタワーなど39年までに - 日本経済新聞",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE41Q2F3UDlCN2pta3plMHljOFA2RGF0bnMwS3ZFeGVsYWw5WURxQ3hJSDBoRURzWFJ1ZkRuVS1hX3lMZ0s1Sk1fMkFQYVdOdFVuNTBfQkJkMWZWOFlZSnl4MEVObXlfdF9RMjRMTw?oc=5",
-      "pubDate": "Wed, 23 Dec 2026 08:55:00 GMT",
-      "source": "日本経済新聞",
-      "sourceUrl": "https://www.nikkei.com",
-      "descHref": "",
-      "category": "funding",
-      "resolvedUrl": "https://www.nikkei.com/article/DGXZQOUF236AH0T21C26A2000000/",
-      "img": "",
-      "summary": ""
-    },
-    {
-      "title": "赤穂あらなみ塩を世界へ、海外市場への挑戦が生み出す新たな成長 | 地域・分析レポート - 海外ビジネス情報 - ジェトロ（日本貿易振興機構）",
-      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1QMnNGVWtSX1Vqbnc0azB4VFdURFVuelEwZlE1Z2xfYVBTaDd6MlZ5VHVNcXhIdURCNFFMektFd2lnS0lIUURIOGhTWUpRQWpmaUw5c2d0NmRaLU8wQU5HU2RkZ3BBOHZvTzNaakl4d184YkVU?oc=5",
-      "pubDate": "Wed, 23 Dec 2026 08:41:22 GMT",
-      "source": "ジェトロ（日本貿易振興機構）",
-      "sourceUrl": "https://www.jetro.go.jp",
-      "descHref": "",
-      "category": "global",
-      "resolvedUrl": "https://www.jetro.go.jp/biz/areareports/2026/e282bb5dc474a20d.html",
-      "img": "",
-      "summary": "特殊製法塩メーカーの赤穂あらなみ塩は、展示会や商談会など、ジェトロのサービスを活用しながら、積極的に海外市場開拓に取り組んでいる。短期的な費用対効果だけを考えれば容易とはいえない海外事業に、長期的な視点で取り組む同社に話を聞いた。"
-    },
-    {
       "title": "復興のシンボルとして「漆芸の聖地」へ 輪島塗の若手養成・海外展開を軸に 2026年度中に基本構想策定 - TBS NEWS DIG",
       "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE45WHFLU0ZPNDhISmh2UGpnNDZZWW1fbFFqS1ZILVR4OEVsTDhlbENEdmJreUJfWFI0bFl5ZWEtRjQxVExITVJxSEFlTlgtRmQxanJyWEZnYkdEZ3RfbDc3QzR0SXZaT2s?oc=5",
       "pubDate": "Wed, 23 Dec 2026 08:40:00 GMT",
@@ -2691,18 +3003,6 @@
       "descHref": "",
       "category": "global",
       "resolvedUrl": "https://newsdig.tbs.co.jp/articles/mro/3178654?display=1",
-      "img": "",
-      "summary": ""
-    },
-    {
-      "title": "2026年度 海外進出日系企業実態調査（ロシア編）（2026年12月） | 調査レポート - 国・地域別に見る - ジェトロ（日本貿易振興機構）",
-      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1yZTlXT3VqOGZUQXBMWXVscE1aRHpYT3FyaElIQi0wZFVqS2cyYkp0WUUxNlBKOTdFbmV3VHpHbF9iSVk1QjE4c2lJWjdVTHZNeEhMVFJKa3FUdmZjeS1VcjI2SkRqY0lUMExDNzV0OGRXaVN6T2c?oc=5",
-      "pubDate": "Wed, 23 Dec 2026 08:16:39 GMT",
-      "source": "ジェトロ（日本貿易振興機構）",
-      "sourceUrl": "https://www.jetro.go.jp",
-      "descHref": "",
-      "category": "global",
-      "resolvedUrl": "https://www.jetro.go.jp/world/reports/2026/03/1a1e0eb65367f3fb.html",
       "img": "",
       "summary": ""
     },
@@ -2727,6 +3027,18 @@
       "descHref": "",
       "category": "global",
       "resolvedUrl": "https://www.jetro.go.jp/biznews/2026/12/eab257e4705aeae1.html",
+      "img": "",
+      "summary": ""
+    },
+    {
+      "title": "EVスタートアップのスレート・オート、インディアナ州でEVピックアップトラックの生産開始(米国) | ビジネス短信 - ジェトロ（日本貿易振興機構）",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5IZi1RTHR4dlR2b3YwRnRBZVFDejBCc3Ixb1h0TFVjUU56aXJnVXljNy1QSG8wNVdoalNGSm1Yc3F5OUpwQ2lsc1pBQzY3R1FMRk9jalVNbUVHODR6OW1yWWlMMEdhdTNJX2p2cmhR?oc=5",
+      "pubDate": "Wed, 23 Dec 2026 07:35:41 GMT",
+      "source": "ジェトロ（日本貿易振興機構）",
+      "sourceUrl": "https://www.jetro.go.jp",
+      "descHref": "",
+      "category": "global",
+      "resolvedUrl": "https://www.jetro.go.jp/biznews/2026/12/5daf96e0075dda77.html",
       "img": "",
       "summary": ""
     },
@@ -2779,18 +3091,6 @@
       "summary": ""
     },
     {
-      "title": "レバノン、戦乱の打撃で2026年のGDP成長率はマイナスに転落、最大ではマイナス10％の懸念 - ジェトロ（日本貿易振興機構）",
-      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5zX20xcmZYdERZSDYzZTZ1cGV2NWJvVU9EWWpwTGp1RlNUVGprdlpUYWpoQzRpbUNLbGtnOUUwaE54VHExelpPVTdNODVvcDRrYm1OSXdEY3ZHdXlVNDdROXZwSUVDM0VZVnJMNHN3?oc=5",
-      "pubDate": "Wed, 23 Dec 2026 06:31:39 GMT",
-      "source": "ジェトロ（日本貿易振興機構）",
-      "sourceUrl": "https://www.jetro.go.jp",
-      "descHref": "",
-      "category": "global",
-      "resolvedUrl": "https://www.jetro.go.jp/biznews/2026/12/3c64ddcb908f03ff.html",
-      "img": "",
-      "summary": ""
-    },
-    {
       "title": "ブラジル政府、産業政策の継続方針を強調、高金利と中国製品との競争が課題(ブラジル) | ビジネス短信 - ジェトロ（日本貿易振興機構）",
       "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE8tWW9VbDFIaG9UODBNRHctcjN4aTJVY09XSkQyQlhXYmptU3NqaC0xWGE2ODYzQW43MURaenIwSGFOaUV1bUNDemo4RzI3dmZtU2kzLUNlY0UtbkJUVTAwbXpYWk1rLXVXa0dCX2RR?oc=5",
       "pubDate": "Wed, 23 Dec 2026 06:31:39 GMT",
@@ -2799,18 +3099,6 @@
       "descHref": "",
       "category": "global",
       "resolvedUrl": "https://www.jetro.go.jp/biznews/2026/12/8e295bd179eca6ca.html",
-      "img": "",
-      "summary": ""
-    },
-    {
-      "title": "NextNinja、「グランドサマナーズ海外版 IPコラボレーションによる海外プロモーション事業」が経産省の「IP360」の「海外展開支援」に採択 - gamebiz【ゲームビズ】",
-      "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTE1oalZ1RzA2dFFIeEx1RFNleGQ3NS0xV3RvX0xYaU1nN2MyQmlianF3M1otNUwtaGpWWUxQa1VlSjVOUm1B?oc=5",
-      "pubDate": "Wed, 23 Dec 2026 06:02:00 GMT",
-      "source": "gamebiz【ゲームビズ】",
-      "sourceUrl": "https://gamebiz.jp",
-      "descHref": "",
-      "category": "global",
-      "resolvedUrl": "https://gamebiz.jp/news/437125",
       "img": "",
       "summary": ""
     },
@@ -2839,16 +3127,16 @@
       "summary": ""
     },
     {
-      "title": "イランの対アフリカ貿易額、前年度比21％増の9億5,000万ドルに(イラン、アフリカ) | ビジネス短信 - ジェトロ（日本貿易振興機構）",
-      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9fUE5relhxMGlQMmtUazlGV29oTEhmMXhDSk9FS0tyQkNsWk81ZVp5Y3VuUGM5ZHlPRUEzQmFMVkRqR05vNUZJYmI5a1k3TjNFaEZjZXdmVnhHeXhSR0FLYXhCdlF4ejJXLTF4dXdn?oc=5",
-      "pubDate": "Wed, 23 Dec 2026 05:35:41 GMT",
-      "source": "ジェトロ（日本貿易振興機構）",
-      "sourceUrl": "https://www.jetro.go.jp",
+      "title": "キオクシアHD株が逆行高 売買活況、自社株買いの実行期待 - 日本経済新聞",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1XdGtXZDJaWi0teWYwZW5UaFRkMDZHS2lhYWxMSzhfUi0wZjlBOHVPT3YxdXBIc21fZl9MaVJBbXBFQXgwZVJKYWRXWldSdWlOVzNkOHd2cm4tZUdPRHU4RDlUNFJnckhZUThSeQ?oc=5",
+      "pubDate": "Wed, 23 Dec 2026 05:38:58 GMT",
+      "source": "日本経済新聞",
+      "sourceUrl": "https://www.nikkei.com",
       "descHref": "",
-      "category": "global",
-      "resolvedUrl": "https://www.jetro.go.jp/biznews/2026/12/e5f5830717f0a71d.html",
-      "img": "",
-      "summary": ""
+      "category": "ma",
+      "resolvedUrl": "https://www.nikkei.com/article/DGXZQOFL2324C0T21C26A2000000/",
+      "img": "https://article-image-ix.nikkei.com/https%3A%2F%2Fimgix-proxy.n8s.jp%2FDSXZQO4077161023122026000000-1.jpg?auto=compress&bg=FFFF&crop=focalpoint&fit=crop&fm=jpg&h=630&w=1200&s=06b9f2648bb753c4dc9213b2a1692d0e",
+      "summary": "（13時30分、プライム、コード285A）キオクシアが逆行高となっている。午前に前日比379円（4.14%）高の9529円まで買われる場面があった。日経平均株価が下げ幅を広げるなか、午後もプラス圏を維持している。21日から2027年3月31日までを期間とする最大2兆2000億円の自社株買いが需給面での支えになるとの期待が出ている。一部市場では自社株買いが既に始まっている可能性も意識されているよう"
     },
     {
       "title": "欧州製品法案、産業界は負担軽減などを評価、域外EC事業者への一層の規制を望む声も(EU) | ビジネス短信 - ジェトロ（日本貿易振興機構）",
@@ -2919,18 +3207,6 @@
       "descHref": "",
       "category": "global",
       "resolvedUrl": "https://www.jetro.go.jp/biznews/2026/12/8e9e4610679a5392.html",
-      "img": "",
-      "summary": ""
-    },
-    {
-      "title": "シリア・クウェート・ビジネスフォーラム開催、国際機関もシリア産業再建を支援 - ジェトロ（日本貿易振興機構）",
-      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9qWW9iVkFidTYxS2FhT21iblRDWTVvUU1qWFM2azhVVGhJelNtQWVOTno2TGtFdjM0dlU2QXVlSE9MS0NHYWU5akl6YXRlS21VUmJSMllpcHo1S0VSYkg3cWM5UUdQellZXzdRUlpn?oc=5",
-      "pubDate": "Wed, 23 Dec 2026 04:31:39 GMT",
-      "source": "ジェトロ（日本貿易振興機構）",
-      "sourceUrl": "https://www.jetro.go.jp",
-      "descHref": "",
-      "category": "global",
-      "resolvedUrl": "https://www.jetro.go.jp/biznews/2026/12/e0a5c419899432be.html",
       "img": "",
       "summary": ""
     },
@@ -3019,30 +3295,6 @@
       "summary": ""
     },
     {
-      "title": "米ユタ州経済開発局、グレートソルト湖のリチウム生産事業に税優遇措置適用(米国) | ビジネス短信 - ジェトロ（日本貿易振興機構）",
-      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5pazFRckZuZjVMSzVZZGk0ODVsYUc2akVaWHBpaWJpZUNLRTJVY2RENVdXRlhtYTBscndDdEFvX3QxN3hTWUlYU0REMkVJdVVibWxHZG1IMkdBZmJRdkpoYnFFcDJmdS1CODdGQ1VR?oc=5",
-      "pubDate": "Wed, 23 Dec 2026 02:35:41 GMT",
-      "source": "ジェトロ（日本貿易振興機構）",
-      "sourceUrl": "https://www.jetro.go.jp",
-      "descHref": "",
-      "category": "global",
-      "resolvedUrl": "https://www.jetro.go.jp/biznews/2026/12/5ad8aebad4d9df67.html",
-      "img": "",
-      "summary": ""
-    },
-    {
-      "title": "南アのラモラ国際関係・協力相、G20米国サミット不参加も南アの主張は有効と強調(南アフリカ共和国) | ビジネス短信 - ジェトロ（日本貿易振興機構）",
-      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBlREE0R2dkc3lXbXJOXy1MRklrcHJEU2U4ZmhDcW5xTFlGNGNzMzJNY0U2eXFEMXc2LXc5YXpHYzhZeGRUZjNSdlJvOTh2QlFnQ3RCVzFSVExrcHdxRXZsSFVHVXhqWEQwNHFoTjFB?oc=5",
-      "pubDate": "Wed, 23 Dec 2026 02:35:41 GMT",
-      "source": "ジェトロ（日本貿易振興機構）",
-      "sourceUrl": "https://www.jetro.go.jp",
-      "descHref": "",
-      "category": "global",
-      "resolvedUrl": "https://www.jetro.go.jp/biznews/2026/12/e765e1824466c2f6.html",
-      "img": "",
-      "summary": ""
-    },
-    {
       "title": "インドネシアとEUの包括的経済連携協定（CEPA）、2027年1月1日から暫定適用(インドネシア、EU) | ビジネス短信 - ジェトロ（日本貿易振興機構）",
       "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9tcGxGUEtZVVF4bGtybVlxUXJwVWJoTFE3X0xmUnJQTmp6aW5BOTlROGRFWXRQeWxhYWRNaFJOVGowSHByS21nVGhBam9oZ1N5Y1hHLUZXS1EzNTVKVHhsakFSNm5VVGtjNVJ5clNR?oc=5",
       "pubDate": "Wed, 23 Dec 2026 02:35:41 GMT",
@@ -3103,18 +3355,6 @@
       "summary": "【プレスリリース】発表日:2026年12月23日民間商業宇宙ステーションの開発・運営を目指す米Starlab Spaceへ出資民間商業宇宙ステーション向け物資補給事業、軌道上サービス事業実現に向け開発を推進＊参考画像は添付の関連資料を参照三菱電機株式会社は、現行の国際宇宙ステーション（ISS）の後継となる民間商業宇宙ステーションの開発・運営を目指す米国の合弁会社Starlab Spa"
     },
     {
-      "title": "ドバイで「オーガニック・アンド・ナチュラルプロダクツ・エキスポ」が開催、日本産抹茶・緑茶の出展目立つ - ジェトロ（日本貿易振興機構）",
-      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5QWkRuTG9KQktDMk5ObGZ4emZDYTdWaktaMV9rZWRraDF5R2JMMkpEV3RSX0c1NS1jVEtPOF9aLTg4X01qNW9LTnZWMzNxWnZZNER6ZVV1MGlNME1vblNiUGg1Vkc4MkptdkxpMDFR?oc=5",
-      "pubDate": "Wed, 23 Dec 2026 01:37:37 GMT",
-      "source": "ジェトロ（日本貿易振興機構）",
-      "sourceUrl": "https://www.jetro.go.jp",
-      "descHref": "",
-      "category": "global",
-      "resolvedUrl": "https://www.jetro.go.jp/biznews/2026/12/7845a73bb4f9eeaf.html",
-      "img": "",
-      "summary": ""
-    },
-    {
       "title": "小馬智行、スペインで「ロボタクシー」導入へ、欧州配車サービス大手ボルトやマラガ市と連携(中国、スペイン) | ビジネス短信 - ジェトロ（日本貿易振興機構）",
       "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE11OTEyUjBwWXA1cUstZDBnVy1LWDNVQ2tCTTJGQm9fbHQ0aVRjOUo2WFlxdnNhRG9OV0Q0eHA5Ny16Q1FtZ2R0bldjYmNHRExZVnMwSUM2UlV2cjJocVNQUldSTFlBV2hfYXFoQnJn?oc=5",
       "pubDate": "Wed, 23 Dec 2026 01:33:35 GMT",
@@ -3139,6 +3379,18 @@
       "summary": ""
     },
     {
+      "title": "ウズベキスタンのミルジヨエフ大統領、IT分野の投資・輸出拡大やAI導入促進を議論(ウズベキスタン) | ビジネス短信 - ジェトロ（日本貿易振興機構）",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFB2Tll0TTBjMXk5MGRBSjZDeGFaV0hZdGtCLXo1VVlaTGh6ZzJUNUJuMFN5T1hsa0dHaFBZZm93bXplUG9ROHBmUk5xdzFfOUNQcXpqd2xCa0xKQzB6Ml82eFZlT1FQVExmRVMwUmxn?oc=5",
+      "pubDate": "Wed, 23 Dec 2026 01:31:39 GMT",
+      "source": "ジェトロ（日本貿易振興機構）",
+      "sourceUrl": "https://www.jetro.go.jp",
+      "descHref": "",
+      "category": "global",
+      "resolvedUrl": "https://www.jetro.go.jp/biznews/2026/12/c5f8e8032446f33e.html",
+      "img": "",
+      "summary": ""
+    },
+    {
       "title": "インド、2026年度第2四半期のGDP成長率は前年同期比7.9％(インド) | ビジネス短信 - ジェトロ（日本貿易振興機構）",
       "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBORjJfaXBxTkNjUmJTUW1qdHJmUC1nejJHblZKWExaczV6R2hCYU01Qm1PUU9xN3paOUJIb3FqTVM5X3hhZHVkaWZFb1VsVkswRnVxMnoteUdOaENwd2pxVElOLWhwa0JRRzF0OUl3?oc=5",
       "pubDate": "Wed, 23 Dec 2026 00:35:39 GMT",
@@ -3147,6 +3399,18 @@
       "descHref": "",
       "category": "global",
       "resolvedUrl": "https://www.jetro.go.jp/biznews/2026/12/ca0821215d9a4b9a.html",
+      "img": "",
+      "summary": ""
+    },
+    {
+      "title": "北日本四政経懇話会がインド視察団を派遣、発展の活気と熱気を体感(インド、日本) | ビジネス短信 - ジェトロ（日本貿易振興機構）",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5zam9JNy0yUEYtNVl0M1ExcXR4eHFfb2JnbTk2NFhrT3A4b1I3cFBRakRRYjFLZnhxR25FYWhKclV6aFRrbHRyalNHNWxKSUVkRkQyMVR0cktGM1dLU2hEN21qUDgxMnRVUDR0V1lR?oc=5",
+      "pubDate": "Wed, 23 Dec 2026 00:35:39 GMT",
+      "source": "ジェトロ（日本貿易振興機構）",
+      "sourceUrl": "https://www.jetro.go.jp",
+      "descHref": "",
+      "category": "global",
+      "resolvedUrl": "https://www.jetro.go.jp/biznews/2026/12/ae2430d54a5af2e9.html",
       "img": "",
       "summary": ""
     },
@@ -3247,16 +3511,16 @@
       "summary": "――グループにはすでに大和ネクスト銀行が存在します。なぜオリックス銀行の買収を？大和ネクスト銀行を開業したのは2011年。株式などの売買代金を大和証券の口座と銀行口座の間で入出金すると手間がかかるの…"
     },
     {
-      "title": "供給網管理のレジリア、6億円調達 製造業で利用拡大 - 日本経済新聞",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5zWFVoNlJlSUlNSnk4MklUQVZGZDd6bHVWNTQ5bDdBQmFJSEFnS2VXUXl2TlpjQkJHWkNTRmsxbkhDMzR4M1FTblRDOUl5WGlMSm5oQlNfZzY2Q1FFeXNiNnFsbmhoYmQzRVFLag?oc=5",
-      "pubDate": "Tue, 22 Dec 2026 20:00:00 GMT",
-      "source": "日本経済新聞",
-      "sourceUrl": "https://www.nikkei.com",
+      "title": "【狙え海外進出】ブクデビから世界に通用する企画が誕生！ - TVer",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1BZTRndW9rQjRUejF6Wl9hQm1CTkl2NFM5UnlUNlFaUmxJb3V4MENXWTVuWEJNY04xMm93WUFVYWZBMV9feGFSTGlpQQ?oc=5",
+      "pubDate": "Tue, 22 Dec 2026 20:24:01 GMT",
+      "source": "TVer",
+      "sourceUrl": "https://tver.jp",
       "descHref": "",
-      "category": "funding",
-      "resolvedUrl": "https://www.nikkei.com/article/DGXZQOUC21AZE0R21C26A2000000/",
-      "img": "https://article-image-ix.nikkei.com/https%3A%2F%2Fimgix-proxy.n8s.jp%2FDSXZQO4067196021122026000000-1.jpg?auto=compress&bg=FFFF&crop=focalpoint&fit=crop&fm=jpg&fp-x=0.8&fp-y=0.23&h=630&w=1200&s=5b50bf9f028a993d86a1d839a37d4e96",
-      "summary": "サプライチェーン（供給網）のリスク管理サービスを手がけるレジリア（東京・港）は第三者割当増資と借り入れで約6億5000万円を調達した。金型管理など製造業での利用拡大を図るほか、人工知能（AI）でリスク分析ができる機能の開発に取り組む。東京海上日動火災保険やソフトバンクグループのベンチャーキャピタル（VC）のDEEPCOREなどが約3億円の増資を引き受けた。残りの約3億5000万円は金融機関から"
+      "category": "global",
+      "resolvedUrl": "https://tver.jp/episodes/epovvgzfpp",
+      "img": "",
+      "summary": ""
     },
     {
       "title": "テスラ、複数のドイツ企業買収に意欲 ヒト型ロボット量産見据え - 日本経済新聞",
@@ -3283,7 +3547,7 @@
       "summary": "国内で紙離れが加速する中、紙専門商社が経営の軸足を海外に移している。戦前から共存共栄で成長してきた国内の製紙大手との蜜月関係は薄れ、近年は株式持ち合いの解消も進む。KPPグループホールディングスや日本紙パルプ商事など大手が生き残りへ狙うのが、淘汰が進む欧米市場での残存者利益だ。「内需減や直売の広がりで代理店が引き受ける紙製品の比率は半減した。もはや製紙会社はいちサプライヤーになりつつある」。あ"
     },
     {
-      "title": "「元気寿司」が揚げサンド専門店を買収 銀座・浅草やニセコに店舗 - 日本経済新聞",
+      "title": "「元気寿司」が揚げサンド専門店「Age.3」を買収 銀座・浅草やニセコに店舗 - 日本経済新聞",
       "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBmS3ZVa05FeVNKcnFSbW9Ea2Z6bnl3VURkdDY5QWw2OWxCZTZQT3NFbmhxeHh2Y1NLdTBkbW9QMmo1eURZZ0RCa3VGZnhOb3dzY1haQ0V0NUFsV1k0cldza3dPLTlPTmJiUWR6MA?oc=5",
       "pubDate": "Tue, 22 Dec 2026 20:00:00 GMT",
       "source": "日本経済新聞",
@@ -3307,18 +3571,6 @@
       "summary": "国際航業が、建築設備の計画・設計・監理を手掛ける婦木建築設備事務所とトリ設備計画を子会社化した。設備設計を内製化し、需要が高まる脱炭素まちづくり事業の強化につなげる。"
     },
     {
-      "title": "2050年からの提言 - 日経ビジネス電子版",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBBRlBQYUs4YUppd1pqY3ZaSm85V2YtS1NWTHFTZE13TVJ3NjE2MjlaRjdWMkE0REZScU9KTlV1cDFGX1Y1cXUtTXVIR0FheFN5QW9kTUtOQWFCZw?oc=5",
-      "pubDate": "Tue, 22 Dec 2026 20:00:00 GMT",
-      "source": "日経ビジネス電子版",
-      "sourceUrl": "https://business.nikkei.com",
-      "descHref": "",
-      "category": "ma",
-      "resolvedUrl": "https://business.nikkei.com/atcl/gen/19/00974/",
-      "img": "https://business.nikkei.com/atcl/gen/19/00974/fb.jpg",
-      "summary": "2050年。今から約四半世紀先の未来、私たちはどのような世界に生きているのだろうか。人工知能（AI）や宇宙開発が人類の可能性を広げる一方、人口減少や気候変動が文明を揺るがす。経済成長や豊かさの意味は変わるかもしれない。未来を形づくるのは、今日を生きる私たちの選択だ。人類の歴史が示す教訓、科学技術が切り開く可能性、人口減少に直面する日本経済の針路──。各分野の最前線に立つ研究者や思想家、専門家、経営者らに、2050年の展望を聞いた。楽観と悲観が交錯する未来像を通じて、私たちが今、何を変え、何を守るべきなのかを問い直す。"
-    },
-    {
       "title": "キオクシア太田社長「2030年出荷分も顧客と対話」 5兆円投資はブレーキも - 日経ビジネス電子版",
       "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1wamh5NjV0SVY4eG5GTFlrOGFRVTNIakNPdThRNjdLX1NMN1VBc1ltRzNDVWNPek5pQnlTemR3aUlHR0xNSm5FZE1sRG9FVlVDSzlKemotTWgxYkFJZTh0Wno4Mzk3d2c?oc=5",
       "pubDate": "Tue, 22 Dec 2026 20:00:00 GMT",
@@ -3331,16 +3583,16 @@
       "summary": "人工知能（AI）特需の持続性には懸念も漂うが、キオクシアホールディングスは強気の姿勢を貫く。主役DRAMをNANDで補い、業界構造に一石を投じると意気込む太田裕雄社長に狙いを聞いた。"
     },
     {
-      "title": "生成AIが変えるマーケティング 企業は何を武器にする？ A.T. カーニーが解説 - 日経BOOKプラス",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBlWnNWeUp4eDVYM0RJQWtuQWd3VXRkbGt0cDNCOFFRQl9xU0RMOHV1OFVBTlVJTnoyakZHZjROeXVqTkk4ZTNmc0p5RFVld0JXWmQwSFBfMm0wLUxaUnhlT21TTUlIdlNkLWhNdg?oc=5",
-      "pubDate": "Tue, 22 Dec 2026 20:00:00 GMT",
-      "source": "日経BOOKプラス",
-      "sourceUrl": "https://bookplus.nikkei.com",
+      "title": "決算:セブン＆アイ、米子会社再生へ20年ぶり新トップ 2兆円投じROIC改善 - 日本経済新聞",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBfMGluYlJBVDlUWnBkOUQ1alZtUXNNMUVjc2RMMVB1Y2lpRnh2REZqb0Y2TkpucjB5WGIxX1lpRkN5ZkFObDc0dXhZekN2UDh1d1RmaEU3bVlZa2NhRlMtT2Yyb2wyWWVLamxfUw?oc=5",
+      "pubDate": "Tue, 22 Dec 2026 19:00:00 GMT",
+      "source": "日本経済新聞",
+      "sourceUrl": "https://www.nikkei.com",
       "descHref": "",
-      "category": "global",
-      "resolvedUrl": "https://bookplus.nikkei.com/atcl/column/113000829/113000006/",
-      "img": "https://bookplus.nikkei.com/atcl/column/113000829/113000006/top_m.jpg",
-      "summary": "生成AIによって、「良い商品案を作れること」は競争優位ではなくなりつつある。AIは市場を分析し、消費者ニーズを読み解き、数百もの商品コンセプトを生み出せるからだ。だが、どの案に賭けるのか、どの価値を重視するのかまでは決めてくれない。"
+      "category": "ma",
+      "resolvedUrl": "https://www.nikkei.com/article/DGXZQOUB075KE0X01C26A2000000/",
+      "img": "https://article-image-ix.nikkei.com/https%3A%2F%2Fimgix-proxy.n8s.jp%2FDSXZQO4049581017122026000000-2.jpg?auto=compress&bg=FFFF&crop=focalpoint&fit=crop&fm=jpg&h=630&w=1200&s=33fee2e5ff710245f77cd75f5cefbe00",
+      "summary": "セブン&アイ・ホールディングスが北米コンビニの採算改善を急ぐ。20年ぶりに刷新した現地トップの下、2兆円規模を投資して清潔で訪れやすい店舗づくりを進める。ポートフォリオ改革でコンビニ専業となった後も低迷する市場評価の引き上げを狙う。「北米の戦略は間違っていない。ただ人材がダメだったらどうしようもない。マウリシオさんがいれば成長を加速できる」10月、都内のセブン&アイ本社の一室。スティーブン・"
     },
     {
       "title": "AIが産業地図を再構築、世界のM&amp;A総額5.1兆ドルで過去最高に 投資銀行は2027年のさらなる活況を見込む - BigGo ファイナンス",
@@ -3379,18 +3631,6 @@
       "summary": ""
     },
     {
-      "title": "カナダ中銀、政策金利を2.75％へ引き上げ、2会合連続(カナダ、米国) | ビジネス短信 - ジェトロ（日本貿易振興機構）",
-      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE8wLTVBN3JsemdQRDVfanMwdzZKSkU0bWhleUI4XzM5bVhJbThlMWNKaVowOEcyUUZ1YnJQdW92RzQyMHozY2tucEZQVFlIbjk2WE5MdFQzSFM4bkJidmNiSm9PQzJJb2gzUTdCV3V3?oc=5",
-      "pubDate": "Tue, 22 Dec 2026 15:31:36 GMT",
-      "source": "ジェトロ（日本貿易振興機構）",
-      "sourceUrl": "https://www.jetro.go.jp",
-      "descHref": "",
-      "category": "global",
-      "resolvedUrl": "https://www.jetro.go.jp/biznews/2026/12/d164837ed0952bab.html",
-      "img": "",
-      "summary": ""
-    },
-    {
       "title": "欧州委、「循環型経済法」パッケージを発表、産業競争力と経済安全保障の強化へ(EU) | ビジネス短信 - ジェトロ（日本貿易振興機構）",
       "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9CYlp0QlV4Y2t0ZVNWTVpKZTZUWG1oUWNEb3Qwa2psZVVfTkphbFFpTTBDX0hDYkJtV1BQTGdEMEd2dHNacXd6VXN4T1RYR2VqQWsxeVNxd09ZVjBEdDlFN2w3cXotS2dPRjJWTkd3?oc=5",
       "pubDate": "Tue, 22 Dec 2026 15:31:36 GMT",
@@ -3399,6 +3639,18 @@
       "descHref": "",
       "category": "global",
       "resolvedUrl": "https://www.jetro.go.jp/biznews/2026/12/1957ca5376b71859.html",
+      "img": "",
+      "summary": ""
+    },
+    {
+      "title": "カナダ中銀、政策金利を2.75％へ引き上げ、2会合連続(カナダ、米国) | ビジネス短信 - ジェトロ（日本貿易振興機構）",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE8wLTVBN3JsemdQRDVfanMwdzZKSkU0bWhleUI4XzM5bVhJbThlMWNKaVowOEcyUUZ1YnJQdW92RzQyMHozY2tucEZQVFlIbjk2WE5MdFQzSFM4bkJidmNiSm9PQzJJb2gzUTdCV3V3?oc=5",
+      "pubDate": "Tue, 22 Dec 2026 15:31:36 GMT",
+      "source": "ジェトロ（日本貿易振興機構）",
+      "sourceUrl": "https://www.jetro.go.jp",
+      "descHref": "",
+      "category": "global",
+      "resolvedUrl": "https://www.jetro.go.jp/biznews/2026/12/d164837ed0952bab.html",
       "img": "",
       "summary": ""
     },
@@ -3427,14 +3679,14 @@
       "summary": ""
     },
     {
-      "title": "香港系など2社が東急リアル・エステート投資法人＜8957＞にTOB開始、事前協議なし - ｄメニューニュース",
-      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNOGRFY1ZXcjA3MFhtclVLdy1JMi16a2dYOTBIU21lblVxTFczQ1FRQWlpa0FrRjVWVlp2MnB1ZlN2Rl8zM2dwc2dXUWd0LU9HRnZuaVAyY1ppMnFOdXBha1FSSEFEUHJzM0xXQkZDcXJrcFVBSWVPZ0ozR1VFZkNoWUVB0gGHAUFVX3lxTE9GN1lISGxMWmlVNG1nRzA1bjlLR19PeHNvcFdoUXpGeVFiSE5EcDVSNEs5bTRuYzA1OWhmWWZqMTFydGdKNzdmU3BHLUl3VnhIVC05XzJ4bXFRZ19ycmhBUXA4LXFwSnFkWm51a3hBdkhZc21kaHFiR0dDa2o0cnY5NFY1Xzk5aw?oc=5",
-      "pubDate": "Tue, 22 Dec 2026 14:13:00 GMT",
-      "source": "ｄメニューニュース",
-      "sourceUrl": "https://topics.smt.docomo.ne.jp",
+      "title": "コーナンがイオン九州の「ホームワイド」事業を買収へ！九州で勢力拡大 - ダイヤモンド・チェーンストアオンライン",
+      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBTVk9EeWRUUGk2Z19SMGxSS0hJcm4xVDlJckozN2RrTnduVV9xMWgzbE1nV3JySlFxYzlyUWpZUkIzeWRxazU5a0ctYnJrT2xiRmRJ?oc=5",
+      "pubDate": "Tue, 22 Dec 2026 12:11:00 GMT",
+      "source": "ダイヤモンド・チェーンストアオンライン",
+      "sourceUrl": "https://diamond-rm.net",
       "descHref": "",
       "category": "ma",
-      "resolvedUrl": "https://topics.smt.docomo.ne.jp/article/maonline/business/maonline-20261222d",
+      "resolvedUrl": "https://diamond-rm.net/management/567961/",
       "img": "",
       "summary": ""
     },
@@ -3511,18 +3763,6 @@
       "summary": ""
     },
     {
-      "title": "Aiming、『イナズマイレブン クロス』のグローバル展開にあたって経産省の海外展開支援に採択 - gamebiz【ゲームビズ】",
-      "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTFBRLWRMa0t1QUhycF9jMGlWOENDamUwOXM4cVAyTFcxUDFIUWNPWEpvWmlsWTZ1S1h5TVFMa0FRR3JjUDBG?oc=5",
-      "pubDate": "Tue, 22 Dec 2026 10:17:00 GMT",
-      "source": "gamebiz【ゲームビズ】",
-      "sourceUrl": "https://gamebiz.jp",
-      "descHref": "",
-      "category": "global",
-      "resolvedUrl": "https://gamebiz.jp/news/437102",
-      "img": "",
-      "summary": ""
-    },
-    {
       "title": "Netflix、アニメ専用ハブを世界展開 月間アニメランキングも導入 | ニュース | IT×エンタメの最前線を届ける - MEDIAMIXI",
       "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5xTS1WUGcwelhoVFNBNHBKMHp6OTRXZTg1NUtjLWVsZ0poS3VxWXhIbmk4Z2lMQ1hVRmZWZlc2U3Q0UUp0TS1R?oc=5",
       "pubDate": "Tue, 22 Dec 2026 10:12:49 GMT",
@@ -3583,18 +3823,6 @@
       "summary": "コーナン商事は22日、イオン九州のホームセンター事業を譲り受けると発表した。取得額は84億〜108億円になる見込みだ。競争が激しいホームセンター業界で九州の店舗網を拡大し、事業基盤を強化する。22日にイオン九州と事業承継に向けた基本合意を結んだ。2027年3月31日付で会社分割によって取得する。イオン九州は九州と"
     },
     {
-      "title": "UAE物流ミッション2027 | イベント情報 - ジェトロ（日本貿易振興機構）",
-      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5tR25VV3VyT3doWWVPbWFhTDZDbjFHZ0VaZWRRbVVJQXBCQjlTSHZQYzZmWmJoV3FReHB6dHphUE1fQnpQRmJMQzVYMWdIX3h2SEQ5b3FRQmI2T1F2bEVPWHNOUG9MY2s?oc=5",
-      "pubDate": "Tue, 22 Dec 2026 09:37:03 GMT",
-      "source": "ジェトロ（日本貿易振興機構）",
-      "sourceUrl": "https://www.jetro.go.jp",
-      "descHref": "",
-      "category": "global",
-      "resolvedUrl": "https://www.jetro.go.jp/events/uad/bccfe3d14ed78e5b.html",
-      "img": "",
-      "summary": ""
-    },
-    {
       "title": "山九、海外事業本部廃止で事業別経営に軸足 - LOGISTICS TODAY",
       "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE10d1RINUUzMTZHRDRKZnRRMjZuWUh6OUNvcFVvR1BtZktlb19EelFERlpjc0dGcXlvYnowbmt0OVdiUzNSdDV1QURn?oc=5",
       "pubDate": "Tue, 22 Dec 2026 09:33:19 GMT",
@@ -3619,6 +3847,18 @@
       "summary": "日本中央競馬会（JRA）は22日、約1億円を私的に流用したとして、海外事務所に勤務していた40代男性職員を同日付で懲戒免職処分とした。職員は流用を認めており、外国為替証拠金取引（FX）などに充てていたという。JRAによると、職員は2024年4月から26年2月まで事務所の銀行口座から自身の口座に複数回送金していた。職員は口座を取り扱える立場にあり、発覚を免れるため、取引先への請求書の金額を水増し"
     },
     {
+      "title": "フィットイージー社長に中森勇樹氏 - 日本経済新聞",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1Zd3pxN2cwY243bGJuR015dmF1dkZrQUQyMTBPaXRLM1drNFM5UjQwMmNJVUU3UUpXTzRmTXE0MmtzNlR5Y1htd1lwRllkRVROWHNDRGtuZlB1UGkteHdQaWJlaU9Uc2M4eUpjUQ?oc=5",
+      "pubDate": "Tue, 22 Dec 2026 09:22:09 GMT",
+      "source": "日本経済新聞",
+      "sourceUrl": "https://www.nikkei.com",
+      "descHref": "",
+      "category": "ma",
+      "resolvedUrl": "https://www.nikkei.com/article/DGXZQODZ00012_S6A221C2000000/",
+      "img": "https://article-image-ix.nikkei.com/https%3A%2F%2Fimgix-proxy.n8s.jp%2FDSXZQO4072729022122026000000-1.jpg?auto=compress&bg=FFFF&fill=blur&fit=fill&fm=jpg&h=630&w=1200&s=81208e51f616bdc098264b4375c9dc66",
+      "summary": "◇フィットイージー中森　勇樹氏（なかもり・ゆうき）93年（平5年）清水工業入社。21年フィットイージ"
+    },
+    {
       "title": "日本取引所、東京短資に21%出資 データ事業などで連携 - 日本経済新聞",
       "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9pT0FhZXN6VW42MmZ4bDFRUFlYbzhYbkNtOHZaLTZvZHFVMEhCNDJkZ1RRODF5eGR0T1NmNTlrVVJSZUtKMHN2TjItQ0hZT19SaTEyeTdKNXhWM1M1a1ljVUpfMmptYy1OcENuNw?oc=5",
       "pubDate": "Tue, 22 Dec 2026 09:00:00 GMT",
@@ -3631,18 +3871,6 @@
       "summary": "日本取引所グループ（JPX）は22日、短資会社の東京短資の株式21%を取得すると発表した。大和証券グループ本社など既存株主から株を譲り受け、持ち分法適用会社にする。日本国債レポの電子取引のプラットフォームを保有する短資会社と連携し、データ事業を強化する。"
     },
     {
-      "title": "中間選挙後の米国（2）二国間外交重視で、日系企業は地域連携強化を | 地域・分析レポート - 海外ビジネス情報 - ジェトロ（日本貿易振興機構）",
-      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFB0dkRON1RaMnB5MUtNT2FHQVZfWjBZdzFNQVJRbm5kQlY2b3UwclV4VUg0RTNFc2pya1luc3FNRG1ta05ObXNnRUlwU0xQYmN4dXFPRnMzVkNYXzVKV3NHcFdEbnpoYjdKUUJpMW9fdTNQaEIw?oc=5",
-      "pubDate": "Tue, 22 Dec 2026 08:41:11 GMT",
-      "source": "ジェトロ（日本貿易振興機構）",
-      "sourceUrl": "https://www.jetro.go.jp",
-      "descHref": "",
-      "category": "global",
-      "resolvedUrl": "https://www.jetro.go.jp/biz/areareports/2026/fab938242b5f113b.html",
-      "img": "",
-      "summary": "ハドソン研究所のウィリアム・チョー氏が米国中間選挙を分析するインタビュー後編。対外政策は引き続き二国間中心も、G7やG20議長国としての役割に期待。日系企業には地域社会との関係強化と積極的な政策提言の重要性を指摘。"
-    },
-    {
       "title": "マレーシア東海岸鉄道（ECRL）、第1期区間が開業(中国、マレーシア) | ビジネス短信 - ジェトロ（日本貿易振興機構）",
       "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE8tYmU1d0gwZzNSNXdBQlJEaGpMdzFWNUo1OGdjNXJCOGtHOWVQM0ZaYlhhSGk2Tmktbnh3WkxILWZaTFQxZ0NqanpqOXlzSEozdWh5dGtidmxUcWQ3c3BtVXU1N0xidktoTmxlNjNR?oc=5",
       "pubDate": "Tue, 22 Dec 2026 08:36:33 GMT",
@@ -3651,30 +3879,6 @@
       "descHref": "",
       "category": "global",
       "resolvedUrl": "https://www.jetro.go.jp/biznews/2026/12/d434c4604ef1be08.html",
-      "img": "",
-      "summary": ""
-    },
-    {
-      "title": "ウクライナ中銀、政策金利を16.5％に据え置き、2027年第1四半期からインフレ鈍化を予測(ウクライナ) | ビジネス短信 - ジェトロ（日本貿易振興機構）",
-      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE11LVBnRWowamxtRGY1Tk02TjlxLXpVaG9KQUZoMkdKRjZxeWNhQWhiUmpGSTVNT2pxdnFRM0FqWC1BMU94SDlMNXA2UW1HdUhjVHQwbGhwX3hvaXh3N2w5WWlleDdoTFFEREp3VzBB?oc=5",
-      "pubDate": "Tue, 22 Dec 2026 08:36:33 GMT",
-      "source": "ジェトロ（日本貿易振興機構）",
-      "sourceUrl": "https://www.jetro.go.jp",
-      "descHref": "",
-      "category": "global",
-      "resolvedUrl": "https://www.jetro.go.jp/biznews/2026/12/0842c073499c7a11.html",
-      "img": "",
-      "summary": ""
-    },
-    {
-      "title": "ブラジル中銀、政策金利を2会合連続で据え置き(ブラジル) | ビジネス短信 - ジェトロ（日本貿易振興機構）",
-      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5GUmFKZGtZU0lhdnN2MkVTQzl2dDJOcTBHV0lwcHZSU1JxZGhvelh5RmxHY2RyVzd1SXNYUC13UnVaMzhxTlZfcG9xemRGTnFnaFVtNU1FVDI2M3gtdzJBek1lQ0o3UnFnNVNpdWNR?oc=5",
-      "pubDate": "Tue, 22 Dec 2026 08:36:33 GMT",
-      "source": "ジェトロ（日本貿易振興機構）",
-      "sourceUrl": "https://www.jetro.go.jp",
-      "descHref": "",
-      "category": "global",
-      "resolvedUrl": "https://www.jetro.go.jp/biznews/2026/12/0d12876dd7f8efb2.html",
       "img": "",
       "summary": ""
     },
@@ -3823,42 +4027,6 @@
       "summary": ""
     },
     {
-      "title": "イラン革命防衛隊、原油の洋上積み替え監視を強化(世界、米国、イラン) | ビジネス短信 - ジェトロ（日本貿易振興機構）",
-      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFByMmxfdGk3OUoweTFBSHl3MGY2TWgyaVdMWjA3Z0dWUUxtVTNtSHFEbVJwME11SmhQWm1qbHE2eW16MUkwaW1PX3FyTEVyTWZlcmQxNThEcGFGNkpWZ2Q3YlBDT25rc2ZVUVFWOW9n?oc=5",
-      "pubDate": "Tue, 22 Dec 2026 06:35:26 GMT",
-      "source": "ジェトロ（日本貿易振興機構）",
-      "sourceUrl": "https://www.jetro.go.jp",
-      "descHref": "",
-      "category": "global",
-      "resolvedUrl": "https://www.jetro.go.jp/biznews/2026/12/d1d39ebfcee3def3.html",
-      "img": "",
-      "summary": ""
-    },
-    {
-      "title": "チリ、汚染水流出で銅鉱山に操業停止命令、懸念される環境・経済両面への影響(チリ) | ビジネス短信 - ジェトロ（日本貿易振興機構）",
-      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE54clc1Wkpvc3VfdmkxVHA0dVVZaHZEN3FQalBlQWFqMDJHTUtSMXZLU1BYSFBUdm8xemdLZHV1SXItTkV0d1N2RDJrcTYzZUctdlJ5ZlFzNzM1VjNSVGl2RVFpQnh4QVVKMGl2YnZn?oc=5",
-      "pubDate": "Tue, 22 Dec 2026 06:35:26 GMT",
-      "source": "ジェトロ（日本貿易振興機構）",
-      "sourceUrl": "https://www.jetro.go.jp",
-      "descHref": "",
-      "category": "global",
-      "resolvedUrl": "https://www.jetro.go.jp/biznews/2026/12/66ce5fbbb9e4ee65.html",
-      "img": "",
-      "summary": ""
-    },
-    {
-      "title": "王毅外相、世界AI協力機構の理事会全体会議に出席、中国政府による同機構への支援措置を表明(中国) | ビジネス短信 - ジェトロ（日本貿易振興機構）",
-      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFA1UzRmYVlibV94YUtLMWxIVUNYdTBncmxRbkNwYlR1OTd0eU5JdUNFb2hmSGF3WUFmeUdockRDVFF3OHhuNnhSc2VkNzlmSnlZTF80V25fbUlvMVJYVnpqU1FRRVhkdHN4ckNseDV3?oc=5",
-      "pubDate": "Tue, 22 Dec 2026 06:35:26 GMT",
-      "source": "ジェトロ（日本貿易振興機構）",
-      "sourceUrl": "https://www.jetro.go.jp",
-      "descHref": "",
-      "category": "global",
-      "resolvedUrl": "https://www.jetro.go.jp/biznews/2026/12/d483d9a150874b50.html",
-      "img": "",
-      "summary": ""
-    },
-    {
       "title": "【ジェトロ・メンバーズ限定】貿易実務講座2026第4回 | イベント情報 - ジェトロ（日本貿易振興機構）",
       "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBrM3VyOExaUHBlakVpdGgyZEdBVk9WN1plV2Q0ay1QWjd2SlpZT0lFajJDdkhhY2lTdXlxakhhOUprR1RkWjRDczVocng1R2tXamxpOHd4Z1Y4eXlLemNQbkVkRGpVZDA?oc=5",
       "pubDate": "Tue, 22 Dec 2026 06:31:52 GMT",
@@ -3883,38 +4051,14 @@
       "summary": ""
     },
     {
-      "title": "ジェトロ 2026年度 海外進出日系企業実態調査 （ロシア編） ―長引く制裁下のビジネス、中国企業の存在感が一段と高まる― - ジェトロ（日本貿易振興機構）",
-      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1Vcl9OQWNac2gxUG45RnI0OUZ4N29ZWnJ5YlpOZWE3WVFQMXJJcGJMVDhqX0NoWEd6MmxxWmJjMG11dzdnTTgydUdMMTRnSnZQeWl6TEc5UGgyYnhxT0ZJZ0VBN2htMkU4UEVfMnBibW5zVzdVUWZv?oc=5",
-      "pubDate": "Tue, 22 Dec 2026 05:36:33 GMT",
+      "title": "輸出実務対応セミナー ―日本茶輸出のための国際認証と物流実務への対応― | イベント情報 - ジェトロ（日本貿易振興機構）",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9xa1FwVGc1T3p0WUpIVXdxelFjbFlWQ0dybUNLZ1dja1MteG5aZ3p5OEpJX3JWbnlRZWg2UkRZTXVYVWNJb0xJby1PdlBiR29OOEx0aTNsUHMyYU9GX1ZPZ25wYzRUZkU?oc=5",
+      "pubDate": "Tue, 22 Dec 2026 05:36:53 GMT",
       "source": "ジェトロ（日本貿易振興機構）",
       "sourceUrl": "https://www.jetro.go.jp",
       "descHref": "",
       "category": "global",
-      "resolvedUrl": "https://www.jetro.go.jp/news/announcement/2026/27a187964402ae33.html",
-      "img": "",
-      "summary": ""
-    },
-    {
-      "title": "最大の競争相手は中国企業との回答が半数超、ジェトロ「2026年度 海外進出日系企業実態調査（ロシア編）」 - ジェトロ（日本貿易振興機構）",
-      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE94YW9DRUlUVGlPLXJWdlY0SVBZWWZJZ0RLaTZSWjgwaXI4dkJKNjM3UTVZak4yOTAtR2FzSHVGV29LTzJIalRVSEVFRk1HVnlxZUF4QjhZRWwwaENhM0lkMGR3bDh4NTczUDE3YzlB?oc=5",
-      "pubDate": "Tue, 22 Dec 2026 05:36:33 GMT",
-      "source": "ジェトロ（日本貿易振興機構）",
-      "sourceUrl": "https://www.jetro.go.jp",
-      "descHref": "",
-      "category": "global",
-      "resolvedUrl": "https://www.jetro.go.jp/biznews/2026/12/08f5ddb257ea8f49.html",
-      "img": "",
-      "summary": ""
-    },
-    {
-      "title": "メキシコのシェインバウム大統領、G20後に各国との協議状況を報告(インド、インドネシア、韓国、シンガポール、中国、ベトナム、日本、オーストラリア、カナダ、ブラジル、メキシコ、EU、フィンランド、ポーランド、トルコ) | ビジネス短信 - ジェトロ（日本貿易振興機構）",
-      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5CdXlCbjhQSk1adEU3c2p3R1gxNjVwRHNqZW5VRGFXWmhsOTZpdkZxVWVwcWNsTnRJMDZBc0NiNjRZTHJDOW9IS3VuZEZjdkFLNlZBTU5MeWdoS0lRVWpEN3pmQmVDYTZIYmxGZU5n?oc=5",
-      "pubDate": "Tue, 22 Dec 2026 05:35:25 GMT",
-      "source": "ジェトロ（日本貿易振興機構）",
-      "sourceUrl": "https://www.jetro.go.jp",
-      "descHref": "",
-      "category": "global",
-      "resolvedUrl": "https://www.jetro.go.jp/biznews/2026/12/63473ee6721c54b8.html",
+      "resolvedUrl": "https://www.jetro.go.jp/events/hmm/ff5e62fbab4d71c0.html",
       "img": "",
       "summary": ""
     },
@@ -3931,16 +4075,16 @@
       "summary": "物流大手のロジスティードホールディングス（HD、旧・日立物流）は22日、西川和宏副社長（65）が社長に昇格する人事を発表した。2028年3月期中の再上場へ向けて経営体制を固め、注力する企業向け物流の受注拡大を目指す。中谷康夫社長（71）は代表権のある会長に就く。ロジスティードは4月、持ち株会社のロジスティードHDを主体とする経営体制に移行した。事業会社のロジスティードを傘下とし、経営と業務執行"
     },
     {
-      "title": "新規上場会社紹介レポート：710A GROWTH VERSE - 四季報オンライン",
-      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1IdEhvVkxZTG1qWHY5aG1CNVBtcm1JdWRLTThPeEpQeEkyOXRJVTFENXI1RndHYmhaQXRnMk9qTzJ5Z1JnRFhaRzdmRUktYl9Qc2UxR3pQUQ?oc=5",
-      "pubDate": "Tue, 22 Dec 2026 05:00:00 GMT",
-      "source": "四季報オンライン",
-      "sourceUrl": "https://shikiho.toyokeizai.net",
+      "title": "ベンチャー出資の必勝法 - 日経クロステック",
+      "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPQklpLUg5akcyYVBHLUk4X3N2a1ZsaTZqc0ZGaGZNelVKaWxfYjFOUHFFdzdMMnhkcFlKSW5sRF8yR0ptMVdlaHRjQkZlRnp2OUt0M0Z1amJwdE1DaGdRWDV5TjRhbHN3TFlDa28wd1JmRjFBNVdmNWFjdFFoNEJZMHM3TG16azEwMXQ3SWdaTXZXdE00R01zTW5Ud2dRelBKeUU5VDRnWUtHUk5yaXVrQ0Fjc2FndXFnU18tb1lpYUpaelZRb0xHZWFubXJnbmZva3lWSFMya3JmdnVmTUE?oc=5",
+      "pubDate": "Tue, 22 Dec 2026 05:10:16 GMT",
+      "source": "日経クロステック",
+      "sourceUrl": "https://xtech.nikkei.com",
       "descHref": "",
-      "category": "ma",
-      "resolvedUrl": "https://shikiho.toyokeizai.net/news/0/968231",
-      "img": "",
-      "summary": ""
+      "category": "funding",
+      "resolvedUrl": "https://xtech.nikkei.com/atcl/nxt/mag/nc/18/031000160/index.html?%3Fi_cid=nbpnxt_bn_child&fieldSubSeg=fdxKEYWORDGTCKEYWORDLAZKEYWORDKEYWORDDevOps",
+      "img": "https://xtech.nikkei.com/atcl/nxt/mag/nc/18/031000160/topm.jpg?20220512",
+      "summary": "日本の一般企業によるスタートアップへの出資が活発化している。コーポレート・ベンチャー・キャピタル（CVC）の設立も相次ぐ。投資による金銭リターンを得るのが目的ではない。デジタルトランスフォーメーション（DX）を断行するために、自社にない強みを持つ「外部」の力を生かす狙いだ。"
     },
     {
       "title": "JFE 越FHSの全保有株売却 海外事業を再構築（日刊産業新聞） - Yahoo!ニュース",
@@ -3951,42 +4095,6 @@
       "descHref": "",
       "category": "global",
       "resolvedUrl": "https://news.yahoo.co.jp/articles/1cc426f6733946266ee9c84a4c1f7e2ff57209fc",
-      "img": "",
-      "summary": ""
-    },
-    {
-      "title": "重慶太藍新能源、ドローン・ロボット向け全固体電池の量産ラインを稼働(中国) | ビジネス短信 - ジェトロ（日本貿易振興機構）",
-      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE95M29BTkNkb1RkeEhFNDJqWnZ6MWh6N1kzMlN0LV85N0F0WDU5RndyS2lLTy1vZXFyRl9mVU9jRXNFM3lXMExic0U0XzczU09IajR2REMyVjZxdDNIY3lCSGFNRUtTTUtSRVEtam9R?oc=5",
-      "pubDate": "Tue, 22 Dec 2026 04:31:33 GMT",
-      "source": "ジェトロ（日本貿易振興機構）",
-      "sourceUrl": "https://www.jetro.go.jp",
-      "descHref": "",
-      "category": "global",
-      "resolvedUrl": "https://www.jetro.go.jp/biznews/2026/12/b591b4c992c9bda6.html",
-      "img": "",
-      "summary": ""
-    },
-    {
-      "title": "ルーマニア、公共機関のAI導入支援に向けタスクフォース設置の構想示す(ルーマニア) | ビジネス短信 - ジェトロ（日本貿易振興機構）",
-      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE02QVRPMnppRWI1RGt3dXBHejVRNEZ0bHB5WXJLWkpiLUpORXdYTlF4Ulk2Wmo4dE93ZFNFUnZvbjBBX3ZlNkdTZlpqREliR2tSLWgxQUlCdTNZc1ZOUmh5eUdPRGJJTTZGNkpFTFVn?oc=5",
-      "pubDate": "Tue, 22 Dec 2026 04:31:33 GMT",
-      "source": "ジェトロ（日本貿易振興機構）",
-      "sourceUrl": "https://www.jetro.go.jp",
-      "descHref": "",
-      "category": "global",
-      "resolvedUrl": "https://www.jetro.go.jp/biznews/2026/12/028c75cde5ce8d30.html",
-      "img": "",
-      "summary": ""
-    },
-    {
-      "title": "重慶長安汽車とCATLが戦略的提携の覚書締結、バッテリー交換事業で連携強化へ(中国) | ビジネス短信 - ジェトロ（日本貿易振興機構）",
-      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5CMHcxM1Q5d1dsa1ZnSTNSWkJVUktCUjh6ZktiWjFtSnkzNzlPWFVkeTdCVllnbXpIUkMyeUF5cFZjbjR6T2ZIdlkzQWpRUGpvaVZHRWtjLTdMYURjQVB0MFFuTUdpUGQ5eC1CWDJB?oc=5",
-      "pubDate": "Tue, 22 Dec 2026 03:39:41 GMT",
-      "source": "ジェトロ（日本貿易振興機構）",
-      "sourceUrl": "https://www.jetro.go.jp",
-      "descHref": "",
-      "category": "global",
-      "resolvedUrl": "https://www.jetro.go.jp/biznews/2026/12/089be6301c00556f.html",
       "img": "",
       "summary": ""
     },
@@ -4003,6 +4111,18 @@
       "summary": ""
     },
     {
+      "title": "【1/15(金)有楽町開催】シリーズA前後の資金調達と投資契約の論点を、資金調達支援の専門家と弁護士が解説 - PR TIMES",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBpWlU0bGd4ZktxcmkxV25oZXZvMDVyUUpaWDdtX1hOM3hzTGlaQXNJbmpjX1ZBT1VWZWpOTFF2Rm9WUGpMeHh0d1ZFYy1IVDdrSjRycUhxVUFfZ3hac0ZXRmlBTlgtbGFQQkFz?oc=5",
+      "pubDate": "Tue, 22 Dec 2026 02:11:43 GMT",
+      "source": "PR TIMES",
+      "sourceUrl": "https://prtimes.com",
+      "descHref": "",
+      "category": "funding",
+      "resolvedUrl": "https://prtimes.com/main/html/rd/p/000000229.000023145.html",
+      "img": "",
+      "summary": ""
+    },
+    {
       "title": "米シェールＭ＆Ａ、１８カ月で１６兆円規模へ ＡＩ電力需要とＬＮＧ輸出が後押し - BigGo ファイナンス",
       "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9OYnhnaWdOcGp6eUdYdWI0Q3VxVHV5b3FOR3hEanNMcU1VU0JvYktxM0tOOGpIWWh2QVhsSWZYNFZZckV6bUVQMWJsbEprMVFSekdzX3JOZFVnTGlTbFVoeWt4SkViR1kyajQ2bC1weDhjb25v?oc=5",
       "pubDate": "Tue, 22 Dec 2026 02:06:00 GMT",
@@ -4013,6 +4133,18 @@
       "resolvedUrl": "https://finance.biggo.jp/news/ec2a84bc-d46a-4994-b76f-3f50262e5f43",
       "img": "",
       "summary": ""
+    },
+    {
+      "title": "ナフサ危機が加速させる石油化学再編 構造転換へJSR争奪戦が過熱 - 日本経済新聞",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1CQU85ZUlfN2RFSnhVM2FKdk1EU2Y1QWl4UUgzeDVxeE05TzJLcEFGMmRkNzBzdXpoTWhlY3l4eW9yNTV1dFVGYi1EVmo1MHFrMl9zYTk3TW1QUUlGY3FIWXVZTS1xa1BEWEZ0UA?oc=5",
+      "pubDate": "Tue, 22 Dec 2026 02:00:00 GMT",
+      "source": "日本経済新聞",
+      "sourceUrl": "https://www.nikkei.com",
+      "descHref": "",
+      "category": "ma",
+      "resolvedUrl": "https://www.nikkei.com/article/DGXZQOUC1697H0W6A211C2000000/",
+      "img": "https://article-image-ix.nikkei.com/https%3A%2F%2Fimgix-proxy.n8s.jp%2FDSXZQO4066618021122026000000-1.jpg?auto=compress&bg=FFFF&crop=focalpoint&fit=crop&fm=jpg&fp-x=0.89&fp-y=0.38&h=630&w=1200&s=1df38134af0d758bf053ec69ffb31d04",
+      "summary": "中東危機によるナフサ（粗製ガソリン）の調達不安に揺れた2026年、化学業界では再編の動きが加速した。安定したサプライチェーン（供給網）の維持へ、石油化学分野でかねて課題だった過剰設備を集約して競争力を高める必要性が再認識された。一方、低収益の石化事業に代わる成長分野の取り込みは道半ばだ。各社が取得を狙った半導体材料大手JSRの争奪戦は過熱し、化学業界で過去最大の買収案件に発展した。2026年も業界を揺るがす産業ニュースが相次ぎました。各事例を検証してニュースの意義や27年以降に焦点となりそうな点をまとめます。"
     },
     {
       "title": "アングル：米シェール業界のＭ＆Ａ活発化、向こう1年半で総額1000億ドル超えも - Reuters",
@@ -4075,14 +4207,14 @@
       "summary": ""
     },
     {
-      "title": "深センでチャイナ・ハイテクフェア開催、AI・ロボット分野に高い関心(中国) | ビジネス短信 - ジェトロ（日本貿易振興機構）",
-      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBfUjlfVS1qVHlEd1FteU5nVElkRkdJUXBLejNxSzYxS3ZudUtfSEs5ZkNuQW5SZVZLbmx0YjJLUzlDMy11Rmw4b2FMS2NVczBGWS1MMWhmOXpHclNTR2hFM0k2WGNUaW5fWE9ZNnVn?oc=5",
-      "pubDate": "Tue, 22 Dec 2026 00:35:25 GMT",
-      "source": "ジェトロ（日本貿易振興機構）",
-      "sourceUrl": "https://www.jetro.go.jp",
+      "title": "fonfunがリピストを3.4億円で買収へ株式価額は調整後EBITDAの約3.41倍 - RAXUS INC.",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9EODQwVW5OcnJBNWhWNEVEMHpQTDlLWFZZNUlDV1hmQ0YtOElLU0w5TWN6Sk5CdS1GNDFFVDJRSEFSQmlhdTJiVEI4M1p6UTVTN05ZeGJvMlJEWXhmYkRhdm00WUh4VjdmenYxTDRPMW4?oc=5",
+      "pubDate": "Tue, 22 Dec 2026 00:00:00 GMT",
+      "source": "RAXUS INC.",
+      "sourceUrl": "https://ma.raxus.inc",
       "descHref": "",
-      "category": "global",
-      "resolvedUrl": "https://www.jetro.go.jp/biznews/2026/12/de4d6c1ffcd5bc71.html",
+      "category": "ma",
+      "resolvedUrl": "https://ma.raxus.inc/business-review/fonfun-ripisto-acquisition",
       "img": "",
       "summary": ""
     },
@@ -4131,18 +4263,6 @@
       "descHref": "",
       "category": "ma",
       "resolvedUrl": "https://shikiho.toyokeizai.net/news/0/966751",
-      "img": "",
-      "summary": ""
-    },
-    {
-      "title": "エーピー、買収資金10.7億円を銀行借入 買収されるフーマンも連帯保証を背負う - FDN フードリンクニュース",
-      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE8ySkg4VnJjVXd5dHlEcVlMSklhTEJoZWhWRkFHMUs3dlpoNXFMQkxaVk8wNGpiaUxRT3JFdFZXT1lNSk1RYVljVTNMeUxoaWZVaUtJNy1SOVA5SHIybHNONmx3?oc=5",
-      "pubDate": "Mon, 21 Dec 2026 22:24:00 GMT",
-      "source": "FDN フードリンクニュース",
-      "sourceUrl": "https://www.foodrink.co.jp",
-      "descHref": "",
-      "category": "ma",
-      "resolvedUrl": "https://www.foodrink.co.jp/news/2026/12/2272454.html",
       "img": "",
       "summary": ""
     },
@@ -4267,18 +4387,6 @@
       "summary": "投資ファンドのWMパートナーズ（東京・千代田）と、グロービス・キャピタル・パートナーズの共同創業者・仮屋薗聡一氏はベンチャーキャピタル（VC）向けの投資ファンドを設立した。既存のVCから独立した投資担当者（キャピタリスト）が新たに立ち上げるファンドに資金を供給する。ファンドの管理業務や投資活動を支援し新興VCを育てる。WM社と仮屋薗氏らによる「VC EMPスクエア」が運営主体となり70億円のフ"
     },
     {
-      "title": "清水建設、台湾ゼネコンに150億円超出資 半導体工場の受注で連携 - 日本経済新聞",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBtSmhBU2g2SWtRLWpVYlU2c1JiY2piY2ljeEtLbTVQZVBLRzRKdkFpUTZxbVd2WHlXSFdJdC1McU1Rem0zV0FjSDVSVzBRYVZNWEtrVFZnVTZHUUl3RU9GVjRTUUZYaHM3VDBwbA?oc=5",
-      "pubDate": "Mon, 21 Dec 2026 08:06:03 GMT",
-      "source": "日本経済新聞",
-      "sourceUrl": "https://www.nikkei.com",
-      "descHref": "",
-      "category": "funding",
-      "resolvedUrl": "https://www.nikkei.com/article/DGXZQOUC216IH0R21C26A2000000/",
-      "img": "https://article-image-ix.nikkei.com/https%3A%2F%2Fimgix-proxy.n8s.jp%2FDSXZQO4065010021122026000000-1.jpg?auto=compress&bg=FFFF&crop=focalpoint&fit=crop&fm=jpg&fp-x=0.67&fp-y=0.23&h=630&w=1200&s=d5c8c1eeba4e77972579e2905b35e7f4",
-      "summary": "清水建設は21日、台湾の総合建設会社である達欣工程に出資したと発表した。発行済み株式の15%を取得した。出資額は150億円超とみられる。先端半導体の工場建設を手掛ける台湾企業との資本提携を通じ、現地での旺盛な半導体関連の建設需要を取り込む。達欣工程は1967年に設立し半導体工場のほか、オフィスビルや公共施設、住宅などの建設を手掛ける。202"
-    },
-    {
       "title": "外食M&amp;A、買った時は華々しいが、その後の業績は見えない 借入コスト高で株主は疑心暗鬼 - FDN フードリンクニュース",
       "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE0yR3gtSWtkQUNzMVlpeVRjcXc1V2xMa2hUUUF5TDgwQ1FNZXhwV2xPalZnbTd4N0ZzR1YwZjhXS3N4VHg0WFFVc3ZoZ0E0dDVjdHRzaUIwV056VmsxcW5ZcUFRcw?oc=5",
       "pubDate": "Mon, 21 Dec 2026 07:53:00 GMT",
@@ -4289,18 +4397,6 @@
       "resolvedUrl": "https://www.foodrink.co.jp/news/2026/12/21165344.html",
       "img": "",
       "summary": ""
-    },
-    {
-      "title": "住友生命、教育を起点とする次世代エンターテインメントIP事業を展開するYoyogi Animation Groupに出資 - 日本経済新聞",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBqQmNvNFBGcGc3MHhOU0VyYV84RFVrTEVSRFhJQ2tCRVRGOFEwenktVTVERHpkc1g3dFBiOFlMX01ESWRubVFUd2llOGxRZlNfb3VScGUzMlJhVnpIVUVIV3N5dFc3S3JDa3ZqYw?oc=5",
-      "pubDate": "Mon, 21 Dec 2026 07:43:02 GMT",
-      "source": "日本経済新聞",
-      "sourceUrl": "https://www.nikkei.com",
-      "descHref": "",
-      "category": "funding",
-      "resolvedUrl": "https://www.nikkei.com/article/DGXZRSP716996_R21C26A2000000/",
-      "img": "https://www.nikkei.com/.resources/k-components/rectangle.rev-d54ea30.png",
-      "summary": "【プレスリリース】発表日:2026年12月21日教育を起点とする次世代エンターテインメントIP事業を展開するYoyogi Animation Groupに出資住友生命保険相互会社（取締役 代表執行役社長 高田 幸徳、以下「住友生命」）は、CVCファンド「SUMISEI INNOVATION FUND」（※1）を通じて、教育を起点とする次世代のエンターテインメントIP（知的財産）事業を展開す"
     },
     {
       "title": "JTと米社、英インペリアル買収提示額6兆円に引き上げ 4度目の提示 - 日本経済新聞",
@@ -4328,13 +4424,13 @@
     },
     {
       "title": "自民党が大規模なスタートアップ育成支援で提言 高市総理に手渡す 資金調達の強化など柱 - TBS NEWS DIG",
-      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOaVg1RV9TaDJiWThHM1VXVU1EaEpEUGlmdDg5V3lrUlNTdUdKaGpmR000S1M4YkpiRENReUh3ZnVYbFhaQ09JUWFRRnkyS0VQM3FZdEJjQmdoVHZsbnhNSmZEeGY4ckpZZi05ZjRHT1RwWll0YVBTakRxd3BaN3Z4YWtyQTdUVjg2T0pZcw?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5nNkdsak5pV2lnQVRsemRQcTVvbVkyRVFkSHBhZE5yT0VvNE9BV2F1cEk0dHdFSW1EU2xiSWhBYkx5bjUzS0JiNjlHOEI1aGNUSkJlR3NDcGRsc3NTV2xYYjN1UkVSTVdjYVdjemptcnA5aWVG?oc=5",
       "pubDate": "Mon, 21 Dec 2026 05:52:41 GMT",
       "source": "TBS NEWS DIG",
       "sourceUrl": "https://newsdig.tbs.co.jp",
       "descHref": "",
       "category": "funding",
-      "resolvedUrl": "https://newsdig.tbs.co.jp/articles/withbloomberg/3172112?device=smartphone&display=1",
+      "resolvedUrl": "https://newsdig.tbs.co.jp/articles/withbloomberg/3172112?display=1",
       "img": "",
       "summary": ""
     },
@@ -4423,18 +4519,6 @@
       "summary": ""
     },
     {
-      "title": "中国主導の世界AI協力機構始動―加盟国支援を通じた国際ルール形成での影響力拡大と中国製AIの海外展開 #エキスパートトピ（佐藤仁） - エキスパート - Yahoo!ニュース",
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOZklqWXhRTkNoM0NwelU2SF9MTXlBUzY0R244cDFHWkFNdEpVN3pPUTAxQlI4bVFPYnF1WVlRMUloeGRIUWZ4dWZWdTFrZmZCZXAwVGh1elExTlQybFVHckVHUC1BaTA1a2dDVGlxZTFBTHYyNEZNNWVXeURoM3Vvb0lyVDF2SU9y?oc=5",
-      "pubDate": "Sun, 20 Dec 2026 22:01:07 GMT",
-      "source": "Yahoo!ニュース",
-      "sourceUrl": "https://news.yahoo.co.jp",
-      "descHref": "",
-      "category": "global",
-      "resolvedUrl": "https://news.yahoo.co.jp/expert/articles/5e0b781b2653b68772aff87ecdcf0258c51a97ac",
-      "img": "",
-      "summary": ""
-    },
-    {
       "title": "【独占】｢小売りは止まると死ぬ｣｢再編はいや応なしに進む｣…大型M&amp;Aで爆走するドンキのPPIH社長が明かす生存戦略 - 東洋経済オンライン",
       "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE54QjJpMzFiSVlxM0hjcGxzamQ4SEZsa0VEZU4tLTZKeWk0OUpWQUFoMTZZbVZ1bWlLSU5oQ3FxTU9ZNGRWNDZpR3p5bXN1X1FLZFFjTU9Lems0Y1FHS0Vv?oc=5",
       "pubDate": "Sun, 20 Dec 2026 21:00:00 GMT",
@@ -4481,30 +4565,6 @@
       "resolvedUrl": "https://roumu.com/archives/134041.html",
       "img": "https://roumu.com/wp-content/uploads/2026/02/logo.png",
       "summary": "愛知県で働く外国人労働者数は、全国第2位となる約24万9,000人（2025年10月末現在）にのぼっており、言"
-    },
-    {
-      "title": "ヘルスケアの未来に向けて変革を牽引 | 日本経済新聞 電子版特集（PR） - ps.nikkei.com",
-      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9pRU9RRlNCaFotWEdlQlFoNHdtX1JwTDBvYmdmRTF3QUlrNmhWSWlydHYwRjFna29oTEVUVmdaa01VdllCcEN6Q1d1QjJCbTRKT3c?oc=5",
-      "pubDate": "Sun, 20 Dec 2026 15:13:32 GMT",
-      "source": "ps.nikkei.com",
-      "sourceUrl": "https://ps.nikkei.com",
-      "descHref": "",
-      "category": "ma",
-      "resolvedUrl": "https://ps.nikkei.com/pwc2612/index.html",
-      "img": "https://ps.nikkei.com/pwc2612/images/og.jpg",
-      "summary": "ヘルスケア業界の変革に、PwCコンサルティングのヘルスケア・医薬ライフサイエンス事業部（HIA）はどう挑むのか。グローバルネットワークと専門性を生かし、戦略立案から実行まで支援する組織が描く未来と求める人材像を、4人のコンサルタントが語る。"
-    },
-    {
-      "title": "海外展開する香川企業を大学生が伝える 高松 - NHKニュース",
-      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1LZTVJTVNaZHQxY0hyUkw2WUJHNG5iRU5xaTllLU9ERGlUc1JfUG1tUUxiUTNYRkV1Vm14LWV6dHJySkQ5Y18zLS1vc3cybW11cUNMRnBzak5KV21SRDZv?oc=5",
-      "pubDate": "Sun, 20 Dec 2026 11:12:21 GMT",
-      "source": "NHKニュース",
-      "sourceUrl": "https://news.web.nhk",
-      "descHref": "",
-      "category": "global",
-      "resolvedUrl": "https://news.web.nhk/newsweb/na/nd-20261220de94617",
-      "img": "",
-      "summary": ""
     },
     {
       "title": "12月14〜18日 スタートアップ資金調達まとめ読み - 日本経済新聞",
@@ -4555,18 +4615,6 @@
       "summary": "人工知能（AI）を活用した顧客対応支援サービスを手がけるGROWTH VERSE（グロースヴァース、東京・港）は18日、東京証券取引所グロース市場に上場した。初値は1800円と公開価格の1890円を4.8%下回った。終値は1736円だった。南野充則会長は東京証券取引所で開いた記者会見で「事業拡大に向けて年間1〜2件のM&A（合併・買収）を目指す」と語った。主なやり取りは以下の通り。"
     },
     {
-      "title": "ベトナムの貿易構造と中国企業の対越投資 中国の対越投資拡大（前編） - ジェトロ（日本貿易振興機構）",
-      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQQ00ydGR3TDIxbU5zbXN5cFBObTZmSnROWm1pV1Q5N1RzTmprbE9jZXUxdU42ejdndVo2cGlhaDFJXzhXZ2dmNkpzMTB2NHp3Y1VjMnRWT3pqLXRiLUdSMzE0VEthVzlDczVfdTR2cW5peURBdl9DekhDLXNpOWM1NnhNbzZvdw?oc=5",
-      "pubDate": "Fri, 18 Dec 2026 09:40:09 GMT",
-      "source": "ジェトロ（日本貿易振興機構）",
-      "sourceUrl": "https://www.jetro.go.jp",
-      "descHref": "",
-      "category": "global",
-      "resolvedUrl": "https://www.jetro.go.jp/biz/areareports/special/2026/1103/6e8e6d4301d4440a.html",
-      "img": "",
-      "summary": "米中対立やサプライチェーン多元化を背景に、中国企業の対ベトナム投資が拡大している。ベトナムは中国から中間財を輸入し米国向けに輸出する製造拠点として重要性を高めており、特に北部の電子機器産業クラスターで中国系企業の集積が進んでいる。"
-    },
-    {
       "title": "日清オイリオ、217億円で米製油企業買収へ イタリアには新工場 - 日本経済新聞",
       "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBrSGt2aHdxMDBSd0FaelVsVXZwUkJ0WUJXanlBa201MGFTaVJBX0R2N1FRX2VQT24xOUhSajZHdXFyY1QwbzJjWlN6dk1Fak9uRHdaZ2E5VGY2ZGlDOW5PNk1zcTJoSkFFd0J2Vg?oc=5",
       "pubDate": "Fri, 18 Dec 2026 09:03:16 GMT",
@@ -4611,18 +4659,6 @@
       "descHref": "",
       "category": "global",
       "resolvedUrl": "https://www.pref.aichi.jp/press-release/adb-20261218.html",
-      "img": "",
-      "summary": ""
-    },
-    {
-      "title": "【平成30年10月】株式会社三井住友銀行と群馬県は「海外ビジネス展開に関する協定」を締結しました - 群馬県",
-      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE43QzhIeFdnMGJuQkx1V3NqQ28yNVNaVTNIOFFJaUpoalY0dFZZWkctMUdVUDRvZjdRQTQ3eDgxaU0zaUQxVnJ1dURfZmptSVJMRjdv?oc=5",
-      "pubDate": "Fri, 18 Dec 2026 08:00:00 GMT",
-      "source": "群馬県",
-      "sourceUrl": "https://www.pref.gunma.jp",
-      "descHref": "",
-      "category": "global",
-      "resolvedUrl": "https://www.pref.gunma.jp/page/10666.html",
       "img": "",
       "summary": ""
     },
@@ -4711,30 +4747,6 @@
       "summary": "ルネサスエレクトロニクスは18日、半導体関連のソフトウエアを手掛ける米アラスを22億5000万ドル（約3645億円）で買収すると発表した。米投資ファンド系の企業からアラスの全株式を取得する。半導体チップとソフトウエアを組み合わせて競争力を高める。同日付で米国子会社を通じて買収契約を結んだ。2027年上半期中に全株式を現金で取得する。アラスは半導体の仕様や設計変更などの情報を管理する、製品ライ"
     },
     {
-      "title": "ルネサス、米投資会社GI Partnersから子会社を通じてAras社を買収する旨の契約を締結 - 日本経済新聞",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5aVUhiM0lqVGtTcW9ScGhWWW9WVmFlU3gyVXNWbks0S2tTZV9Ob2pHV2Vhbi1vSmxNMXVqelJTT1N3TkxqZFc2cDlXZldUVnV2cE9aTC1zUHlFMlZNTkZLQ0gyRTBZTjJESlEyTA?oc=5",
-      "pubDate": "Fri, 18 Dec 2026 03:27:32 GMT",
-      "source": "日本経済新聞",
-      "sourceUrl": "https://www.nikkei.com",
-      "descHref": "",
-      "category": "ma",
-      "resolvedUrl": "https://www.nikkei.com/article/DGXZRSP716911_Y6A211C2000000/",
-      "img": "",
-      "summary": ""
-    },
-    {
-      "title": "JT株が反落 英インペリアル、買収提案を再び拒否 - 日本経済新聞",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFA0VVZfOW1yQkFTSUJ4YTBucFhxU0I2WkFGZWxxV3FTUF9qdDgyTGZ0SXVRdlFfakhTN1NXZ1lYZUxhSTBUSkRBNEpja2xoNlpvTGxWcUlMTERjQnd5b0p6dlFnRXR3YlAtWUxLTg?oc=5",
-      "pubDate": "Fri, 18 Dec 2026 02:25:38 GMT",
-      "source": "日本経済新聞",
-      "sourceUrl": "https://www.nikkei.com",
-      "descHref": "",
-      "category": "ma",
-      "resolvedUrl": "https://www.nikkei.com/article/DGXZQOFL180RW0Y6A211C2000000/",
-      "img": "https://article-image-ix.nikkei.com/https%3A%2F%2Fimgix-proxy.n8s.jp%2FDSXZQO4052017018122026000000-1.jpg?auto=compress&bg=FFFF&crop=focalpoint&fit=crop&fm=jpg&fp-x=0.1&fp-y=0.53&h=630&w=1200&s=b0a38352c40c3b1096b38a816f293e45",
-      "summary": "（10時15分、プライム、コード2914）JTが反落している。前日比85円（1.42%）安の5875円を付けた。英たばこ大手インペリアル・ブランズは17日、JTと米たばこ大手アルトリア・グループによる共同買収提案を拒否したと発表した。両社が買収総額を約288億ポンド（約5兆9000億円）に引き上げて提示したが、取締役会はインペリアルの価値を過小評価していると判断した。さらなる買収額の引き上げがさ"
-    },
-    {
       "title": "【審査結果】海外展開挑戦支援事業（アニマル補助金）の公募について - 広島県公式ホームページ",
       "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBKNGJzWEs3d0Vlc2tRemNZYmF5ZEJBYVFJMFRBWWQ4RUFFUDVnWG1SaEprT0M2VXJYY2FjYlJROUdrY1MwMDRWT0RhVDdiR1M2cGgzSUFtclR1Z3QtdHVNRzhJNEhjVXBoa2QwbnhvNUM3T0Ju?oc=5",
       "pubDate": "Fri, 18 Dec 2026 02:25:25 GMT",
@@ -4769,6 +4781,18 @@
       "resolvedUrl": "https://finance.biggo.jp/news/a1f217dd-2da0-462d-8773-1dd9a57b9f27",
       "img": "https://img.biggo.com/vQLdKs2EcBewAW9sx1V8BsMs7J3x4skIwmVLRhBNYB8/fit/1200/0/sm/0/aHR0cHM6Ly9pbWcuYmdvLm9uZS9uZXdzLWltYWdlL2FpX2dlbmVyYXRlZC8yMDI2LTEyL2ExZjIxN2RkLTJkYTAtNDYyZC04NzczLTFkZDlhNTdiOWYyN18xNzk3NTE3NjYyX2RlZmF1bHQuanBn.jpg",
       "summary": "イスラエル発のHRテクノロジー企業Deelは、雇用主記録（EOR）プラットフォームを利用する顧客向けに解雇支援サービスを開始した。解雇交渉を代行し、和解金や訴…"
+    },
+    {
+      "title": "国際ビジネス論Ⅱにて、JETROから北見創氏をお招きし、講演会を行いました！｜ニュース一覧 - 京都産業大学",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE05VFB0cmc5MHZtY1ZuNjRMWTBGeGdZM0VCVFhhaDdtbl9uQnhuWmxTUkJkT1ZGV0FpRkgyYUxGRXBIUldZbTBLclpBM1hETzVBN2c4TGdYU0hHUENr?oc=5",
+      "pubDate": "Thu, 17 Dec 2026 01:39:44 GMT",
+      "source": "京都産業大学",
+      "sourceUrl": "https://www.kyoto-su.ac.jp",
+      "descHref": "",
+      "category": "global",
+      "resolvedUrl": "https://www.kyoto-su.ac.jp/news/news-003965.html",
+      "img": "",
+      "summary": ""
     },
     {
       "title": "【1/26開催】ロボティクス・フィジカルAI分野をはじめとするスタートアップがビジネスマッチングと資金調達を目指し、登壇するオンラインピッチイベントを開催 - PR TIMES",
@@ -5083,18 +5107,6 @@
       "summary": ""
     },
     {
-      "title": "【12/22】起業家のためのYOXO Meetup!!「スタートアップのための資本政策入門 ～資金調達の前に知っておきたい基礎知識～」 - スタートアップポートヨコハマ",
-      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1iWHN6YVo3RXhJMmVhemdVT3FiQ0tYd1FzZ3pmR211R2JsblhFbExZUWRScnQ4TTBMX29nUUdFd3FJNGdLUXY3b1Zqc3JOMjFhdVdzWGJ5OUFGMldvNmVlV2h4MVNSdEE?oc=5",
-      "pubDate": "Wed, 09 Dec 2026 08:00:00 GMT",
-      "source": "スタートアップポートヨコハマ",
-      "sourceUrl": "https://socialport-y.city.yokohama.lg.jp",
-      "descHref": "",
-      "category": "funding",
-      "resolvedUrl": "https://socialport-y.city.yokohama.lg.jp/20261209-70455/",
-      "img": "",
-      "summary": ""
-    },
-    {
       "title": "台湾から海外展開の一歩を 「InnoVEX 2027」出展企業の募集を開始 - PR TIMES",
       "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE92cmpMMDQxaC1NR1JQMzhlQkpGUXNTT0N0al8tR1UxTlRWenhGMnluZmhoYkZYYkZWUnVYTmFPRlVCdWR0VzQyLWpxTHRlblIxc0hnQUZhZmFqZWdIQTZnZU9pVVZyR1FNMk9z?oc=5",
       "pubDate": "Wed, 09 Dec 2026 08:00:00 GMT",
@@ -5103,6 +5115,18 @@
       "descHref": "",
       "category": "global",
       "resolvedUrl": "https://prtimes.com/main/html/rd/p/000000303.000078233.html",
+      "img": "",
+      "summary": ""
+    },
+    {
+      "title": "M&amp;A専門誌マール 2027年1月号 387号 - マールオンライン",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5nb2pqLVNDZmgxNmJucDRRdWJjOUtkWWlnXzR0SDJDVmhZazdzV2RWeThvb05ydW1jemhSV0s1UUJoLV9BbnhoVlZVZw?oc=5",
+      "pubDate": "Wed, 09 Dec 2026 01:14:01 GMT",
+      "source": "マールオンライン",
+      "sourceUrl": "https://www.marr.jp",
+      "descHref": "",
+      "category": "ma",
+      "resolvedUrl": "https://www.marr.jp/marr/marr202701",
       "img": "",
       "summary": ""
     },
@@ -5127,6 +5151,18 @@
       "descHref": "",
       "category": "global",
       "resolvedUrl": "https://www.advertimes.com/20261208/article566710/",
+      "img": "",
+      "summary": ""
+    },
+    {
+      "title": "放送局のグローバル展開、現場でぶつかったリアルと手探りの挑戦【Video Research Forum 2026】 - 株式会社ビデオリサーチ",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBWN3cyTzdwRWtSME4xREhRM3JGalFwSFdRNmVkS2pqMklRWEllV0d6Vm82ejFiUGFpd3FwV0pEc3BPT3BDQndxYnZDR2poY1YyZUxkam5uZG81Rk5TTUkzLTZ2VjlFa0NrUUU4RA?oc=5",
+      "pubDate": "Tue, 08 Dec 2026 08:00:00 GMT",
+      "source": "株式会社ビデオリサーチ",
+      "sourceUrl": "https://www.videor.co.jp",
+      "descHref": "",
+      "category": "global",
+      "resolvedUrl": "https://www.videor.co.jp/digestplus/article/media261208.html",
       "img": "",
       "summary": ""
     },
@@ -5575,18 +5611,6 @@
       "summary": ""
     },
     {
-      "title": "Oxxx、シリーズBで味の素㈱などから資金調達を実施。累計資金調達額は約15億円に - PR TIMES",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5nSXRhT0xEY05jc2prbWMzTUJ4RzlidWZzWWEzYm9QWjFOdmdKMWhlSUVTNjlKSndHRUNxRFktRGtTZlVVMDhnNWxkODQzMGctMWxXSDJ2Uk5PWkFlSzNzb0VmenJtcHJqaHc?oc=5",
-      "pubDate": "Wed, 25 Nov 2026 08:00:00 GMT",
-      "source": "PR TIMES",
-      "sourceUrl": "https://prtimes.jp",
-      "descHref": "",
-      "category": "funding",
-      "resolvedUrl": "https://prtimes.jp/main/html/rd/p/000000053.000079329.html",
-      "img": "",
-      "summary": ""
-    },
-    {
       "title": "国際EOR（原油増進回収）の世界産業レポート2026：市場シェア、競争状況、成長率10.5%分析｜QYResearch - note",
       "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE93bk1ieUNKM0NQVlJ2V2FnczRBQWduVDRQazhEYmFocU5WcnVsZ1hXNm9pQVBMak1YazhDbEF3TThkeDhDUmYxNVJFVFB2Q1J5R0dlWUx4TQ?oc=5",
       "pubDate": "Wed, 25 Nov 2026 08:00:00 GMT",
@@ -5597,18 +5621,6 @@
       "resolvedUrl": "https://note.com/qy_research/n/ndb43fdac2529",
       "img": "https://assets.st-note.com/production/uploads/images/340515504/rectangle_large_type_2_367bbbee083dc0c637fc22e5ded14df7.jpeg?fit=bounds&quality=85&width=1280",
       "summary": "国際EOR（原油増進回収）とは、油田の一次回収・二次回収後に地下に残存する原油の回収率を高めるため、化学薬品、ガス圧入、熱エネルギーなどを活用する技術・サービス領域を指す。近年は既存油田の生産効率改善、成熟油田の長期活用、開発コストの最適化を背景に、国際EOR（原油増進回収）市場への関心が高まっている。2025年の世界市場規模は16億200万米ドルと予測され、2026年から2032年にかけて年平均成長率（CAGR）10.5％で成長し、2032年には31億9,200万米ドルに達する見通しである。 &nbsp; &nbsp; &nbsp;  国際EOR（原油増進回収）市場規模と成熟油田の生"
-    },
-    {
-      "title": "一般歯科の矯正治療を専門医が支えるBrace、ジェネシア・ベンチャーズをリードにプレシリーズA調達 - BRIDGE（ブリッジ）",
-      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5KMmIzdDdOclZNX0Z3X1ZnZjQ0ZUxBeExvZEpZZ0gzcThiRmlYV0NhY3BhSWpqd05rYkN4QkdNakJiUlNReS1uLThFVGJhbW9Yb0pqR3NtWWV4WXBNSkJJRkt2RlBLZw?oc=5",
-      "pubDate": "Wed, 25 Nov 2026 01:55:05 GMT",
-      "source": "BRIDGE（ブリッジ）",
-      "sourceUrl": "https://thebridge.jp",
-      "descHref": "",
-      "category": "funding",
-      "resolvedUrl": "https://thebridge.jp/2026/11/brace-pre-series-a-genesia",
-      "img": "",
-      "summary": ""
     },
     {
       "title": "年商500万を稼ぐプロが明かす“最新AI活用術”と“PC環境づくり”の極意 英語が苦手でも「海外リモートワーク」は始められる？ - みんかぶ（マガジン）",
